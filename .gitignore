@@ -10,3 +10,4 @@ Source/e2skinner2/obj/
 catalogs/cache/
 catalogs/out/
 __pycache__/
+docs/guide/out/

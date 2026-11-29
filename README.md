@@ -1,7 +1,7 @@
 <h1 align="center">OpenSkin Designer</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/release-v5.1.1.6-blue" alt="Release">
+  <img src="https://img.shields.io/badge/release-v5.2.0.0-blue" alt="Release">
   <a href="https://dotnet.microsoft.com/">
     <img src="https://img.shields.io/badge/.NET-10.0-purple" alt=".NET 10">
   </a>
@@ -45,6 +45,14 @@ It includes a couple of new features i.e.:
 * position replacement to 'center' disabled
 * bugfixes
 * etc.
+
+## User guide
+
+The complete user guide (English) explains every feature, step by step:
+
+- **Read it online:** [docs/guide/en](docs/guide/en/README.md)
+- **PDF:** [OpenSkinDesigner-Guide-en.pdf](https://raw.githubusercontent.com/OwnerPlugins/OpenSkin-Designer/guide/OpenSkinDesigner-Guide-en.pdf) – built automatically by GitHub every time the guide changes
+- **From the program:** `? → User guide` (online) or `? → User guide (PDF)`
 
 ## Screenshots
 
@@ -106,6 +114,29 @@ It includes a couple of new features i.e.:
 </table>
 
 ### Changelog
+
+## Version 5.2.0.0 by Lululla – 2026-11-29
+
+### Added
+- **Image Catalog** – choose the image the skin is made for (openATV, OpenPLi, OpenViX, OpenBH, teamBlue, HD Satelit, OpenSPA). Catalogs are built from the teams' GitHub sources by GitHub Actions and downloaded with *Download / Update*; *Suggest an image* opens a ready-made request for a new one.
+- **Autocomplete per image** – attributes, renderers, converters and values follow the chosen image.
+- **Check Skin Against Image** – errors (missing renderers/converters), warnings (unknown attributes) and hints (old names, colors written by hand); double-click goes to the element.
+- **Skin components** – the skin's own renderers and converters (e.g. Aglare*) from local folders or from the box (FTP), several folders together.
+- **Screen Coverage** *(premium)* – which screens of the image the skin defines; skeletons and *Add to skin*.
+- **Color Profiles** *(premium)* – palette, roles and profiles; *Apply to skin* writes `<colors>` and the windowstyle with the names of the image; *Use roles in screens* migrates an existing skin.
+- **Color Buttons** *(premium)* – one button style written into the screens, in the form (`source=` or `name=`) each screen's code needs.
+- **Drag and drop of screens** in the tree (reorder, move between root and includes); Move Up / Down also inside includes.
+- **User guide** – complete guide online and as PDF, from the `?` menu.
+
+### Fixed
+- New screen is never created inside another screen; inside an include it is added in memory, with Undo.
+- Undo no longer reloads includes from disk (unsaved include edits are kept); one-step Undo for profiles, buttons and color migration, with the screen selected again.
+- Warning when a pasted screen is bigger than the skin resolution; Save / Continue / Cancel prompt for unsaved changes.
+- Translations for texts with new lines; `tools/update_languages.py` fills the missing texts of every language.
+- About shows the color logo; build warning AD0001 removed.
+
+---
+
 
 ## Version 5.1.1.6 by Lululla – 2026-08-04
 

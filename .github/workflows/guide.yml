@@ -1,0 +1,60 @@
+name: User guide
+
+# Builds the PDF of the user guide (docs/guide/<language>/*.md) and publishes it
+# to the "guide" branch, where OpenSkin Designer downloads it (? > User guide (PDF)).
+# Runs only when the guide changes: a few seconds of Actions time.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/guide/**"
+      - ".github/workflows/guide.yml"
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "docs/guide/**"
+      - ".github/workflows/guide.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: user-guide-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Build PDF
+        run: |
+          sudo apt-get install -y -qq fonts-dejavu-core > /dev/null
+          pip install -q markdown weasyprint
+          python docs/guide/build_pdf.py --out out
+          ls -l out
+
+      - name: Upload PDF as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: user-guide
+          path: out/
+          retention-days: 14
+
+      # Publishing only happens from main, never from a pull request.
+      - name: Publish to the guide branch
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          cd out
+          git init -q -b guide
+          git add .
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -q -m "User guide $(date -u +%F)"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" guide
