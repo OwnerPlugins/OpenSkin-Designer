@@ -54,6 +54,7 @@ The complete user guide (English) explains every feature, step by step:
 - **PDF:** [OpenSkinDesigner-Guide-en.pdf](https://raw.githubusercontent.com/OwnerPlugins/OpenSkin-Designer/guide/OpenSkinDesigner-Guide-en.pdf) – built automatically by GitHub every time the guide changes
 - **Italiano:** [online](docs/guide/it/README.md) · [PDF](https://raw.githubusercontent.com/OwnerPlugins/OpenSkin-Designer/guide/OpenSkinDesigner-Guide-it.pdf)
 - **Français:** [en ligne](docs/guide/fr/README.md) · [PDF](https://raw.githubusercontent.com/OwnerPlugins/OpenSkin-Designer/guide/OpenSkinDesigner-Guide-fr.pdf)
+- **Deutsch:** [online](docs/guide/de/README.md) · [PDF](https://raw.githubusercontent.com/OwnerPlugins/OpenSkin-Designer/guide/OpenSkinDesigner-Guide-de.pdf)
 - **From the program:** `? → User guide` (online) or `? → User guide (PDF)`, in the language of the program when the translation exists
 
 ## Screenshots
