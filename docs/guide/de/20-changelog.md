@@ -1,0 +1,38 @@
+# 20. Versionsgeschichte
+
+## 5.2.0.0 – von Lululla
+
+**Neu**
+
+- Image Catalog: Wählen Sie das Image, für das der Skin gemacht ist (openATV, OpenPLi, OpenViX, OpenBH, teamBlue, HD Satelit, OpenSPA). Die Kataloge werden aus den GitHub-Quellen der Teams erstellt und mit Download / Update geladen.
+- Autovervollständigung und Wertelisten folgen dem gewählten Image.
+- Check Skin Against Image: Fehler, Warnungen und Hinweise; Doppelklick führt zum Element.
+- Skin-Komponenten: eigene Renderer und Converter des Skins aus lokalen Ordnern oder vom Receiver (FTP), mehrere Ordner zusammen.
+- Screen Coverage *(Premium)*: welche Screens des Images der Skin definiert; Gerüste und Add to skin.
+- Color Profiles *(Premium)*: Palette, Rollen und Profile; Apply to skin schreibt `<colors>` und den Window Style für das Image; Use roles in screens stellt bestehende Farben um.
+- Color Buttons *(Premium)*: ein Tastenstil, in jeden Screen in der Form geschrieben, die sein Code braucht.
+- Drag & Drop von Screens im Baum; Move Up / Down auch in Includes, mit Rückgängig.
+- Suggest an image: öffnet eine fertige Anfrage auf GitHub.
+- Benutzerhandbuch (dieses Dokument) online und als PDF über das Menü **?**.
+
+**Behoben**
+
+- Ein neuer Screen wird nie in einem anderen Screen angelegt; in einem Include wird er im Speicher hinzugefügt, mit Rückgängig.
+- Rückgängig liest Includes nicht mehr von der Festplatte: ungespeicherte Änderungen an Includes bleiben erhalten.
+- Rückgängig in einem Schritt für Apply to skin, Use roles in screens und Write the buttons; danach wird derselbe Screen wieder gewählt und neu gezeichnet.
+- Warnung, wenn ein eingefügter Screen größer als die Skin-Auflösung ist; Abfrage Speichern / Weiter / Abbrechen bei ungespeicherten Änderungen.
+- Übersetzungen für Texte mit Zeilenumbrüchen.
+
+## 5.1.1.6 – von Lululla
+
+- Ersatzhintergrund: einfarbig dunkler Hintergrund, wenn das Hintergrundbild fehlt.
+- Rahmenpfade: auch in `./skins/skin_default/screens/` gesucht.
+- Fehlende oder beschädigte Bilder stoppen das Zeichnen nicht mehr.
+- Leere Rahmennamen werden übersprungen.
+
+## 5.1.1.5 – von Lululla
+
+- Der Baum wird nach XML-Änderungen im Code-Tab neu aufgebaut.
+- Bearbeiten von Include-Dateien: Der Baum wird nach dem Speichern neu aufgebaut, die Auswahl bleibt.
+
+Ältere Versionen, bis zu e2skinner von schischu65 (2009): siehe [README des Repositorys](../../../README.md#changelog).
