@@ -52,14 +52,14 @@ Existing lines are never changed. Texts whose placeholders (`{0}`) would change 
 
 The guide is Markdown in `docs/guide/<language>/` of the public repository, one file per chapter. To change it, edit the file on GitHub and commit.
 
-The workflow `.github/workflows/guide.yml` turns it into PDF files (`OpenSkinDesigner-Guide-en.pdf`, one per language folder) and publishes them to the **`guide`** branch. **? → User guide** in OSD opens the online guide; **? → User guide (PDF)** downloads the latest PDF next to the program and opens it, so it also works offline later.
+The workflow `.github/workflows/guide.yml` turns it into PDF files (`OpenSkinDesigner-Guide-en.pdf`, one per language folder) and publishes them to the **`guide`** branch. **? → User guide** in OSD opens the online guide; **? → User guide (PDF)** downloads the latest PDF next to the program and opens it, so it also works offline later. Both use the language of the program when that translation exists, otherwise English.
 
-To translate: copy `docs/guide/en` to `docs/guide/it` and translate the files; the workflow builds the Italian PDF too.
+To translate: copy `docs/guide/en` to `docs/guide/<code>` and translate the files; the workflow builds that PDF too. Then add the code to the list of guide languages in `fMain.cs`.
 
 Screenshots go into `docs/guide/images/` and are referenced as `../images/name.png`.
 
 ## Build and installer
 
 - Development sources: private repository `OwnerPlugins/OpenSkinDeveloper`, folder `e2skinner2` (.NET 10, WinForms, Windows only).
-- Publish into a folder, then run the Inno Setup script `script.iss` to build the installer.
+- Publish into a folder (`dotnet publish e2skinner2\OpenSkinDesigner.csproj -c Release -r win-x64 -o publish`), then run the Inno Setup script `script.iss` to build the installer.
 - The version is in `OpenSkinDesigner.csproj` and `Properties/AssemblyInfo.cs`; the changelog shown in About is in `Frames/fAbout.cs`.

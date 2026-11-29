@@ -23,8 +23,8 @@ Many skins install their **own** renderers and converters, for example Aglare (`
 
 1. In the check window press **Skin components...**.
 2. Add one or more folders:
-   - **Add folder...**: the skin package (`enigma2-plugin-skins-aglare`), its `usr\lib\enigma2\python\Components` folder, or directly `Converter` / `Renderer`. OSD finds the right folder.
-   - **Download from the box**: copies `Components/Converter` and `Components/Renderer` from the receiver with the FTP settings of OSD. The copy goes to the `skin_components` folder of OSD, never into the skin.
+    - **Add folder...**: the skin package (`enigma2-plugin-skins-aglare`), its `usr\lib\enigma2\python\Components` folder, or directly `Converter` / `Renderer`. OSD finds the right folder.
+    - **Download from the box**: copies `Components/Converter` and `Components/Renderer` from the receiver with the FTP settings of OSD. The copy goes to the `skin_components` folder of OSD, never into the skin.
 3. The check runs again.
 
 Folders are remembered per skin and used together: for example the copy from the box plus the skin package plus a plugin package. The skin's components are also offered by autocomplete, and the attributes their renderers read no longer give warnings.
