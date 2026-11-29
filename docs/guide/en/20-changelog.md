@@ -35,4 +35,4 @@
 - The tree rebuilds after XML changes in the Code tab.
 - Include file editing: the tree rebuilds after saving include files, keeping the selection.
 
-Older versions: see the About window of the program.
+Older versions, back to e2skinner by schischu65 (2009): see the [repository README](../../../README.md#changelog).
