@@ -1,0 +1,63 @@
+name: Skin catalogs
+
+# Rebuilds the Enigma2 skin catalogs from the public enigma2 sources
+# and publishes them to the "catalogs" branch.
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "catalogs/**"
+      - ".github/workflows/catalogs.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: skin-catalogs-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Build catalogs
+        id: build
+        run: |
+          if ! python catalogs/build_catalogs.py --out out; then
+            echo "partial=true" >> "$GITHUB_OUTPUT"
+          fi
+          test -s out/index.json
+
+      - name: Upload catalogs as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: skin-catalogs
+          path: out/
+          retention-days: 14
+
+      # Publishing only happens from main (nightly run or manual run), never from a pull request.
+      - name: Publish to the catalogs branch
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          cd out
+          git init -q -b catalogs
+          git add .
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -q -m "Skin catalogs $(date -u +%F)"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" catalogs
+
+      - name: Report images that failed
+        if: steps.build.outputs.partial == 'true'
+        run: |
+          echo "::warning::Some images could not be built; the others were published. See the Build catalogs step."
+          exit 1
