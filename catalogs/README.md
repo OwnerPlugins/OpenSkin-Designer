@@ -33,6 +33,8 @@ URL, the `branch` and the plugin repositories scanned with it.
 - **Change** an image: edit its `repo` or `branch`.
 - **Remove** an image: set `"enabled": false`, or delete the entry.
 - **Plugins**: list them under `plugins`; an empty `branch` means the default branch.
+- **Subfolder**: when enigma2 is not at the root of the repository (for example HD Satelit keeps
+  it in `enigma2/`), set `path` to that folder.
 
 ## Running it locally
 

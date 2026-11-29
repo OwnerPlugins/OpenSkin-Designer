@@ -7,6 +7,8 @@
      "plugins": [{"name": "enigma2-plugins", "repo": "https://github.com/OpenPLi/enigma2-plugins.git", "branch": ""}]},
     {"id": "openvix",  "name": "OpenViX",  "enabled": true, "repo": "https://github.com/OpenViX/enigma2.git",          "branch": "Developer", "plugins": []},
     {"id": "openbh",   "name": "OpenBH",   "enabled": true, "repo": "https://github.com/BlackHole/enigma2.git",        "branch": "Python3.14", "plugins": []},
-    {"id": "teamblue", "name": "teamBlue", "enabled": true, "repo": "https://github.com/teamblue-e2/enigma2.git",      "branch": "8.0", "plugins": []}
+    {"id": "teamblue", "name": "teamBlue", "enabled": true, "repo": "https://github.com/teamblue-e2/enigma2.git",      "branch": "8.0", "plugins": []},
+    {"id": "hdsatelit", "name": "HD Satelit", "enabled": true, "repo": "https://github.com/monea-software/hdsatelit-enigma2.git", "branch": "main", "path": "enigma2", "plugins": []},
+    {"id": "openspa",  "name": "OpenSPA",  "enabled": true, "repo": "https://github.com/OpenSPA/dvbapp2.git",          "branch": "master", "plugins": []}
   ]
 }

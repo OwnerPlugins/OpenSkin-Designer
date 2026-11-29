@@ -24,8 +24,9 @@ def git(args, cwd=None):
     return r.stdout.strip()
 
 
-def fetch(repo, branch, dest, sparse):
-    """Shallow clone, or update an existing one. Only the folders the catalog needs."""
+def fetch(repo, branch, dest, sparse, subdir=""):
+    """Shallow clone, or update an existing one. Only the folders the catalog needs.
+    subdir: folder of the repository that holds enigma2 (lib/python, data...), when it is not the root."""
     if os.path.isdir(os.path.join(dest, ".git")):
         ref = branch or "HEAD"
         git(["fetch", "--depth", "1", "--filter=blob:none", "origin", ref], cwd=dest)
@@ -38,7 +39,8 @@ def fetch(repo, branch, dest, sparse):
             args += ["-b", branch]
         git(args + [repo, dest])
     if sparse:
-        git(["sparse-checkout", "set"] + SPARSE, cwd=dest)
+        prefix = subdir.strip("/") + "/" if subdir.strip("/") else ""
+        git(["sparse-checkout", "set"] + [prefix + p for p in SPARSE], cwd=dest)
     return git(["log", "-1", "--format=%ad", "--date=short"], cwd=dest)
 
 
@@ -59,8 +61,10 @@ def main():
             continue
         print(f"== {img['name']} ({img.get('branch') or 'default'})", flush=True)
         try:
-            root = os.path.join(a.cache, img["id"])
-            print("   image updated on", fetch(img["repo"], img.get("branch"), root, True), flush=True)
+            clone = os.path.join(a.cache, img["id"])
+            subdir = img.get("path", "")
+            print("   image updated on", fetch(img["repo"], img.get("branch"), clone, True, subdir), flush=True)
+            root = os.path.join(clone, subdir) if subdir else clone
             plugin_dirs = []
             for p in img.get("plugins", []):
                 pdir = os.path.join(a.cache, img["id"] + "__" + p["name"])

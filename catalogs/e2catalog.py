@@ -48,6 +48,10 @@ def parse_skin_py(path):
     try:
         tree = ast.parse(text)
         for node in tree.body:
+            # Older skin engines (e.g. HD Satelit) have no AttributeParser class: the attributes
+            # are the names compared with `attrib` in applySingleAttribute.
+            if isinstance(node, ast.FunctionDef) and node.name == "applySingleAttribute":
+                attributes.update(attrib_names(node))
             if isinstance(node, ast.ClassDef) and node.name == "AttributeParser":
                 for item in node.body:
                     if isinstance(item, ast.FunctionDef) and not item.name.startswith("_") \
@@ -66,6 +70,19 @@ def parse_skin_py(path):
 
 
 VALUE_RE = re.compile(r"^[A-Za-z_][\w.;-]{0,39}$")
+
+
+def attrib_names(func):
+    """Names compared with the `attrib` variable: attrib == "x" or attrib in ("x", "y")."""
+    names = set()
+    for sub in ast.walk(func):
+        if isinstance(sub, ast.Compare) and isinstance(sub.left, ast.Name) and sub.left.id == "attrib":
+            for op, comp in zip(sub.ops, sub.comparators):
+                if isinstance(op, ast.Eq) and isinstance(comp, ast.Constant) and isinstance(comp.value, str):
+                    names.add(comp.value)
+                elif isinstance(op, ast.In) and isinstance(comp, (ast.Tuple, ast.List, ast.Set)):
+                    names.update(e.value for e in comp.elts if isinstance(e, ast.Constant) and isinstance(e.value, str))
+    return {n for n in names if re.match(r"^[A-Za-z][A-Za-z0-9_]*$", n)}
 
 
 def enum_strings(node):
@@ -563,13 +580,16 @@ def git_info(path):
 
 def build(root, name, plugin_dirs):
     py = os.path.join(root, "lib", "python")
-    attributes, tags = parse_skin_py(os.path.join(py, "skin.py"))
+    skin_py = os.path.join(py, "skin.py")
+    if not os.path.isfile(skin_py) and os.path.isfile(os.path.join(root, "skin.py")):
+        skin_py = os.path.join(root, "skin.py")  # some images (HD Satelit) keep it next to lib/
+    attributes, tags = parse_skin_py(skin_py)
     components = parse_components(os.path.join(py, "Components"))
     roots = [(py, "image")] + [(d, os.path.basename(os.path.normpath(d))) for d in plugin_dirs]
     classes, errors = collect_python(roots)
     screens = resolve_screens(classes)
     main_xml, display_xml = scan_data_xml(os.path.join(root, "data"))
-    deep = parse_skin_py_deep(os.path.join(py, "skin.py"))
+    deep = parse_skin_py_deep(skin_py)
     parameters, fonts = code_expectations(roots)
 
     covered = set(main_xml)
@@ -578,7 +598,7 @@ def build(root, name, plugin_dirs):
     for s in screens:
         s["hasDefaultSkin"] = any(n in covered for n in s["skinNames"])
 
-    colours = parse_colors(root, os.path.join(py, "skin.py"), screens, parameters)
+    colours = parse_colors(root, skin_py, screens, parameters)
     components["widgetAttributes"] = widget_attributes(roots)
 
     return {
