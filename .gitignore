@@ -5,3 +5,8 @@ Source/e2skinner2/bin/
 Source/e2skinner2/obj/
 *.suo
 /Source/.vs
+
+# Skin catalog builder (local runs)
+catalogs/cache/
+catalogs/out/
+__pycache__/
