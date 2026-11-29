@@ -498,11 +498,22 @@ def resolve_screens(classes):
         widgets.update(c.widgets)
         return widgets
 
+    def inherited_skin_names(c, seen=()):
+        """Skin names set by base classes (e.g. Setup appends "Setup"): their __init__
+        runs for the subclass too, so enigma2 also looks those names up."""
+        names = []
+        for b in c.bases:
+            if b in seen:
+                continue
+            for parent in by_name.get(b, []):
+                names += parent.skin_names + inherited_skin_names(parent, seen + (c.name,))
+        return names
+
     screens = []
     for c in classes:
         if c.name == "Screen" or not any(is_screen(b) for b in c.bases):
             continue
-        names = list(dict.fromkeys(c.skin_names + [c.name]))
+        names = list(dict.fromkeys(c.skin_names + [c.name] + inherited_skin_names(c)))
         screens.append({
             "class": c.name,
             "file": c.file,
