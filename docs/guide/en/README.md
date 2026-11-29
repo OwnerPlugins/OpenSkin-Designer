@@ -2,7 +2,7 @@
 
 OpenSkin Designer (OSD) is a Windows editor for Enigma2 skins. You see every screen of a skin as it will look on the receiver, change it with the mouse or in XML, and check it against the image (openATV, OpenPLi, OpenViX, ...) it is made for.
 
-This guide covers version **5.2.0.0**. You do not need to be a skinner: each chapter starts with what the feature is for, then gives the steps.
+OpenSkin Designer is developed and maintained by **Lululla**, who wrote most of the program, on the base of e2skinner by schischu65. This guide covers version **5.2.0.0**. You do not need to be a skinner: each chapter starts with what the feature is for, then gives the steps.
 
 ## Contents
 
@@ -46,3 +46,11 @@ This guide covers version **5.2.0.0**. You do not need to be a skinner: each cha
 - **Screen**: one `<screen>` of the skin, for example `InfoBar` or `ChannelSelection`.
 - **Image**: the Enigma2 distribution on the receiver (openATV, OpenPLi, ...). Each image has slightly different screens, widgets and attributes.
 - **Include**: an XML file loaded by `skin.xml` with `<include filename="..."/>`.
+
+## Credits
+
+- **Lululla** – author and maintainer of OpenSkin Designer (mod by Lululla), most of the program and its features.
+- **schischu65** – e2skinner, the original base of the program.
+- Open-store.net – original OpenSkin Designer (© 2014).
+- The Enigma2 teams (openATV, OpenPLi, OpenViX, OpenBH, teamBlue, HD Satelit, OpenSPA) – the public sources the catalogs are built from.
+- The users of Linuxsat-support.com – tests and feedback.

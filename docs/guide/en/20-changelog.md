@@ -1,6 +1,6 @@
 # 20. Changelog
 
-## 5.2.0.0
+## 5.2.0.0 – by Lululla
 
 **New**
 
@@ -23,14 +23,14 @@
 - Warning when a pasted screen is bigger than the skin resolution; Save / Continue / Cancel prompt for unsaved changes.
 - Translations for texts with new lines.
 
-## 5.1.1.6
+## 5.1.1.6 – by Lululla
 
 - Background fallback: solid dark background when the background image is missing.
 - Border paths: also looked up in `./skins/skin_default/screens/`.
 - Missing or corrupt images no longer stop the drawing.
 - Empty border names are skipped.
 
-## 5.1.1.5
+## 5.1.1.5 – by Lululla
 
 - The tree rebuilds after XML changes in the Code tab.
 - Include file editing: the tree rebuilds after saving include files, keeping the selection.
