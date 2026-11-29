@@ -18,8 +18,8 @@ The screens use the **role names** (`foregroundColor="Foreground"`), so changing
 2. Choose the profile at the top (Dark and Light to start with), or **New**, **Copy**, **Rename**, **Delete**.
 3. **Palette** (left): **Add**, **Edit** (or double-click), **Remove**. **From the skin** brings in all colors of the skin's `<colors>`.
 4. **Roles** (right): select a role and choose its color:
-   - **From the palette**: one of the palette colors;
-   - **By hand**: type `#aarrggbb` or press **Pick...**, and set the transparency (0 = opaque).
+    - **From the palette**: one of the palette colors;
+    - **By hand**: type `#aarrggbb` or press **Pick...**, and set the transparency (0 = opaque).
 5. **Save** keeps the profiles in `osd_colors.json` next to `skin.xml`.
 
 ## Roles
@@ -49,9 +49,9 @@ An existing skin (for example Aglare) uses its own names (`black1`, `white1`, `#
 2. OSD proposes a role for the most likely ones (the most used `backgroundColor` → Background, `foregroundColorSelected` → Selected row text...). Change them: select one or more colors and choose the role below. **(leave as is)** keeps a color.
 3. A yellow note warns when two different colors get the same role (they will look the same).
 4. **Replace in the screens**:
-   - the profile takes the current values for the chosen roles, so the skin looks the same;
-   - the role colors are written;
-   - the screens get the role names.
+    - the profile takes the current values for the chosen roles, so the skin looks the same;
+    - the role colors are written;
+    - the screens get the role names.
 
 From then on, changing a role's color and pressing **Apply to skin** recolors every screen that used it. Gradients and color lists (`foregroundColors="a,b"`) are not changed. Undo takes it all back in one step.
 

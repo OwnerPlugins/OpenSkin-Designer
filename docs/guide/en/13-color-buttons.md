@@ -19,10 +19,10 @@ The wrong form stops the screen. OSD reads the right form for each screen from t
 2. Select a screen in the tree (or not, to work on all screens).
 3. **Tools → Color Buttons...**.
 4. Choose the **style**:
-   - **Filled**: the text on the color;
-   - **Color bar under the text**;
-   - **Icon + text**: the icon file uses `{color}`, for example `buttons/{color}.png` becomes `buttons/red.png`;
-   - **Colored text only**.
+    - **Filled**: the text on the color;
+    - **Color bar under the text**;
+    - **Icon + text**: the icon file uses `{color}`, for example `buttons/{color}.png` becomes `buttons/red.png`;
+    - **Colored text only**.
 5. Set **width**, **height**, **space between**, **left** and **bottom margin**, **bar height**, **icon size** and **font** (`Regular;24`). The preview uses the skin's colors.
 6. Choose **where**: the selected screen, or all screens whose code has color buttons.
 7. Keep **Remove the key_red ... key_blue widgets already in those screens** ticked, otherwise buttons are doubled.

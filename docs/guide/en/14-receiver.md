@@ -6,9 +6,9 @@ Some tools talk to the receiver over the network. Set them up once.
 
 1. **File → Open**, then **Configure** (in the network part of the window).
 2. Fill in:
-   - **Network path**: the skins folder of the receiver as a Windows network path (UNC), for example `\\192.168.1.78\root\usr\share\enigma2`;
-   - **Telnet**: host, port (23), user, password;
-   - **FTP**: host, port (21), user, password.
+    - **Network path**: the skins folder of the receiver as a Windows network path (UNC), for example `\\192.168.1.78\root\usr\share\enigma2`;
+    - **Telnet**: host, port (23), user, password;
+    - **FTP**: host, port (21), user, password.
 
 On most receivers the user is `root`. The network share must be enabled on the receiver (Samba).
 

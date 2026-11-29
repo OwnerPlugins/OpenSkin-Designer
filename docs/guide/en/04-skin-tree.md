@@ -31,9 +31,9 @@ Type in the **Search...** box above the tree to show only the nodes whose text m
 
 1. Press the mouse on a screen and drag it.
 2. The row it would land on is highlighted.
-   - Drop **on another screen**: it goes just before that screen.
-   - Drop **on the `skin` row or on an include**: it goes to the end of that file.
-   - Drop on a widget: it counts as the widget's screen.
+    - Drop **on another screen**: it goes just before that screen.
+    - Drop **on the `skin` row or on an include**: it goes to the end of that file.
+    - Drop on a widget: it counts as the widget's screen.
 3. Where a drop is not allowed, the cursor shows a "no" sign.
 
 A screen can move between `skin.xml` and an include, or between includes. If the target file already has a screen with the same name, OSD does not move it and tells you.
