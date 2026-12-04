@@ -1,5 +1,14 @@
 # 20. Versionsgeschichte
 
+## 5.2.2.2 – von Lululla
+
+**Behoben**
+
+- Verläufe auf nicht transparenten Labels wurden beim Zeichnen des Textes schwarz übermalt; jetzt sind sie sichtbar.
+- Alpha-Vorschau: In Enigma2 ist Alpha invertiert (`00` = deckend, `FF` = transparent); mit aktivem *Alpha* waren deckende Farben unsichtbar und `transparent` schwarz.
+- Die Verlaufs-Eigenschaften erzeugen mit benannten Verläufen keine Fehler mehr.
+- Die Standardfarben der Labels (weißer Text, transparenter Hintergrund) folgen dem Enigma2-Alpha.
+
 ## 5.2.2.0 – von Lululla
 
 **Neu**
@@ -10,9 +19,6 @@
 **Behoben**
 
 - Ein benannter Verlauf, der dort verwendet wird, wo nur eine Vollfarbe gezeichnet werden kann, zeigt seine erste Farbe statt Magenta.
-- Verläufe auf nicht transparenten Labels wurden beim Zeichnen des Textes schwarz übermalt; jetzt sind sie sichtbar.
-- Alpha-Vorschau: In Enigma2 ist Alpha invertiert (`00` = deckend, `FF` = transparent); mit aktivem *Alpha* waren deckende Farben unsichtbar und `transparent` schwarz.
-- Die Verlaufs-Eigenschaften erzeugen mit benannten Verläufen keine Fehler mehr.
 
 ## 5.2.1.0 – von Lululla
 
