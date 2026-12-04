@@ -1,5 +1,41 @@
 # 20. Changelog
 
+## 5.2.2.2 – by Lululla
+
+**Fixed**
+
+- Gradients on labels that are not transparent were covered by a black fill when the text was drawn; they are visible now.
+- Alpha preview: the Enigma2 alpha is inverted (`00` = opaque, `FF` = transparent); with *Alpha* on, opaque colors were invisible and `transparent` was black.
+- Gradient properties no longer raise errors with named gradients.
+- Default label colors (white text, transparent background) follow the Enigma2 alpha.
+
+## 5.2.2.0 – by Lululla
+
+**New**
+
+- Named gradients: a color in `<colors>` whose value is a gradient (`<color name="FullNightPanel" value="backgroundTop,surface,vertical"/>`) is drawn as a gradient wherever a label, slider, progress bar or listbox uses its name. 2 or 3 colors; a gradient may point to another named gradient.
+- Gradients with the `alphaBlend` option at the end are accepted.
+
+**Fixed**
+
+- A named gradient used where only a plain color can be drawn shows its first color instead of magenta.
+
+## 5.2.1.0 – by Lululla
+
+**New**
+
+- Reload Skin on the Box: the skin reloads without restarting Enigma2, through the companion plugin OSD Skin Reload (installed by FTP on first use). On OpenViX and OpenBH the plugin restarts the GUI.
+- Export: send only the new or changed files (listed, with a backup of the replaced ones) or the whole skin with backup.
+- Export asks to save unsaved changes first, and stops if the code editor has changes not applied.
+- Save as text in Check Skin Against Image and Screen Coverage.
+- Skin check: colors and fonts not defined in `skin.xml` or in any include; `<colors>` / `<fonts>` inside a screen.
+- Image catalogs list the colors and fonts of the image's default skins.
+
+**Fixed**
+
+- Export no longer fails with *Access denied* when Samba refuses to rename the folder; read-only files are overwritten too.
+- Export warns when the open skin is already the one on the receiver share.
+
 ## 5.2.0.0 – by Lululla
 
 **New**

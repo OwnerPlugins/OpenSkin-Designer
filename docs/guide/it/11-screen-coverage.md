@@ -33,5 +33,6 @@ Seleziona una screen per vedere a destra uno **scheletro**: una `<screen>` con i
 
 - **Add to skin** la mette in fondo alla radice della skin e la seleziona nell'albero; l'elenco passa alla screen successiva. Puoi premerlo più volte di fila. Poi sposta la screen dove vuoi (trascinamento).
 - **Copy skeleton** copia l'XML, se preferisci incollarlo tu.
+- **Salva come testo...** salva tutto il risultato in un file `.txt`, screen per screen e diviso per stato (mancanti, fallback, coperte).
 
 Annulla toglie una screen aggiunta.

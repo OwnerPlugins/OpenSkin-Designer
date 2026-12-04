@@ -1,5 +1,41 @@
 # 20. Historique des versions
 
+## 5.2.2.2 – par Lululla
+
+**Corrections**
+
+- Les dégradés des labels non transparents étaient recouverts d'un remplissage noir lors du dessin du texte ; ils sont visibles maintenant.
+- Aperçu de l'alpha : dans Enigma2 l'alpha est inversé (`00` = opaque, `FF` = transparent) ; avec *Alpha* actif, les couleurs opaques étaient invisibles et `transparent` était noir.
+- Les propriétés des dégradés ne provoquent plus d'erreur avec les dégradés nommés.
+- Les couleurs par défaut des labels (texte blanc, fond transparent) suivent l'alpha d'Enigma2.
+
+## 5.2.2.0 – par Lululla
+
+**Nouveautés**
+
+- Dégradés nommés : une couleur de `<colors>` dont la valeur est un dégradé (`<color name="FullNightPanel" value="backgroundTop,surface,vertical"/>`) est dessinée en dégradé partout où un label, slider, barre de progression ou listbox utilise son nom. 2 ou 3 couleurs ; un dégradé peut renvoyer à un autre dégradé nommé.
+- Les dégradés avec l'option `alphaBlend` à la fin sont acceptés.
+
+**Corrections**
+
+- Un dégradé nommé utilisé là où seule une couleur unie peut être dessinée affiche sa première couleur au lieu du magenta.
+
+## 5.2.1.0 – par Lululla
+
+**Nouveautés**
+
+- Reload Skin on the Box : le skin se recharge sans redémarrer Enigma2, grâce au plugin compagnon OSD Skin Reload (installé par FTP à la première utilisation). Sur OpenViX et OpenBH, le plugin redémarre l'interface.
+- Export : envoyer seulement les fichiers nouveaux ou modifiés (listés, avec sauvegarde des fichiers remplacés) ou tout le skin avec sauvegarde.
+- L'export propose d'enregistrer les modifications et s'arrête si l'éditeur de code a des modifications non appliquées.
+- Save as text dans Check Skin Against Image et Screen Coverage.
+- Vérification du skin : couleurs et polices non définies dans `skin.xml` ni dans aucun include ; `<colors>` / `<fonts>` dans un screen.
+- Les catalogues d'images listent les couleurs et polices des skins par défaut de l'image.
+
+**Corrections**
+
+- L'export n'échoue plus avec *Access denied* quand Samba refuse de renommer le dossier ; les fichiers en lecture seule sont aussi écrasés.
+- L'export avertit quand le skin ouvert est déjà celui du partage du récepteur.
+
 ## 5.2.0.0 – par Lululla
 
 **Nouveautés**

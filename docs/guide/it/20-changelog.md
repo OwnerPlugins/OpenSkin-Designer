@@ -1,5 +1,41 @@
 # 20. Changelog
 
+## 5.2.2.2 – by Lululla
+
+**Correzioni**
+
+- I gradienti sulle label non trasparenti venivano coperti da un riempimento nero quando si disegnava il testo; ora si vedono.
+- Anteprima dell'alfa: in Enigma2 l'alfa è invertito (`00` = opaco, `FF` = trasparente); con *Alfa* attivo i colori opachi erano invisibili e `transparent` era nero.
+- Le proprietà dei gradienti non danno più errore con i gradienti con nome.
+- I colori predefiniti delle label (testo bianco, sfondo trasparente) seguono l'alfa di Enigma2.
+
+## 5.2.2.0 – by Lululla
+
+**Novità**
+
+- Gradienti con nome: un colore in `<colors>` il cui valore è un gradiente (`<color name="FullNightPanel" value="backgroundTop,surface,vertical"/>`) viene disegnato sfumato ovunque label, slider, progress o listbox usano il suo nome. 2 o 3 colori; un gradiente può puntare a un altro gradiente con nome.
+- Accettati i gradienti con l'opzione `alphaBlend` in fondo.
+
+**Correzioni**
+
+- Un gradiente con nome usato dove si può disegnare solo un colore pieno mostra il primo colore invece del magenta.
+
+## 5.2.1.0 – by Lululla
+
+**Novità**
+
+- Ricarica la skin sul box: la skin si ricarica senza riavviare Enigma2, tramite il plugin compagno OSD Skin Reload (installato via FTP al primo uso). Su OpenViX e OpenBH il plugin riavvia la GUI.
+- Export: invia solo i file nuovi o modificati (con elenco e backup di quelli sostituiti) oppure tutta la skin con backup.
+- L'export chiede di salvare le modifiche non salvate e si ferma se l'editor del codice ha modifiche non applicate.
+- Salva come testo in Check Skin Against Image e Screen Coverage.
+- Controllo skin: colori e font non definiti in `skin.xml` né in alcun include; `<colors>` / `<fonts>` dentro una screen.
+- I cataloghi delle immagini elencano colori e font delle skin predefinite dell'immagine.
+
+**Correzioni**
+
+- L'export non fallisce più con *Access denied* quando Samba non permette di rinominare la cartella; vengono sovrascritti anche i file in sola lettura.
+- L'export avvisa quando la skin aperta è già quella sulla condivisione del decoder.
+
 ## 5.2.0.0 – by Lululla
 
 **Novità**
