@@ -31,6 +31,7 @@ import os
 import re
 import subprocess
 import sys
+import xml.etree.ElementTree as ET
 from collections import defaultdict
 
 ACTIONMAP_RE = re.compile(r"ActionMap$")
@@ -566,6 +567,25 @@ def scan_data_xml(data_dir):
             {k: sorted(set(v)) for k, v in sorted(display.items())})
 
 
+def default_definitions(data_dir):
+    """Colors and fonts of the skins Enigma2 always loads first (emergency and
+    subtitle skins): a skin may use these names without defining them."""
+    colors, fonts = set(), set()
+    for rel in ("skin_default/skin.xml", "skin_default.xml", "skin_subtitles.xml"):
+        full = os.path.join(data_dir, rel)
+        if not os.path.isfile(full):
+            continue
+        try:
+            root = ET.parse(full).getroot()
+        except (ET.ParseError, OSError):
+            continue
+        for section in root.findall("colors"):
+            colors.update(e.get("name") for e in section if e.tag in ("color", "gradient") and e.get("name"))
+        for section in root.findall("fonts"):
+            fonts.update(e.get("name") for e in section if e.tag in ("font", "alias") and e.get("name"))
+    return {"colors": sorted(colors), "fonts": sorted(fonts)}
+
+
 # ---------------------------------------------------------------- main
 def git_info(path):
     try:
@@ -616,6 +636,7 @@ def build(root, name, plugin_dirs):
         "components": components,
         "screens": screens,
         "defaultSkin": {"main": main_xml, "display": display_xml},
+        "defaultDefinitions": default_definitions(os.path.join(root, "data")),
         "parseErrors": errors,
     }
 

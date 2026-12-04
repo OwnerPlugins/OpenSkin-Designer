@@ -1,7 +1,7 @@
 <h1 align="center">OpenSkin Designer</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/release-v5.2.0.0-blue" alt="Release">
+  <img src="https://img.shields.io/badge/release-v5.2.1.0-blue" alt="Release">
   <a href="https://dotnet.microsoft.com/">
     <img src="https://img.shields.io/badge/.NET-10.0-purple" alt=".NET 10">
   </a>
@@ -117,6 +117,20 @@ The complete user guide (English) explains every feature, step by step:
 </table>
 
 ### Changelog
+
+## Version 5.2.1.0 by Lululla – 2026-12-04
+
+### Added
+- **Reload Skin on the Box** – after *Export Skin to Enigma2* (or from the Tools menu) the skin reloads without restarting Enigma2, through the small companion plugin **OSD Skin Reload**. On first use OpenSkin Designer installs it by FTP and restarts the GUI once. On images without skin reload (OpenViX, OpenBH) the plugin restarts the GUI instead.
+- **Export: only the changed files** – choose between sending only the new or changed files (listed in the dialog; the replaced files are kept in a backup folder) and sending the whole skin with a backup of the folder.
+- **Export saves first** – unsaved changes are saved on request before the export; changes not applied in the code editor stop the export.
+- **Save as text** in *Check Skin Against Image* and *Screen Coverage*.
+- **Colors and fonts in the skin check** – names used but not defined in `skin.xml` or in any included file are reported; `<colors>` / `<fonts>` inside a screen are flagged (Enigma2 ignores them).
+- **Image catalogs** now list the colors and fonts of the image's default skins (emergency and subtitle skins).
+
+### Fixed
+- Export no longer fails with *Access denied* when Samba refuses to rename the skin folder: the backup is made by copy and the files are overwritten in place, read-only files included.
+- Export warns when the open skin is already the one on the box share.
 
 ## Version 5.2.0.0 by Lululla – 2026-11-29
 
