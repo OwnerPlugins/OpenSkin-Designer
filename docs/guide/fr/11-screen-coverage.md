@@ -33,5 +33,6 @@ Sélectionnez un screen pour voir à droite un **squelette** : un `<screen>` ave
 
 - **Add to skin** le place à la fin de la racine du skin et le sélectionne dans l'arbre ; la liste passe au screen suivant. Vous pouvez appuyer plusieurs fois de suite. Déplacez ensuite le screen où vous voulez (glisser-déposer).
 - **Copy skeleton** copie le XML, si vous préférez le coller vous-même.
+- **Save as text...** enregistre tout le résultat dans un fichier `.txt`, screen par screen et groupé par état (manquants, fallback, couverts).
 
 Annuler retire un screen ajouté.

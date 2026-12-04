@@ -1,5 +1,21 @@
 # 20. Changelog
 
+## 5.2.1.0 – by Lululla
+
+**New**
+
+- Reload Skin on the Box: the skin reloads without restarting Enigma2, through the companion plugin OSD Skin Reload (installed by FTP on first use). On OpenViX and OpenBH the plugin restarts the GUI.
+- Export: send only the new or changed files (listed, with a backup of the replaced ones) or the whole skin with backup.
+- Export asks to save unsaved changes first, and stops if the code editor has changes not applied.
+- Save as text in Check Skin Against Image and Screen Coverage.
+- Skin check: colors and fonts not defined in `skin.xml` or in any include; `<colors>` / `<fonts>` inside a screen.
+- Image catalogs list the colors and fonts of the image's default skins.
+
+**Fixed**
+
+- Export no longer fails with *Access denied* when Samba refuses to rename the folder; read-only files are overwritten too.
+- Export warns when the open skin is already the one on the receiver share.
+
 ## 5.2.0.0 – by Lululla
 
 **New**

@@ -33,5 +33,6 @@ Wählen Sie einen Screen, um rechts ein **Gerüst** zu sehen: ein `<screen>` mit
 
 - **Add to skin** setzt es ans Ende der Skin-Wurzel und wählt es im Baum; die Liste springt zum nächsten Screen. Sie können mehrmals hintereinander drücken. Verschieben Sie den Screen danach, wohin Sie wollen (Drag & Drop).
 - **Copy skeleton** kopiert das XML, wenn Sie es lieber selbst einfügen.
+- **Save as text...** speichert das ganze Ergebnis in einer `.txt`-Datei, Screen für Screen und nach Status gruppiert (fehlend, Fallback, abgedeckt).
 
 Rückgängig entfernt einen hinzugefügten Screen.

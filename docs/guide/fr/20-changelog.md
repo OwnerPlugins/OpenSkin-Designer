@@ -1,5 +1,21 @@
 # 20. Historique des versions
 
+## 5.2.1.0 – par Lululla
+
+**Nouveautés**
+
+- Reload Skin on the Box : le skin se recharge sans redémarrer Enigma2, grâce au plugin compagnon OSD Skin Reload (installé par FTP à la première utilisation). Sur OpenViX et OpenBH, le plugin redémarre l'interface.
+- Export : envoyer seulement les fichiers nouveaux ou modifiés (listés, avec sauvegarde des fichiers remplacés) ou tout le skin avec sauvegarde.
+- L'export propose d'enregistrer les modifications et s'arrête si l'éditeur de code a des modifications non appliquées.
+- Save as text dans Check Skin Against Image et Screen Coverage.
+- Vérification du skin : couleurs et polices non définies dans `skin.xml` ni dans aucun include ; `<colors>` / `<fonts>` dans un screen.
+- Les catalogues d'images listent les couleurs et polices des skins par défaut de l'image.
+
+**Corrections**
+
+- L'export n'échoue plus avec *Access denied* quand Samba refuse de renommer le dossier ; les fichiers en lecture seule sont aussi écrasés.
+- L'export avertit quand le skin ouvert est déjà celui du partage du récepteur.
+
 ## 5.2.0.0 – par Lululla
 
 **Nouveautés**
