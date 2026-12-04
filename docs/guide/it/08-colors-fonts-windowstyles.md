@@ -27,6 +27,20 @@ Sei cifre (`#rrggbb`) vogliono dire opaco.
 
 Per colori che cambiano insieme (una versione scura e una chiara della skin), vedi [Color Profiles](12-color-profiles.md).
 
+## Gradienti
+
+Un gradiente si scrive `inizio[,centro],fine,direzione[,alphaBlend]`, con nomi di colori o valori `#aarrggbb`, per esempio `backgroundGradient="#00111318,#00090b0f,vertical"`.
+
+Un gradiente può anche avere un nome in `<colors>` ed essere usato con quel nome:
+
+```xml
+<color name="FullNightPanel" value="backgroundTop,surface,vertical"/>
+...
+<eLabel position="60,60" size="860,420" backgroundColor="FullNightPanel"/>
+```
+
+Il designer disegna i gradienti con nome su label, slider, progress e listbox, con 2 o 3 colori; un nome può puntare a un altro gradiente con nome. `alphaBlend` è accettato (l'anteprima non simula la fusione). Le parti trasparenti di un gradiente, come `transparent,surface,vertical`, appaiono trasparenti con **Alfa** attivo nella barra del designer, e scure con Alfa spento. Dove si può disegnare solo un colore pieno (sfondo di screen e widget) viene mostrato il primo colore.
+
 ## Font (Settings → Fonts)
 
 L'editor dei font elenca i `<fonts>` della skin: il file del font, il suo nome e la scala. OSD cerca i file dei font nella sua cartella `fonts`; anche i percorsi assoluti del decoder (`/usr/share/fonts/...`) vengono cercati lì, e piccole differenze nei nomi dei file (maiuscole, `_`, `-`) sono tollerate. **Preferences → Fallback font** si usa quando un font manca.

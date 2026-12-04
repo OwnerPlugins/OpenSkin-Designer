@@ -23,7 +23,36 @@ Mit gesetztem Netzwerkpfad erscheinen die Skins des Receivers in der Liste von *
 | **Tools → Import Skin from Enigma2** | Kopiert einen Skin-Ordner vom Receiver in den Ordner `skins` von OSD |
 | **Tools → Export Skin to Enigma2** | Kopiert den offenen Skin auf den Receiver |
 
-Starten Sie nach einem Export die Oberfläche des Receivers neu, um die Änderung zu sehen (siehe Telnet unten).
+### Was gesendet wird
+
+Vor dem Kopieren prüft der Export den offenen Skin:
+
+- bei **ungespeicherten Änderungen** fragt er *Save now and then export?* – **Ja** speichert und sendet, **Nein** sendet die Version auf der Festplatte;
+- bei nicht übernommenen Änderungen im **Code-Editor** bricht er ab: übernehmen Sie sie zuerst.
+
+Wenn der Skin-Ordner auf dem Receiver schon existiert, zeigt ein Fenster, wie viele Dateien neu oder geändert sind, mit ihrer Liste, und lässt Sie wählen:
+
+- **Nur geänderte Dateien senden** (Standard, schnell): Eine Datei gilt als geändert, wenn sie auf dem Receiver fehlt, eine andere Größe hat oder auf dem PC neuer ist. Die ersetzten Dateien werden vorher nach `<skin>_backup_<Datum>` kopiert.
+- **Den ganzen Skin senden**: Der Ordner auf dem Receiver wird zuerst gesichert, dann wird alles kopiert.
+
+Wenn Samba das Umbenennen des Ordners für die Sicherung verweigert, sichert OSD ihn per Kopie und überschreibt die Dateien an Ort und Stelle.
+
+## Den Skin auf dem Receiver neu laden
+
+Nach dem Export fragt OSD **Reload the skin on the box now?** (auch unter **Tools → Reload Skin on the Box**). Der Skin wird **ohne Neustart von Enigma2** neu geladen.
+
+Das Neuladen muss innerhalb von Enigma2 laufen, deshalb nutzt es ein kleines Begleit-Plugin, **OSD Skin Reload**:
+
+1. Beim ersten Mal antwortet der Receiver nicht: OSD bietet an, **das Plugin per FTP zu installieren** und die Oberfläche neu zu starten. Antworten Sie **Ja**; das ist nur einmal nötig.
+2. Danach schreibt OSD eine Signaldatei auf die Netzwerkfreigabe; das Plugin sieht sie innerhalb von 2 Sekunden, lädt den Skin neu und antwortet. OSD zeigt *Skin reloaded on the box*.
+
+| Image | Ergebnis |
+| --- | --- |
+| openATV, OpenPLi, teamBlue | der Skin wird direkt neu geladen |
+| OpenViX, OpenBH (kein Skin-Neuladen) | das Plugin startet die Oberfläche neu |
+
+Im Telnet-Log des Receivers schreibt das Plugin Zeilen, die mit `[OSDSkinReload]` beginnen. Die Plugin-Dateien liegen im Ordner `BoxPlugin` von OSD; auf dem Receiver kommen sie nach `/usr/lib/enigma2/python/Plugins/Extensions/OSDSkinReload`.
+
 
 ## Telnet *(Premium)*
 

@@ -13,9 +13,20 @@
 - **Doppio clic** su una riga (o **Go to element**) seleziona quell'elemento nell'albero e nel designer.
 - La finestra resta aperta mentre correggi la skin; ripeti il controllo quando hai finito.
 - **Copy list** copia tutto l'elenco come testo.
+- **Salva come testo...** salva l'elenco in un file `.txt` (separato da tab: si apre nel Blocco note e in Excel).
 - Passa il mouse su una riga per leggere il messaggio intero.
 
 I suggerimenti sono raggruppati: "*'alphatest' is an old name: use 'alphaTest'*" compare una volta per file, con il conteggio.
+
+## Colori e font
+
+Enigma2 legge `<colors>` e `<fonts>` dalla radice di `skin.xml` **e di ogni file incluso**, quindi un colore definito in un include vale in tutte le screen. Il controllo li raccoglie tutti, aggiunge i nomi che l'immagine definisce da sola (per esempio `key_red`, e i colori e i font delle skin predefinite dell'immagine) e segnala:
+
+- un **colore** usato in un attributo (`foregroundColor`, `backgroundColor`, gradienti, window style) ma mai definito: Enigma2 si ferma con un errore della skin;
+- un **font** o alias usato in `font="Nome;dimensione"` ma mai definito: il testo non si vede o la skin non si carica;
+- un blocco `<colors>` o `<fonts>` messo **dentro una screen**: Enigma2 lo ignora, spostalo nella radice di `skin.xml` o di un include.
+
+Quando il catalogo non conosce la skin predefinita dell'immagine (OpenViX e OpenBH la tengono in un altro repository) queste righe sono avvisi, con la nota *Potrebbe venire dalla skin predefinita dell'immagine*.
 
 ## Componenti della skin
 

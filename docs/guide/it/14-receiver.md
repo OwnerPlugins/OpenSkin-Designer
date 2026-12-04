@@ -23,7 +23,36 @@ Con un percorso di rete impostato, le skin del decoder compaiono nell'elenco di 
 | **Tools → Import Skin from Enigma2** | Copia una cartella skin dal decoder nella cartella `skins` di OSD |
 | **Tools → Export Skin to Enigma2** | Copia la skin aperta sul decoder |
 
-Dopo un export, riavvia l'interfaccia del decoder per vedere la modifica (vedi Telnet sotto).
+### Cosa viene inviato
+
+Prima di copiare, l'export controlla la skin aperta:
+
+- con **modifiche non salvate** chiede *Salvare adesso e poi esportare?* – **Sì** salva e invia, **No** invia la versione già sul disco;
+- con modifiche nell'**editor del codice** non ancora applicate si ferma: applicale prima.
+
+Se la cartella della skin esiste già sul decoder, una finestra mostra quanti file sono nuovi o modificati, con l'elenco, e ti fa scegliere:
+
+- **Invia solo i file modificati** (predefinito, veloce): un file conta come modificato se manca sul decoder, ha un'altra dimensione o è più recente sul PC. I file che sostituisce vengono prima copiati in `<skin>_backup_<data>`.
+- **Invia tutta la skin**: prima si fa il backup della cartella sul decoder, poi si copia tutto.
+
+Se Samba non permette di rinominare la cartella per il backup, OSD fa il backup copiandola e sovrascrive i file al loro posto.
+
+## Ricaricare la skin sul decoder
+
+Dopo l'export OSD chiede **Ricaricare adesso la skin sul box?** (anche da **Tools → Ricarica la skin sul box**). La skin si ricarica **senza riavviare Enigma2**.
+
+La ricarica deve girare dentro Enigma2, per questo usa un piccolo plugin compagno, **OSD Skin Reload**:
+
+1. La prima volta il decoder non risponde: OSD propone di **installare il plugin via FTP** e riavviare la GUI. Rispondi **Sì**; serve una sola volta.
+2. Da quel momento OSD scrive un file segnale sulla condivisione di rete; il plugin lo vede entro 2 secondi, ricarica la skin e risponde. OSD mostra *Skin ricaricata sul box*.
+
+| Immagine | Risultato |
+| --- | --- |
+| openATV, OpenPLi, teamBlue | la skin si ricarica al volo |
+| OpenViX, OpenBH (senza ricarica della skin) | il plugin riavvia la GUI |
+
+Nel log Telnet del decoder il plugin scrive righe che iniziano con `[OSDSkinReload]`. I file del plugin sono nella cartella `BoxPlugin` di OSD; sul decoder vanno in `/usr/lib/enigma2/python/Plugins/Extensions/OSDSkinReload`.
+
 
 ## Telnet *(premium)*
 

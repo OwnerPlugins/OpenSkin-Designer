@@ -33,5 +33,6 @@ Select a screen to see a **skeleton** on the right: a `<screen>` with the right 
 
 - **Add to skin** puts it at the end of the skin root and selects it in the tree; the list moves to the next screen. You can press it several times in a row. Move the screen afterwards where you want it (drag and drop).
 - **Copy skeleton** copies the XML, if you prefer to paste it yourself.
+- **Save as text...** saves the whole result to a `.txt` file, screen by screen and grouped by state (missing, fallback, covered).
 
 Undo removes an added screen.

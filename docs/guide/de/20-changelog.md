@@ -1,5 +1,35 @@
 # 20. Versionsgeschichte
 
+## 5.2.2.0 – von Lululla
+
+**Neu**
+
+- Benannte Verläufe: Eine Farbe in `<colors>`, deren Wert ein Verlauf ist (`<color name="FullNightPanel" value="backgroundTop,surface,vertical"/>`), wird überall als Verlauf gezeichnet, wo ein Label, Slider, Fortschrittsbalken oder eine Listbox ihren Namen verwendet. 2 oder 3 Farben; ein Verlauf darf auf einen anderen benannten Verlauf zeigen.
+- Verläufe mit der Option `alphaBlend` am Ende werden akzeptiert.
+
+**Behoben**
+
+- Ein benannter Verlauf, der dort verwendet wird, wo nur eine Vollfarbe gezeichnet werden kann, zeigt seine erste Farbe statt Magenta.
+- Verläufe auf nicht transparenten Labels wurden beim Zeichnen des Textes schwarz übermalt; jetzt sind sie sichtbar.
+- Alpha-Vorschau: In Enigma2 ist Alpha invertiert (`00` = deckend, `FF` = transparent); mit aktivem *Alpha* waren deckende Farben unsichtbar und `transparent` schwarz.
+- Die Verlaufs-Eigenschaften erzeugen mit benannten Verläufen keine Fehler mehr.
+
+## 5.2.1.0 – von Lululla
+
+**Neu**
+
+- Reload Skin on the Box: Der Skin wird ohne Neustart von Enigma2 neu geladen, über das Begleit-Plugin OSD Skin Reload (beim ersten Mal per FTP installiert). Auf OpenViX und OpenBH startet das Plugin die Oberfläche neu.
+- Export: nur neue oder geänderte Dateien senden (mit Liste und Sicherung der ersetzten) oder den ganzen Skin mit Sicherung.
+- Der Export bietet an, ungespeicherte Änderungen zu speichern, und bricht ab, wenn der Code-Editor nicht übernommene Änderungen hat.
+- Save as text in Check Skin Against Image und Screen Coverage.
+- Skin-Prüfung: Farben und Schriften, die weder in `skin.xml` noch in einem Include definiert sind; `<colors>` / `<fonts>` innerhalb eines Screens.
+- Die Image-Kataloge listen die Farben und Schriften der Standard-Skins des Images.
+
+**Behoben**
+
+- Der Export scheitert nicht mehr mit *Access denied*, wenn Samba das Umbenennen des Ordners verweigert; schreibgeschützte Dateien werden ebenfalls überschrieben.
+- Der Export warnt, wenn der offene Skin bereits der auf der Receiver-Freigabe ist.
+
 ## 5.2.0.0 – von Lululla
 
 **Neu**
