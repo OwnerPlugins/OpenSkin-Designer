@@ -1,5 +1,14 @@
 # 20. Changelog
 
+## 5.2.2.2 – by Lululla
+
+**Correzioni**
+
+- I gradienti sulle label non trasparenti venivano coperti da un riempimento nero quando si disegnava il testo; ora si vedono.
+- Anteprima dell'alfa: in Enigma2 l'alfa è invertito (`00` = opaco, `FF` = trasparente); con *Alfa* attivo i colori opachi erano invisibili e `transparent` era nero.
+- Le proprietà dei gradienti non danno più errore con i gradienti con nome.
+- I colori predefiniti delle label (testo bianco, sfondo trasparente) seguono l'alfa di Enigma2.
+
 ## 5.2.2.0 – by Lululla
 
 **Novità**
@@ -10,9 +19,6 @@
 **Correzioni**
 
 - Un gradiente con nome usato dove si può disegnare solo un colore pieno mostra il primo colore invece del magenta.
-- I gradienti sulle label non trasparenti venivano coperti da un riempimento nero quando si disegnava il testo; ora si vedono.
-- Anteprima dell'alfa: in Enigma2 l'alfa è invertito (`00` = opaco, `FF` = trasparente); con *Alfa* attivo i colori opachi erano invisibili e `transparent` era nero.
-- Le proprietà dei gradienti non danno più errore con i gradienti con nome.
 
 ## 5.2.1.0 – by Lululla
 

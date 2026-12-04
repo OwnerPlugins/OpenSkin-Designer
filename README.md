@@ -1,7 +1,7 @@
 <h1 align="center">OpenSkin Designer</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/release-v5.2.2.0-blue" alt="Release">
+  <img src="https://img.shields.io/badge/release-v5.2.2.2-blue" alt="Release">
   <a href="https://dotnet.microsoft.com/">
     <img src="https://img.shields.io/badge/.NET-10.0-purple" alt=".NET 10">
   </a>
@@ -118,6 +118,15 @@ The complete user guide (English) explains every feature, step by step:
 
 ### Changelog
 
+## Version 5.2.2.2 by Lululla – 2026-12-04
+
+### Fixed
+
+- Gradients on labels that are not transparent were covered by a black fill when the text was drawn; they are visible now (also gradients written out).
+- Alpha preview: the Enigma2 alpha is inverted (`00` = opaque, `FF` = transparent). With *Alpha* on, opaque colors were invisible and `transparent` was black.
+- Gradient properties in the property grid no longer raise errors with named gradients.
+- Default label colors (white text, transparent background) follow the Enigma2 alpha.
+
 ## Version 5.2.2.0 by Lululla – 2026-12-04
 
 ### Added
@@ -126,9 +135,6 @@ The complete user guide (English) explains every feature, step by step:
 
 ### Fixed
 - A named gradient used where only a plain color can be drawn shows its first color instead of magenta.
-- Gradients on labels that are not transparent were covered by a black fill when the text was drawn; they are visible now (also gradients written out).
-- Alpha preview: the Enigma2 alpha is inverted (`00` = opaque, `FF` = transparent). With *Alpha* on, opaque colors were invisible and `transparent` was black.
-- Gradient properties in the property grid no longer raise errors with named gradients.
 
 ## Version 5.2.1.0 by Lululla – 2026-12-04
 
