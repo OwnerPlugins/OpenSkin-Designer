@@ -10,6 +10,9 @@
 **Fixed**
 
 - A named gradient used where only a plain color can be drawn shows its first color instead of magenta.
+- Gradients on labels that are not transparent were covered by a black fill when the text was drawn; they are visible now.
+- Alpha preview: the Enigma2 alpha is inverted (`00` = opaque, `FF` = transparent); with *Alpha* on, opaque colors were invisible and `transparent` was black.
+- Gradient properties no longer raise errors with named gradients.
 
 ## 5.2.1.0 – by Lululla
 

@@ -10,6 +10,9 @@
 **Corrections**
 
 - Un dégradé nommé utilisé là où seule une couleur unie peut être dessinée affiche sa première couleur au lieu du magenta.
+- Les dégradés des labels non transparents étaient recouverts d'un remplissage noir lors du dessin du texte ; ils sont visibles maintenant.
+- Aperçu de l'alpha : dans Enigma2 l'alpha est inversé (`00` = opaque, `FF` = transparent) ; avec *Alpha* actif, les couleurs opaques étaient invisibles et `transparent` était noir.
+- Les propriétés des dégradés ne provoquent plus d'erreur avec les dégradés nommés.
 
 ## 5.2.1.0 – par Lululla
 
