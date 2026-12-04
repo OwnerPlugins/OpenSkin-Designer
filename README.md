@@ -1,7 +1,7 @@
 <h1 align="center">OpenSkin Designer</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/release-v5.2.1.0-blue" alt="Release">
+  <img src="https://img.shields.io/badge/release-v5.2.2.0-blue" alt="Release">
   <a href="https://dotnet.microsoft.com/">
     <img src="https://img.shields.io/badge/.NET-10.0-purple" alt=".NET 10">
   </a>
@@ -117,6 +117,15 @@ The complete user guide (English) explains every feature, step by step:
 </table>
 
 ### Changelog
+
+## Version 5.2.2.0 by Lululla – 2026-12-04
+
+### Added
+- **Named gradients** – a color in `<colors>` whose value is a gradient, for example `<color name="FullNightPanel" value="backgroundTop,surface,vertical"/>`, is drawn as a gradient wherever a label, slider, progress bar or listbox uses its name (`backgroundColor` or `backgroundGradient`). 2 or 3 colors; a gradient may point to another named gradient.
+- Gradients with the `alphaBlend` option at the end are accepted (the preview ignores the blending).
+
+### Fixed
+- A named gradient used where only a plain color can be drawn shows its first color instead of magenta.
 
 ## Version 5.2.1.0 by Lululla – 2026-12-04
 

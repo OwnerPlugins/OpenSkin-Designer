@@ -27,6 +27,20 @@ Six chiffres (`#rrggbb`) signifient opaque.
 
 Pour des couleurs qui changent ensemble (une version sombre et une claire du skin), voir [Color Profiles](12-color-profiles.md).
 
+## Dégradés
+
+Un dégradé s'écrit `début[,milieu],fin,direction[,alphaBlend]`, avec des noms de couleurs ou des valeurs `#aarrggbb`, par exemple `backgroundGradient="#00111318,#00090b0f,vertical"`.
+
+Un dégradé peut aussi recevoir un nom dans `<colors>` et être utilisé par ce nom :
+
+```xml
+<color name="FullNightPanel" value="backgroundTop,surface,vertical"/>
+...
+<eLabel position="60,60" size="860,420" backgroundColor="FullNightPanel"/>
+```
+
+Le designer dessine les dégradés nommés sur les labels, sliders, barres de progression et listbox, avec 2 ou 3 couleurs ; un nom peut renvoyer à un autre dégradé nommé. `alphaBlend` est accepté mais l'aperçu ignore le mélange, et les parties transparentes apparaissent sombres. Là où seule une couleur unie peut être dessinée (fond des screens et widgets), la première couleur est affichée.
+
 ## Polices (Settings → Fonts)
 
 L'éditeur de polices liste les `<fonts>` du skin : le fichier de police, son nom et son échelle. OSD cherche les fichiers de police dans son dossier `fonts` ; les chemins absolus du récepteur (`/usr/share/fonts/...`) y sont aussi recherchés, et les petites différences de noms de fichiers (majuscules, `_`, `-`) sont tolérées. **Preferences → Fallback font** est utilisée quand une police manque.

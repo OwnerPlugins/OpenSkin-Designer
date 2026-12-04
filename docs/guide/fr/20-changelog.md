@@ -1,5 +1,16 @@
 # 20. Historique des versions
 
+## 5.2.2.0 – par Lululla
+
+**Nouveautés**
+
+- Dégradés nommés : une couleur de `<colors>` dont la valeur est un dégradé (`<color name="FullNightPanel" value="backgroundTop,surface,vertical"/>`) est dessinée en dégradé partout où un label, slider, barre de progression ou listbox utilise son nom. 2 ou 3 couleurs ; un dégradé peut renvoyer à un autre dégradé nommé.
+- Les dégradés avec l'option `alphaBlend` à la fin sont acceptés.
+
+**Corrections**
+
+- Un dégradé nommé utilisé là où seule une couleur unie peut être dessinée affiche sa première couleur au lieu du magenta.
+
 ## 5.2.1.0 – par Lululla
 
 **Nouveautés**

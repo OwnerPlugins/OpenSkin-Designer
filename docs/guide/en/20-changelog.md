@@ -1,5 +1,16 @@
 # 20. Changelog
 
+## 5.2.2.0 – by Lululla
+
+**New**
+
+- Named gradients: a color in `<colors>` whose value is a gradient (`<color name="FullNightPanel" value="backgroundTop,surface,vertical"/>`) is drawn as a gradient wherever a label, slider, progress bar or listbox uses its name. 2 or 3 colors; a gradient may point to another named gradient.
+- Gradients with the `alphaBlend` option at the end are accepted.
+
+**Fixed**
+
+- A named gradient used where only a plain color can be drawn shows its first color instead of magenta.
+
 ## 5.2.1.0 – by Lululla
 
 **New**

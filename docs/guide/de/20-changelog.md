@@ -1,5 +1,16 @@
 # 20. Versionsgeschichte
 
+## 5.2.2.0 – von Lululla
+
+**Neu**
+
+- Benannte Verläufe: Eine Farbe in `<colors>`, deren Wert ein Verlauf ist (`<color name="FullNightPanel" value="backgroundTop,surface,vertical"/>`), wird überall als Verlauf gezeichnet, wo ein Label, Slider, Fortschrittsbalken oder eine Listbox ihren Namen verwendet. 2 oder 3 Farben; ein Verlauf darf auf einen anderen benannten Verlauf zeigen.
+- Verläufe mit der Option `alphaBlend` am Ende werden akzeptiert.
+
+**Behoben**
+
+- Ein benannter Verlauf, der dort verwendet wird, wo nur eine Vollfarbe gezeichnet werden kann, zeigt seine erste Farbe statt Magenta.
+
 ## 5.2.1.0 – von Lululla
 
 **Neu**

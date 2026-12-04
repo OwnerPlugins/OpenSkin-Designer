@@ -1,5 +1,16 @@
 # 20. Changelog
 
+## 5.2.2.0 – by Lululla
+
+**Novità**
+
+- Gradienti con nome: un colore in `<colors>` il cui valore è un gradiente (`<color name="FullNightPanel" value="backgroundTop,surface,vertical"/>`) viene disegnato sfumato ovunque label, slider, progress o listbox usano il suo nome. 2 o 3 colori; un gradiente può puntare a un altro gradiente con nome.
+- Accettati i gradienti con l'opzione `alphaBlend` in fondo.
+
+**Correzioni**
+
+- Un gradiente con nome usato dove si può disegnare solo un colore pieno mostra il primo colore invece del magenta.
+
 ## 5.2.1.0 – by Lululla
 
 **Novità**

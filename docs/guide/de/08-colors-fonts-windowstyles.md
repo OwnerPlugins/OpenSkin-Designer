@@ -27,6 +27,20 @@ Sechs Stellen (`#rrggbb`) bedeuten deckend.
 
 Für Farben, die sich gemeinsam ändern (eine dunkle und eine helle Version des Skins), siehe [Color Profiles](12-color-profiles.md).
 
+## Farbverläufe
+
+Ein Verlauf wird als `Start[,Mitte],Ende,Richtung[,alphaBlend]` geschrieben, mit Farbnamen oder `#aarrggbb`-Werten, zum Beispiel `backgroundGradient="#00111318,#00090b0f,vertical"`.
+
+Ein Verlauf kann in `<colors>` auch einen Namen bekommen und über diesen Namen verwendet werden:
+
+```xml
+<color name="FullNightPanel" value="backgroundTop,surface,vertical"/>
+...
+<eLabel position="60,60" size="860,420" backgroundColor="FullNightPanel"/>
+```
+
+Der Designer zeichnet benannte Verläufe auf Labels, Slidern, Fortschrittsbalken und Listboxen, mit 2 oder 3 Farben; ein Name darf auf einen anderen benannten Verlauf zeigen. `alphaBlend` wird akzeptiert, die Vorschau ignoriert aber die Überblendung, und transparente Teile erscheinen dunkel. Wo nur eine Vollfarbe gezeichnet werden kann (Hintergrund von Screens und Widgets), wird die erste Farbe gezeigt.
+
 ## Schriften (Settings → Fonts)
 
 Der Schrift-Editor listet die `<fonts>` des Skins: Schriftdatei, Name und Skalierung. OSD sucht Schriftdateien in seinem Ordner `fonts`; auch absolute Receiver-Pfade (`/usr/share/fonts/...`) werden dort gesucht, und kleine Unterschiede in Dateinamen (Groß-/Kleinschreibung, `_`, `-`) werden toleriert. **Preferences → Fallback font** wird verwendet, wenn eine Schrift fehlt.
