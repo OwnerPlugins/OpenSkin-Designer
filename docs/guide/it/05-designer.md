@@ -27,7 +27,7 @@ Il designer disegna la screen selezionata con i colori, i font, le immagini e il
 | **Marker** | Cornici intorno agli elementi |
 | **Show all** | Mostra o nasconde tutti gli elementi |
 | Pulsanti Screen / Label / Pixmap / Widget / Panel | Mostrano o nascondono un tipo di elemento |
-| **Alpha** | Disegna la trasparenza come sul decoder |
+| **Alpha** | Disegna la trasparenza come sul decoder (alfa di Enigma2: `00` = opaco, `FF` = trasparente) |
 | **Fading** | Sfuma gli elementi che non hai sotto il mouse |
 | **Conditional widgets** | Widget che compaiono solo in certi casi: **All**, **Default**, **None** o **random** |
 | **Crosshair** | Linee guida che seguono il mouse, per posizionare con precisione |

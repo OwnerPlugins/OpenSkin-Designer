@@ -39,7 +39,7 @@ Ein Verlauf kann in `<colors>` auch einen Namen bekommen und über diesen Namen 
 <eLabel position="60,60" size="860,420" backgroundColor="FullNightPanel"/>
 ```
 
-Der Designer zeichnet benannte Verläufe auf Labels, Slidern, Fortschrittsbalken und Listboxen, mit 2 oder 3 Farben; ein Name darf auf einen anderen benannten Verlauf zeigen. `alphaBlend` wird akzeptiert, die Vorschau ignoriert aber die Überblendung, und transparente Teile erscheinen dunkel. Wo nur eine Vollfarbe gezeichnet werden kann (Hintergrund von Screens und Widgets), wird die erste Farbe gezeigt.
+Der Designer zeichnet benannte Verläufe auf Labels, Slidern, Fortschrittsbalken und Listboxen, mit 2 oder 3 Farben; ein Name darf auf einen anderen benannten Verlauf zeigen. `alphaBlend` wird akzeptiert (die Vorschau simuliert die Überblendung nicht). Transparente Teile eines Verlaufs, etwa `transparent,surface,vertical`, erscheinen transparent, wenn **Alpha** in der Designer-Leiste aktiv ist, und dunkel, wenn es aus ist. Wo nur eine Vollfarbe gezeichnet werden kann (Hintergrund von Screens und Widgets), wird die erste Farbe gezeigt.
 
 ## Schriften (Settings → Fonts)
 

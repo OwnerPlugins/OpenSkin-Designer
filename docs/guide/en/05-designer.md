@@ -27,7 +27,7 @@ The designer draws the selected screen with the skin's colors, fonts, images and
 | **Marker** | Frames around the elements |
 | **Show all** | Show or hide all elements |
 | Screen / Label / Pixmap / Widget / Panel buttons | Show or hide one type of element |
-| **Alpha** | Draw transparency as on the receiver |
+| **Alpha** | Draw transparency as on the receiver (Enigma2 alpha: `00` = opaque, `FF` = transparent) |
 | **Fading** | Fade the elements you are not hovering |
 | **Conditional widgets** | Widgets that appear only in some cases: **All**, **Default**, **None** or **random** |
 | **Crosshair** | Guide lines that follow the mouse, for exact placing |

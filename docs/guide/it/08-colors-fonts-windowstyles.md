@@ -39,7 +39,7 @@ Un gradiente può anche avere un nome in `<colors>` ed essere usato con quel nom
 <eLabel position="60,60" size="860,420" backgroundColor="FullNightPanel"/>
 ```
 
-Il designer disegna i gradienti con nome su label, slider, progress e listbox, con 2 o 3 colori; un nome può puntare a un altro gradiente con nome. `alphaBlend` è accettato ma l'anteprima ignora la fusione, e le parti trasparenti del gradiente appaiono scure. Dove si può disegnare solo un colore pieno (sfondo di screen e widget) viene mostrato il primo colore.
+Il designer disegna i gradienti con nome su label, slider, progress e listbox, con 2 o 3 colori; un nome può puntare a un altro gradiente con nome. `alphaBlend` è accettato (l'anteprima non simula la fusione). Le parti trasparenti di un gradiente, come `transparent,surface,vertical`, appaiono trasparenti con **Alfa** attivo nella barra del designer, e scure con Alfa spento. Dove si può disegnare solo un colore pieno (sfondo di screen e widget) viene mostrato il primo colore.
 
 ## Font (Settings → Fonts)
 

@@ -27,7 +27,7 @@ Le designer dessine le screen sélectionné avec les couleurs, polices, images e
 | **Marker** | Cadres autour des éléments |
 | **Show all** | Affiche ou masque tous les éléments |
 | Boutons Screen / Label / Pixmap / Widget / Panel | Affichent ou masquent un type d'élément |
-| **Alpha** | Dessine la transparence comme sur le récepteur |
+| **Alpha** | Dessine la transparence comme sur le récepteur (alpha Enigma2 : `00` = opaque, `FF` = transparent) |
 | **Fading** | Estompe les éléments qui ne sont pas sous la souris |
 | **Conditional widgets** | Widgets qui n'apparaissent que dans certains cas : **All**, **Default**, **None** ou **random** |
 | **Crosshair** | Lignes guides qui suivent la souris, pour un placement précis |

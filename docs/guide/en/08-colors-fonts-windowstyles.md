@@ -39,7 +39,7 @@ A gradient can also get a name in `<colors>` and be used by that name:
 <eLabel position="60,60" size="860,420" backgroundColor="FullNightPanel"/>
 ```
 
-The designer draws named gradients on labels, sliders, progress bars and listboxes, with 2 or 3 colors; a name may point to another named gradient. `alphaBlend` is accepted but the preview ignores the blending, and transparent parts of a gradient are shown dark. Where only a plain color can be drawn (screen and widget backgrounds), the first color is shown.
+The designer draws named gradients on labels, sliders, progress bars and listboxes, with 2 or 3 colors; a name may point to another named gradient. `alphaBlend` is accepted (the preview does not simulate the blending). Transparent parts of a gradient, such as `transparent,surface,vertical`, are shown as transparent when **Alpha** is on in the designer toolbar, and dark when it is off. Where only a plain color can be drawn (screen and widget backgrounds), the first color is shown.
 
 ## Fonts (Settings → Fonts)
 

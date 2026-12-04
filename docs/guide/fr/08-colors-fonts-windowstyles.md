@@ -39,7 +39,7 @@ Un dégradé peut aussi recevoir un nom dans `<colors>` et être utilisé par ce
 <eLabel position="60,60" size="860,420" backgroundColor="FullNightPanel"/>
 ```
 
-Le designer dessine les dégradés nommés sur les labels, sliders, barres de progression et listbox, avec 2 ou 3 couleurs ; un nom peut renvoyer à un autre dégradé nommé. `alphaBlend` est accepté mais l'aperçu ignore le mélange, et les parties transparentes apparaissent sombres. Là où seule une couleur unie peut être dessinée (fond des screens et widgets), la première couleur est affichée.
+Le designer dessine les dégradés nommés sur les labels, sliders, barres de progression et listbox, avec 2 ou 3 couleurs ; un nom peut renvoyer à un autre dégradé nommé. `alphaBlend` est accepté (l'aperçu ne simule pas le mélange). Les parties transparentes d'un dégradé, comme `transparent,surface,vertical`, apparaissent transparentes quand **Alpha** est actif dans la barre du designer, et sombres quand il est désactivé. Là où seule une couleur unie peut être dessinée (fond des screens et widgets), la première couleur est affichée.
 
 ## Polices (Settings → Fonts)
 

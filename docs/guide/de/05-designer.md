@@ -27,7 +27,7 @@ Der Designer zeichnet den gewählten Screen mit den Farben, Schriften, Bildern u
 | **Marker** | Rahmen um die Elemente |
 | **Show all** | Alle Elemente ein- oder ausblenden |
 | Schaltflächen Screen / Label / Pixmap / Widget / Panel | Eine Elementart ein- oder ausblenden |
-| **Alpha** | Transparenz wie auf dem Receiver zeichnen |
+| **Alpha** | Transparenz wie auf dem Receiver zeichnen (Enigma2-Alpha: `00` = deckend, `FF` = transparent) |
 | **Fading** | Elemente abblenden, die nicht unter der Maus sind |
 | **Conditional widgets** | Widgets, die nur in bestimmten Fällen erscheinen: **All**, **Default**, **None** oder **random** |
 | **Crosshair** | Hilfslinien, die der Maus folgen, für genaues Platzieren |
