@@ -1,0 +1,11003 @@
+{
+ "images": [
+  "openatv",
+  "openpli",
+  "openvix",
+  "openbh",
+  "teamblue",
+  "hdsatelit",
+  "openspa"
+ ],
+ "common": {
+  "attributes": [
+   "alphatest",
+   "backgroundColor",
+   "backgroundColorSelected",
+   "backgroundPixmap",
+   "borderColor",
+   "borderWidth",
+   "cornerRadius",
+   "enableWrapAround",
+   "flags",
+   "font",
+   "foregroundColor",
+   "foregroundColorSelected",
+   "halign",
+   "itemCornerRadius",
+   "itemCornerRadiusSelected",
+   "itemHeight",
+   "itemWidth",
+   "noWrap",
+   "orientation",
+   "pixmap",
+   "pointer",
+   "position",
+   "scale",
+   "scaleFlags",
+   "scrollbarMode",
+   "scrollbarSliderBorderColor",
+   "scrollbarSliderBorderWidth",
+   "scrollbarSliderForegroundColor",
+   "scrollbarWidth",
+   "secondfont",
+   "seek_pointer",
+   "selectionDisabled",
+   "selectionPixmap",
+   "shadowColor",
+   "shadowOffset",
+   "size",
+   "text",
+   "textOffset",
+   "title",
+   "transparent",
+   "valign",
+   "widgetBorderColor",
+   "widgetBorderWidth",
+   "zPosition"
+  ],
+  "xmlTags": [
+   "alias",
+   "borderset",
+   "color",
+   "colors",
+   "convert",
+   "font",
+   "fonts",
+   "output",
+   "panel",
+   "parameter",
+   "parameters",
+   "pixmap",
+   "resolution",
+   "screen",
+   "sub",
+   "subtitles",
+   "title",
+   "widget",
+   "windowstyle"
+  ],
+  "renderers": [
+   "Canvas",
+   "FixedLabel",
+   "FrontpanelLed",
+   "Label",
+   "Listbox",
+   "Picon",
+   "Pig",
+   "Pixmap",
+   "PositionGauge",
+   "Progress",
+   "Renderer"
+  ],
+  "converters": [
+   "ClockToText",
+   "Combine",
+   "ConditionalShowHide",
+   "ConfigEntryTest",
+   "Converter",
+   "EventName",
+   "EventTime",
+   "FrontendInfo",
+   "genre",
+   "MenuEntryCompare",
+   "MovieInfo",
+   "Poll",
+   "ProgressToText",
+   "RdsInfo",
+   "RemainingToText",
+   "SensorToText",
+   "ServiceInfo",
+   "ServiceName",
+   "ServicePosition",
+   "ServiceTime",
+   "StaticMultiList",
+   "StaticText",
+   "Streaming",
+   "Streaming2",
+   "StringList",
+   "StringListSelection",
+   "TemplatedMultiContent",
+   "TunerInfo",
+   "ValueBitTest",
+   "ValueRange",
+   "ValueToPixmap",
+   "VfdDisplay"
+  ],
+  "sources": [
+   "Boolean",
+   "CanvasSource",
+   "Clock",
+   "Config",
+   "CurrentService",
+   "Event",
+   "EventInfo",
+   "FrontendInfo",
+   "FrontendStatus",
+   "List",
+   "Progress",
+   "RdsDecoder",
+   "RecordState",
+   "Sensor",
+   "ServiceEvent",
+   "ServiceList",
+   "Source",
+   "StaticText",
+   "StreamService",
+   "TunerInfo"
+  ],
+  "screenNames": [
+   "AudioSelection",
+   "BouquetSelector",
+   "ChannelContextMenu",
+   "ChannelSelection",
+   "ChannelSelectionBase",
+   "ChannelSelectionRadio",
+   "ChoiceBox",
+   "CiSelection",
+   "Console",
+   "Dish",
+   "EPGSelection",
+   "EPGSelectionMulti",
+   "EventView",
+   "EventViewEPGSelect",
+   "EventViewSimple",
+   "FactoryReset",
+   "FixedMenu",
+   "Globals",
+   "HarddiskSelection",
+   "HelpMenu",
+   "InfoBar",
+   "InfoBarMoviePlayerSummary",
+   "InfoBarSummary",
+   "InputBox",
+   "InputDeviceSelection",
+   "InputDeviceSetup",
+   "JobView",
+   "LocationBox",
+   "Menu",
+   "menu_",
+   "MessageBox",
+   "MinuteInput",
+   "MMIDialog",
+   "MovieContextMenu",
+   "MoviePlayer",
+   "MovieSelection",
+   "Mute",
+   "NimSelection",
+   "NimSetup",
+   "NumberZap",
+   "NumericalTextInputHelpDialog",
+   "ParentalControlChangePin",
+   "ParentalControlSetup",
+   "PictureInPicture",
+   "PinInput",
+   "PiPSetup",
+   "PluginBrowser",
+   "PluginBrowserSummary",
+   "PVRState",
+   "QuickSubtitlesConfigMenu",
+   "QuitMainloopScreen",
+   "RadioInfoBar",
+   "RassInteractive",
+   "RdsInfoDisplay",
+   "ScanSetup",
+   "Scart",
+   "Screensaver",
+   "ScreenSummary",
+   "SecondInfoBar",
+   "ServiceScan",
+   "ServiceScanSummary",
+   "SessionGlobals",
+   "Setup",
+   "SetupSummary",
+   "SimpleChannelSelection",
+   "Standby",
+   "StandbySummary",
+   "StartWizard",
+   "SubtitleDisplay",
+   "SubtitleSelection",
+   "TextBox",
+   "TimeDateInput",
+   "TimerEditList",
+   "TimerEntry",
+   "TimerLog",
+   "TimerSanityConflict",
+   "TimerSelection",
+   "TimeshiftLocationBox",
+   "TimeshiftState",
+   "TryQuitMainloop",
+   "UnhandledKey",
+   "VirtualKeyBoard",
+   "Volume",
+   "Wizard",
+   "WizardLanguage",
+   "WizardSummary"
+  ]
+ },
+ "onlyIn": {
+  "attributes": {
+   "openatv": [
+    "base"
+   ],
+   "openpli": [],
+   "openvix": [
+    "carousel",
+    "carouselCenterHeight",
+    "carouselCenterWidth",
+    "carouselFocus",
+    "carouselZoom",
+    "ellipsis",
+    "headerBackgroundColor",
+    "headerHalign",
+    "headerHeight",
+    "headerLineColor",
+    "headerLineMargin",
+    "headerLineStyle",
+    "headerLineThickness",
+    "headerTextOffset",
+    "headerValign",
+    "itemSpacingX",
+    "itemSpacingY",
+    "scrollType",
+    "stackCross",
+    "stackFill"
+   ],
+   "openbh": [],
+   "teamblue": [],
+   "hdsatelit": [
+    "id",
+    "itemBorderColorSelected",
+    "itemBorderWidthSelected",
+    "selectionBackgroundColor",
+    "selectionForegroundColor",
+    "valueColor"
+   ],
+   "openspa": []
+  },
+  "xmlTags": {
+   "openatv": [],
+   "openpli": [],
+   "openvix": [
+    "item",
+    "row",
+    "servicelisttemplates",
+    "stack"
+   ],
+   "openbh": [],
+   "teamblue": [],
+   "hdsatelit": [
+    "applet",
+    "eLabel",
+    "ePixmap",
+    "hdsparameters"
+   ],
+   "openspa": []
+  },
+  "renderers": {
+   "openatv": [],
+   "openpli": [],
+   "openvix": [],
+   "openbh": [
+    "Bhclock"
+   ],
+   "teamblue": [
+    "OMMetrixWeatherWidget",
+    "OMNextEvent",
+    "PiconLCD",
+    "PiconX",
+    "Volume2Text"
+   ],
+   "hdsatelit": [
+    "BoxLogo",
+    "HdsRandatoareStraine",
+    "HdsSysIcon",
+    "ZZPicon"
+   ],
+   "openspa": [
+    "PiconUni",
+    "RunningTextSpa"
+   ]
+  },
+  "converters": {
+   "openatv": [],
+   "openpli": [],
+   "openvix": [],
+   "openbh": [
+    "YWeather"
+   ],
+   "teamblue": [
+    "OMMetrixWeather",
+    "PaxCaidDisplay",
+    "PaxRefString",
+    "STBInfo"
+   ],
+   "hdsatelit": [
+    "EGExtraInfo",
+    "HdsAccesTema",
+    "HdsCommon",
+    "HdsConvertoareStraine",
+    "HdsInfo",
+    "HdsInfoTehnice",
+    "HdsLang",
+    "HdsLang_ar",
+    "HdsLang_bg",
+    "HdsLang_ca",
+    "HdsLang_cs",
+    "HdsLang_da",
+    "HdsLang_de",
+    "HdsLang_el",
+    "HdsLang_es",
+    "HdsLang_et",
+    "HdsLang_fa",
+    "HdsLang_fi",
+    "HdsLang_fr",
+    "HdsLang_fy",
+    "HdsLang_gl",
+    "HdsLang_he",
+    "HdsLang_hr",
+    "HdsLang_hu",
+    "HdsLang_id",
+    "HdsLang_is",
+    "HdsLang_it",
+    "HdsLang_ku",
+    "HdsLang_lt",
+    "HdsLang_lv",
+    "HdsLang_mk",
+    "HdsLang_nb",
+    "HdsLang_nl",
+    "HdsLang_nn",
+    "HdsLang_pl",
+    "HdsLang_pt",
+    "HdsLang_pt_br",
+    "HdsLang_ro",
+    "HdsLang_ru",
+    "HdsLang_sk",
+    "HdsLang_sl",
+    "HdsLang_sq",
+    "HdsLang_sr",
+    "HdsLang_sv",
+    "HdsLang_th",
+    "HdsLang_tr",
+    "HdsLang_uk",
+    "HdsLang_uz",
+    "HdsLang_vi",
+    "HdsLang_zh_cn",
+    "HdsLang_zh_hk",
+    "HdsLanguageGrid",
+    "HdsListaDescriere",
+    "HdsMetadateEvent",
+    "HdsReteaPictograma",
+    "HdsSignal",
+    "HdsTransmis",
+    "HdsVpnStare"
+   ],
+   "openspa": [
+    "FrontendInfop"
+   ]
+  },
+  "sources": {
+   "openatv": [],
+   "openpli": [],
+   "openvix": [],
+   "openbh": [],
+   "teamblue": [],
+   "hdsatelit": [
+    "HdsComponentText",
+    "HdsMSNWeather",
+    "HdsOAWeather",
+    "MSNWeather",
+    "OAWeather",
+    "PTSCurrentService"
+   ],
+   "openspa": []
+  },
+  "screenNames": {
+   "openatv": [
+    "EPGSelectionVertical",
+    "FlashSelectionMessageBox",
+    "KexecSlotManager",
+    "MovieDetails",
+    "MovieDetailsSummary",
+    "MovieMaintenanceReview",
+    "MovieMetadataEditor",
+    "NativeSlotManager",
+    "SDswap",
+    "SwapAutostartSetup",
+    "SwapCreate",
+    "SwapManagerSetup"
+   ],
+   "openpli": [
+    "AutoInstallWizard"
+   ],
+   "openvix": [
+    "AboutSoftwareVersions",
+    "ConfFileSetup",
+    "NetworkService",
+    "NetworkSetupService",
+    "SystemSwapsInfo"
+   ],
+   "openbh": [
+    "addonsParentalConfig",
+    "BhBackupSettings",
+    "BhGreenPluginsSetup",
+    "BhMinidlna",
+    "BhNetBrowser",
+    "BhSetupGreen",
+    "BhSpeedUp",
+    "BhsysInfo",
+    "BhsysInfo2",
+    "BlackPoleSwap",
+    "Bp_UsbFormat",
+    "DeliteAddons",
+    "DeliteAutocamMan2",
+    "DeliteBluePanel",
+    "DeliteDevicesPanel",
+    "DeliteGreenPanel",
+    "DeliteInadyn",
+    "DeliteInaLog",
+    "DeliteInaSetup",
+    "DeliteOpenvpn",
+    "DeliteScript",
+    "DeliteSettings",
+    "DeliteSetupAutocam2",
+    "DeliteSetupDevicePanelConf",
+    "DeliteSetupFp",
+    "DeliteVpnLog",
+    "Nab_ConnectPop",
+    "Nab_DoStartCam",
+    "Nab_downArea",
+    "Nab_downCat",
+    "Nab_downPanel",
+    "Nab_downPanelIPK",
+    "Nab_ShowDownFile",
+    "Nab_ShowPreviewFile",
+    "Nab_Stats",
+    "Nab_uninstPanel",
+    "NabEnsetInfo",
+    "NabProcInfo"
+   ],
+   "teamblue": [
+    "AutoInstall",
+    "ClockSkinSelector",
+    "ContactInfo",
+    "DevelopWizard",
+    "HarddiskConvertExt4Selection",
+    "IPv6Setup",
+    "LanguageDeleteWizard",
+    "NetworkFTP",
+    "NetworkLog",
+    "NetworkSABnzbd",
+    "NetworkSATPI",
+    "OMMetrixWeatherSetup"
+   ],
+   "hdsatelit": [
+    "_Baza",
+    "_dale",
+    "_EcranCartele",
+    "_Lista",
+    "AlegeFurnizor",
+    "Alegere",
+    "AlegereDinLista",
+    "AXBlueServiceInfo",
+    "CamInfo",
+    "CamSetup",
+    "CiAssignment",
+    "CleanupWizard",
+    "ConfigLNB",
+    "DefaultSatLists",
+    "DefaultWizard",
+    "DreamPackageWizard",
+    "EcranCursor",
+    "EcranDespre",
+    "EcranManual",
+    "EcranMesaj",
+    "EcranNotita",
+    "EcranOsd",
+    "EcranPrincipal",
+    "EcranScaner",
+    "EcranSetari",
+    "EcranText",
+    "Efecte",
+    "Eroare",
+    "FallbackTimerClass",
+    "FereastraNoPAT",
+    "FontSetup",
+    "HarddiskWait",
+    "HbbTVWindow",
+    "HdsAbout",
+    "HdsAccesSsh",
+    "HdsActualizarePiste",
+    "HdsActualizari",
+    "HdsActualizariScreen",
+    "HdsAdaugaFeed",
+    "HdsAfisaj",
+    "HdsAfisajColor",
+    "HdsAfisajEditare",
+    "HdsAfisajPosta",
+    "HdsAfisajTableta",
+    "HdsAjutorCuprins",
+    "HdsAjutorDistanta",
+    "HdsAjutorDistantaAlege",
+    "HdsAjutorDistantaSemn",
+    "HdsAjutorLista",
+    "HdsAjutorPagina",
+    "HdsAlegePoza",
+    "HdsAlegeSubtitrare",
+    "HdsAnalizaFlux",
+    "HdsAnalizaFluxEcran",
+    "HdsAnuntRetea",
+    "HdsAnuntStocare",
+    "HdsAparateReteaScreen",
+    "HdsAplicatii",
+    "HdsAsistenta",
+    "HdsAsistentaAlege",
+    "HdsAsistentaConcluzii",
+    "HdsAsistentaSemn",
+    "HdsAsistentaTermeni",
+    "HdsBetaAcord",
+    "HdsBetaDate",
+    "HdsBetaLegareQr",
+    "HdsBetaMesaj",
+    "HdsBetaNotaNoua",
+    "HdsBetaNotaText",
+    "HdsBetaPublic",
+    "HdsBetaTester",
+    "HdsBetaText",
+    "HdsBetaTrimise",
+    "HdsBluetooth",
+    "HdsBucheteOrfane",
+    "HdsButtonSetup",
+    "HdsCalibrare",
+    "HdsCalitateImagine",
+    "HdsCalitateImagineColt",
+    "HdsCapturaSalvata",
+    "HdsCapturiGalerie",
+    "HdsCautaGhid",
+    "HdsCautareCanale",
+    "HdsCautaSetari",
+    "HdsCautaSetariAnunt",
+    "HdsCeasPermanent",
+    "HdsClasamentContributori",
+    "HdsCopieImagineScreen",
+    "HdsCopieSetariScreen",
+    "HdsCrashlogAutoSubmit",
+    "HdsCrashlogSetari",
+    "HdsCulegereTotala",
+    "HdsCulegereTotalaMers",
+    "HdsDabPrincipal",
+    "HdsDabUsbPregatire",
+    "HdsDescarcareCautare",
+    "HdsDescarcareCautareTv",
+    "HdsDescarcareSetari",
+    "HdsDespre",
+    "HdsDespreFilm",
+    "HdsDiagnosticPornire",
+    "HdsDiagnosticPornireEcran",
+    "HdsDiscAdministrare",
+    "HdsDiscAsteptare",
+    "HdsDiscCitire",
+    "HdsDiscIntrebare",
+    "HdsDishMotor",
+    "HdsDishMotorEcran",
+    "HdsDvbIAdaugaURL",
+    "HdsDvbIAlegeTara",
+    "HdsDvbIAvansat",
+    "HdsDvbIOprit",
+    "HdsDvbIReloadNow",
+    "HdsDvbISetup",
+    "HdsDvbMABRSetup",
+    "HdsDVDIndisponibil",
+    "HdsEcranNegru",
+    "HdsEcranNegruFereastra",
+    "HdsEcranNegruFond",
+    "HdsEcranPornire",
+    "HdsEcranRadio",
+    "HdsEcranRadioOdihna",
+    "HdsEcranRadioSetari",
+    "HdsEditorCanale",
+    "HdsEditorCanaleAjutor",
+    "HdsEditorCanaleBife",
+    "HdsEditorCanaleCopii",
+    "HdsEditorCanaleDetalii",
+    "HdsEditorCanaleFiltre",
+    "HdsEditorCanaleFisier",
+    "HdsEgalizator",
+    "HdsExtensii",
+    "HdsExtensiiActiune",
+    "HdsFilmeSeriale",
+    "HdsFilmPagina",
+    "HdsFontInterfata",
+    "HdsFonturi",
+    "HdsForum",
+    "HdsForumCont",
+    "HdsForumMesaj",
+    "HdsForumPoza",
+    "HdsForumScrie",
+    "HdsFundalPro",
+    "HdsGalerieSigle",
+    "HdsGhidGrafic",
+    "HdsGhidInternet",
+    "HdsHbbtvCurat",
+    "HdsHbbtvExtern",
+    "HdsHbbtvIncarcare",
+    "HdsHdmiInfo",
+    "HdsImagineOnline",
+    "HdsImagineOnlineStraine",
+    "HdsInformatiiTabel",
+    "HdsIpkDosare",
+    "HdsIptv4K",
+    "HdsIptvArhiva",
+    "HdsIptvClasic",
+    "HdsIptvIncarcare",
+    "HdsIstoricCanale",
+    "HdsJurnaleSloturi",
+    "HdsJurnalVersiuni",
+    "HdsKexecInstalare",
+    "HdsLicente",
+    "HdsLicenteText",
+    "HdsLimbiFeedSetup",
+    "HdsListaAlbastra",
+    "HdsListaCanale",
+    "HdsListaCanaleRadio",
+    "HdsListaCanaleSimpla",
+    "HdsListeImplicite",
+    "HdsListeInternet",
+    "HdsLnbIntrebare",
+    "HdsLnbPrevizualizare",
+    "HdsLocInregistrari",
+    "HdsLocReteaCautare",
+    "HdsLocReteaEditare",
+    "HdsLocReteaRasfoire",
+    "HdsLoculAlegere",
+    "HdsLoculDeMana",
+    "HdsLoculEcran",
+    "HdsLocuriRetea",
+    "HdsLogManager",
+    "HdsLogManagerViewLog",
+    "HdsMarginiEcran",
+    "HdsMarimeText",
+    "HdsMemoryInfo",
+    "HdsMeniuEcranPornire",
+    "HdsMesaj",
+    "HdsModSigur",
+    "HdsModSigurDetalii",
+    "HdsMontareDiscuri",
+    "HdsMotorAlegere",
+    "HdsMotorIntrebare",
+    "HdsMotorLimite",
+    "HdsMotorNumar",
+    "HdsMozaic",
+    "HdsNavigatorEcran",
+    "HdsNavigatorSetari",
+    "HdsNavigatorWeb",
+    "HdsNavigatorWebSetari",
+    "HdsNetworkInfo",
+    "HdsNoutatiSateliti",
+    "HdsOcrIntrebare",
+    "HdsOcrLimbi",
+    "HdsOsd",
+    "HdsPanouUnelte",
+    "HdsParteaDoua",
+    "HdsPazaModel",
+    "HdsPazaModelIntrebare",
+    "HdsPazaModelRefuz",
+    "HdsPaznic",
+    "HdsPiconuri",
+    "HdsPiconuriAlege",
+    "HdsPisteLimbi",
+    "HdsPornireMultipla",
+    "HdsPornireStick",
+    "HdsPositionerSetup",
+    "HdsPoster",
+    "HdsPotrivireSubtitrare",
+    "HdsPrincipal",
+    "HdsProcesor",
+    "HdsQrRapoarte",
+    "HdsQuadPip",
+    "HdsRadioOnline",
+    "HdsReceiverInfo",
+    "HdsRecoveryNotice",
+    "HdsReglajeImagine",
+    "HdsRepornireRecuperare",
+    "HdsRezolutieTv",
+    "HdsSatbaseContributii",
+    "HdsScanareFluxuri",
+    "HdsScanareOperator",
+    "HdsScreensaverAlegere",
+    "HdsSerialPagina",
+    "HdsServicii",
+    "HdsServiciiAlege",
+    "HdsSetari",
+    "HdsSetupPlugin",
+    "HdsSleepTimerEditRapid",
+    "HdsSoftwareUpdate",
+    "HdsSportAzi",
+    "HdsSsvBaza",
+    "HdsSsvCalendar",
+    "HdsSsvCeas",
+    "HdsSsvCer",
+    "HdsSsvGalerie",
+    "HdsSsvMozaic",
+    "HdsSsvReceptor",
+    "HdsSsvSigla",
+    "HdsSsvStiri",
+    "HdsSsvUrmeaza",
+    "HdsSsvVremea",
+    "HdsStartWizard",
+    "HdsStorageInfo",
+    "HdsSubtitrariAspect",
+    "HdsSursaDescarcare",
+    "HdsT2miPrincipal",
+    "HdsTaskListScreen",
+    "HdsTastaturaScaner",
+    "HdsTelecomandaIR",
+    "HdsTelecomenzi",
+    "HdsTeletext",
+    "HdsTemaInterfata",
+    "HdsText",
+    "HdsTextIesire",
+    "HdsTraducereInstructiuni",
+    "HdsTraducereSubtitrari",
+    "HdsTraducereTelefon",
+    "HdsTransmisie",
+    "HdsTunerInfo",
+    "HdsUltimaImagineEcran",
+    "HdsVirtualKeyBoardNou",
+    "HdsVodPlayer",
+    "HdsVorbire",
+    "HdsVpn",
+    "HdsVpnFurnizor",
+    "HdsVpnNord",
+    "HdsVremea",
+    "HdsVremeaOsd",
+    "HdsWebControlSetup",
+    "HdsWebTelefon",
+    "HdsWifiCanaleScreen",
+    "HdsYouTube",
+    "HdsYouTubeFond",
+    "HdsYouTubeGoogle",
+    "HdsYouTubeRedare",
+    "IntrebareAltaImagine",
+    "IptvAlege",
+    "IptvCont",
+    "IptvDateAcces",
+    "IptvDespre",
+    "IptvFisierStalker",
+    "IptvGrupe",
+    "IptvImportStalker",
+    "IptvOptiuni",
+    "IptvPreluare",
+    "IptvSetup",
+    "IptvTextSerial",
+    "ListaAlegerilor",
+    "LogInfo",
+    "MenuDale",
+    "MenuDaleSummary",
+    "ModeQuestion",
+    "MuteMijloc",
+    "Ocupat",
+    "PanouTraducere",
+    "ParentalControlBouquetEditor",
+    "ParentalControlEditor",
+    "PinguServiceInfo",
+    "Preluat",
+    "PumServiceInfos",
+    "qatServiceInfoEX",
+    "Satfinder",
+    "ScanerAtsc",
+    "ScanerCablu",
+    "ScanerMaiMultiSateliti",
+    "ScanerOarba",
+    "ScanerSatelit",
+    "ScanerTerestru",
+    "ServiceInfoEX",
+    "StareSemnal",
+    "SwapManager",
+    "TastaturaScaner",
+    "TempFanControl",
+    "VolumeMijloc",
+    "VServiceInfo",
+    "WlanConnectScreen",
+    "WlanScanScreen",
+    "WlanStatusScreen",
+    "YouTubeSecondInfoBar"
+   ],
+   "openspa": [
+    "EPGvertical",
+    "EPGverticalPIG",
+    "Ipkuninstall",
+    "IpkuninstallList",
+    "LCDClockSelector",
+    "NetworkBaseScreen",
+    "NetworkUdpxy",
+    "NetworkXupnpd",
+    "PiconLocationBox",
+    "PiconPathsSetup",
+    "QuickMenuDevices",
+    "TimeshiftActive",
+    "VuplusKexec"
+   ]
+  }
+ },
+ "matrix": {
+  "attributes": {
+   "align": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "alphaBlend": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "hdsatelit",
+    "openspa"
+   ],
+   "alphaTest": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "alphatest": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "animationMode": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "hdsatelit",
+    "openspa"
+   ],
+   "animationPaused": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "backgroundColor": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "backgroundColorEven": [
+    "openatv",
+    "openspa"
+   ],
+   "backgroundColorOdd": [
+    "openatv",
+    "openspa"
+   ],
+   "backgroundColorRows": [
+    "openatv",
+    "openspa"
+   ],
+   "backgroundColorSelected": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "backgroundCrypted": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "backgroundEncrypted": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "backgroundGradient": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "hdsatelit",
+    "openspa"
+   ],
+   "backgroundGradientSelected": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "backgroundNotCrypted": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "backgroundPixmap": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "base": [
+    "openatv"
+   ],
+   "borderColor": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "borderWidth": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "carousel": [
+    "openvix"
+   ],
+   "carouselCenterHeight": [
+    "openvix"
+   ],
+   "carouselCenterWidth": [
+    "openvix"
+   ],
+   "carouselFocus": [
+    "openvix"
+   ],
+   "carouselZoom": [
+    "openvix"
+   ],
+   "colposition": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "condition": [
+    "openatv",
+    "openspa"
+   ],
+   "conditional": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "connection": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "cornerRadius": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "dividechar": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "ellipsis": [
+    "openvix"
+   ],
+   "enableWrapAround": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "entryFont": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "errorCorrection": [
+    "openatv",
+    "openspa"
+   ],
+   "excludes": [
+    "openatv",
+    "openspa"
+   ],
+   "flags": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "font": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "fontScale": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "foregroundColor": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "foregroundColorSelected": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "foregroundCrypted": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "foregroundEncrypted": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "foregroundGradient": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "foregroundNotCrypted": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "gradientMode": [
+    "openatv",
+    "openspa"
+   ],
+   "hAlign": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "halign": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "headerBackgroundColor": [
+    "openvix"
+   ],
+   "headerFont": [
+    "openatv",
+    "openvix",
+    "hdsatelit",
+    "openspa"
+   ],
+   "headerForegroundColor": [
+    "openatv",
+    "openvix",
+    "openspa"
+   ],
+   "headerHalign": [
+    "openvix"
+   ],
+   "headerHeight": [
+    "openvix"
+   ],
+   "headerLineColor": [
+    "openvix"
+   ],
+   "headerLineMargin": [
+    "openvix"
+   ],
+   "headerLineStyle": [
+    "openvix"
+   ],
+   "headerLineThickness": [
+    "openvix"
+   ],
+   "headerTextOffset": [
+    "openvix"
+   ],
+   "headerValign": [
+    "openvix"
+   ],
+   "hidePointerOnZeroLength": [
+    "openpli",
+    "openvix",
+    "openbh"
+   ],
+   "horizontalAlignment": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "id": [
+    "hdsatelit"
+   ],
+   "ignoreWidgets": [
+    "openatv",
+    "openspa"
+   ],
+   "includes": [
+    "openatv",
+    "openspa"
+   ],
+   "itemAlignment": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "itemBorderColorSelected": [
+    "hdsatelit"
+   ],
+   "itemBorderWidthSelected": [
+    "hdsatelit"
+   ],
+   "itemCornerRadius": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "itemCornerRadiusMarked": [
+    "openatv",
+    "openspa"
+   ],
+   "itemCornerRadiusMarkedAndSelected": [
+    "openatv",
+    "openspa"
+   ],
+   "itemCornerRadiusSelected": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "itemGradient": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "hdsatelit",
+    "openspa"
+   ],
+   "itemGradientMarked": [
+    "openatv",
+    "openspa"
+   ],
+   "itemGradientMarkedAndSelected": [
+    "openatv",
+    "openspa"
+   ],
+   "itemGradientSelected": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "hdsatelit",
+    "openspa"
+   ],
+   "itemHeight": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "itemSpacing": [
+    "openatv",
+    "openvix",
+    "hdsatelit",
+    "openspa"
+   ],
+   "itemSpacingX": [
+    "openvix"
+   ],
+   "itemSpacingY": [
+    "openvix"
+   ],
+   "itemWidth": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "label": [
+    "openatv",
+    "openspa"
+   ],
+   "layout": [
+    "openatv",
+    "openspa"
+   ],
+   "listOrientation": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "hdsatelit",
+    "openspa"
+   ],
+   "noWrap": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "objectTypes": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "objectTypesInverted": [
+    "openvix",
+    "openbh"
+   ],
+   "orientation": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "overScan": [
+    "openatv",
+    "openspa"
+   ],
+   "OverScan": [
+    "openatv",
+    "openspa"
+   ],
+   "padding": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "pixmap": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "pointer": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "position": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "quietZone": [
+    "openatv",
+    "openspa"
+   ],
+   "resolution": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "scale": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "scaleFlags": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "scrollbarBackgroundColor": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "scrollbarBackgroundGradient": [
+    "openatv",
+    "openspa"
+   ],
+   "scrollbarBackgroundPicture": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "scrollbarbackgroundPixmap": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "scrollbarBackgroundPixmap": [
+    "openatv",
+    "openspa"
+   ],
+   "scrollbarBorderColor": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "scrollbarBorderWidth": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "scrollbarForegroundColor": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "scrollbarForegroundGradient": [
+    "openatv",
+    "openspa"
+   ],
+   "scrollbarForegroundPixmap": [
+    "openatv",
+    "openspa"
+   ],
+   "scrollbarLength": [
+    "openatv",
+    "openspa"
+   ],
+   "scrollbarMode": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "scrollbarOffset": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "scrollbarRadius": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "scrollbarScroll": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "scrollbarSliderBorderColor": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "scrollbarSliderBorderWidth": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "scrollbarSliderForegroundColor": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "scrollbarSliderPicture": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "scrollbarSliderPixmap": [
+    "openatv",
+    "openspa"
+   ],
+   "scrollbarWidth": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "scrollText": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "scrollType": [
+    "openvix"
+   ],
+   "secondfont": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "secondFont": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "seek_pointer": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "seekPointer": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "selection": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "selectionBackgroundColor": [
+    "hdsatelit"
+   ],
+   "selectionDisabled": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "selectionForegroundColor": [
+    "hdsatelit"
+   ],
+   "selectionPixmap": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "selectionPixmapLarge": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "selectionZoom": [
+    "openatv",
+    "openvix",
+    "openspa"
+   ],
+   "selectionZoomSize": [
+    "openatv",
+    "openspa"
+   ],
+   "separatorLineColor": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "separatorLineSize": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "shadowColor": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "shadowOffset": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "size": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "sliderPixmap": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "spacing": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "spacingColor": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "split": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "stack": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "stackCross": [
+    "openvix"
+   ],
+   "stackFill": [
+    "openvix"
+   ],
+   "tabWidth": [
+    "openatv",
+    "openspa"
+   ],
+   "tag": [
+    "openatv",
+    "openspa"
+   ],
+   "text": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "textBorderColor": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "textBorderWidth": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "textOffset": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "textPadding": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "title": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "transparent": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "underline": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "valign": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "vAlign": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "valueColor": [
+    "hdsatelit"
+   ],
+   "valueFont": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "verticalAlignment": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "widgetBorderColor": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "widgetBorderWidth": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "wrap": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "zPosition": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ]
+  },
+  "xmlTags": {
+   "alias": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "applet": [
+    "hdsatelit"
+   ],
+   "borderset": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "color": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "colors": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "configList": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "constant-widget": [
+    "openatv",
+    "teamblue",
+    "openspa"
+   ],
+   "constant-widgets": [
+    "openatv",
+    "teamblue",
+    "openspa"
+   ],
+   "convert": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "eLabel": [
+    "hdsatelit"
+   ],
+   "ePixmap": [
+    "hdsatelit"
+   ],
+   "font": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "fonts": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "hdsparameters": [
+    "hdsatelit"
+   ],
+   "include": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "item": [
+    "openvix"
+   ],
+   "label": [
+    "openatv",
+    "openspa"
+   ],
+   "layout": [
+    "openatv",
+    "openspa"
+   ],
+   "layouts": [
+    "openatv",
+    "openspa"
+   ],
+   "listbox": [
+    "openatv",
+    "openspa"
+   ],
+   "margin": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "menu": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "menuicon": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "menuicons": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "menus": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "output": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "panel": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "parameter": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "parameters": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "pixmap": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "resolution": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "row": [
+    "openvix"
+   ],
+   "screen": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "screens": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "scrollbarstyle": [
+    "openvix",
+    "openbh"
+   ],
+   "scrolllabel": [
+    "openatv",
+    "openspa"
+   ],
+   "servicelisttemplates": [
+    "openvix"
+   ],
+   "setup": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "setups": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "skin": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "slider": [
+    "openatv",
+    "openspa"
+   ],
+   "stack": [
+    "openvix"
+   ],
+   "stringList": [
+    "openatv",
+    "openspa"
+   ],
+   "sub": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "subtitles": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "switchpixmap": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "template": [
+    "openatv",
+    "openvix",
+    "hdsatelit",
+    "openspa"
+   ],
+   "title": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "variable": [
+    "openatv",
+    "openspa"
+   ],
+   "variables": [
+    "openatv",
+    "openspa"
+   ],
+   "widget": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "windowstyle": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ]
+  },
+  "renderers": {
+   "AnalogClockLCD": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "AudioIcon": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "Bhclock": [
+    "openbh"
+   ],
+   "BoxLogo": [
+    "hdsatelit"
+   ],
+   "Canvas": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ChannelNumber": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "CiModuleControl": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "Cover": [
+    "openatv",
+    "teamblue",
+    "openspa"
+   ],
+   "EGclock": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "EtAnalogClockLCD": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "FixedLabel": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "FrontpanelLed": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "GaugeRender": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "HdsRandatoareStraine": [
+    "hdsatelit"
+   ],
+   "HdsSysIcon": [
+    "hdsatelit"
+   ],
+   "Label": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "LcdPicon": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "hdsatelit",
+    "openspa"
+   ],
+   "Listbox": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "NextEpgInfo": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "NextEvent": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "NextEvents": [
+    "openatv",
+    "teamblue",
+    "openspa"
+   ],
+   "OMaClockLcd": [
+    "teamblue",
+    "openspa"
+   ],
+   "OMMetrixWeatherWidget": [
+    "teamblue"
+   ],
+   "OMNextEvent": [
+    "teamblue"
+   ],
+   "Picon": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "PiconBg": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "PiconLCD": [
+    "teamblue"
+   ],
+   "PiconUni": [
+    "openspa"
+   ],
+   "PiconX": [
+    "teamblue"
+   ],
+   "Pig": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "Pixmap": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "PositionGauge": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "PrimeTime": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "Progress": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "pstrRndr": [
+    "openatv",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "QRCode": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "RatingIcon": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "RatingIconLabel": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "Rectangle": [
+    "openatv",
+    "openspa"
+   ],
+   "Renderer": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "RollerCharLCD": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "hdsatelit",
+    "openspa"
+   ],
+   "RollerCharLCDLong": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "hdsatelit",
+    "openspa"
+   ],
+   "RunningText": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "RunningTextSpa": [
+    "openspa"
+   ],
+   "SingleEpgList": [
+    "openatv",
+    "openspa"
+   ],
+   "VideoSize": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "Volume2Text": [
+    "teamblue"
+   ],
+   "VolumeText": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "VReference": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "VRunningText": [
+    "openatv",
+    "openspa"
+   ],
+   "VtiEmuInfo": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "VtiImageVersion": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "VVolumeText": [
+    "openatv",
+    "openspa"
+   ],
+   "VWatches": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "VWeatherUpdater": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "YWeatherPicon": [
+    "openbh",
+    "hdsatelit"
+   ],
+   "ZZPicon": [
+    "hdsatelit"
+   ]
+  },
+  "converters": {
+   "AnalogClock": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "AnalogClock2": [
+    "openvix",
+    "openbh"
+   ],
+   "BitrateInfo": [
+    "openvix",
+    "openbh",
+    "hdsatelit"
+   ],
+   "ChannelNumbers": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ClientsStreaming": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "ClockToText": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "Combine": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ConditionalShowHide": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ConfigEntryTest": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ConfigEntryTestVisible": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "Converter": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ConverterRotator": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "ConverterTimeHelpers": [
+    "openvix",
+    "openbh"
+   ],
+   "CpuUsage": [
+    "openvix",
+    "openbh"
+   ],
+   "CryptoInfo": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "EGAnalogic": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "EGExtraInfo": [
+    "hdsatelit"
+   ],
+   "EtAnalogClock": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "EventInfo": [
+    "openatv",
+    "openspa"
+   ],
+   "EventName": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "EventTime": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ExtendedServiceInfo": [
+    "openatv",
+    "teamblue",
+    "openspa"
+   ],
+   "ExtremeInfo": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "FrontendInfo": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "FrontendInfop": [
+    "openspa"
+   ],
+   "genre": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "HbbtvApplicationInfo": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "HddState": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "HdsAccesTema": [
+    "hdsatelit"
+   ],
+   "HdsCommon": [
+    "hdsatelit"
+   ],
+   "HdsConvertoareStraine": [
+    "hdsatelit"
+   ],
+   "HdsInfo": [
+    "hdsatelit"
+   ],
+   "HdsInfoTehnice": [
+    "hdsatelit"
+   ],
+   "HdsLang": [
+    "hdsatelit"
+   ],
+   "HdsLang_ar": [
+    "hdsatelit"
+   ],
+   "HdsLang_bg": [
+    "hdsatelit"
+   ],
+   "HdsLang_ca": [
+    "hdsatelit"
+   ],
+   "HdsLang_cs": [
+    "hdsatelit"
+   ],
+   "HdsLang_da": [
+    "hdsatelit"
+   ],
+   "HdsLang_de": [
+    "hdsatelit"
+   ],
+   "HdsLang_el": [
+    "hdsatelit"
+   ],
+   "HdsLang_es": [
+    "hdsatelit"
+   ],
+   "HdsLang_et": [
+    "hdsatelit"
+   ],
+   "HdsLang_fa": [
+    "hdsatelit"
+   ],
+   "HdsLang_fi": [
+    "hdsatelit"
+   ],
+   "HdsLang_fr": [
+    "hdsatelit"
+   ],
+   "HdsLang_fy": [
+    "hdsatelit"
+   ],
+   "HdsLang_gl": [
+    "hdsatelit"
+   ],
+   "HdsLang_he": [
+    "hdsatelit"
+   ],
+   "HdsLang_hr": [
+    "hdsatelit"
+   ],
+   "HdsLang_hu": [
+    "hdsatelit"
+   ],
+   "HdsLang_id": [
+    "hdsatelit"
+   ],
+   "HdsLang_is": [
+    "hdsatelit"
+   ],
+   "HdsLang_it": [
+    "hdsatelit"
+   ],
+   "HdsLang_ku": [
+    "hdsatelit"
+   ],
+   "HdsLang_lt": [
+    "hdsatelit"
+   ],
+   "HdsLang_lv": [
+    "hdsatelit"
+   ],
+   "HdsLang_mk": [
+    "hdsatelit"
+   ],
+   "HdsLang_nb": [
+    "hdsatelit"
+   ],
+   "HdsLang_nl": [
+    "hdsatelit"
+   ],
+   "HdsLang_nn": [
+    "hdsatelit"
+   ],
+   "HdsLang_pl": [
+    "hdsatelit"
+   ],
+   "HdsLang_pt": [
+    "hdsatelit"
+   ],
+   "HdsLang_pt_br": [
+    "hdsatelit"
+   ],
+   "HdsLang_ro": [
+    "hdsatelit"
+   ],
+   "HdsLang_ru": [
+    "hdsatelit"
+   ],
+   "HdsLang_sk": [
+    "hdsatelit"
+   ],
+   "HdsLang_sl": [
+    "hdsatelit"
+   ],
+   "HdsLang_sq": [
+    "hdsatelit"
+   ],
+   "HdsLang_sr": [
+    "hdsatelit"
+   ],
+   "HdsLang_sv": [
+    "hdsatelit"
+   ],
+   "HdsLang_th": [
+    "hdsatelit"
+   ],
+   "HdsLang_tr": [
+    "hdsatelit"
+   ],
+   "HdsLang_uk": [
+    "hdsatelit"
+   ],
+   "HdsLang_uz": [
+    "hdsatelit"
+   ],
+   "HdsLang_vi": [
+    "hdsatelit"
+   ],
+   "HdsLang_zh_cn": [
+    "hdsatelit"
+   ],
+   "HdsLang_zh_hk": [
+    "hdsatelit"
+   ],
+   "HdsLanguageGrid": [
+    "hdsatelit"
+   ],
+   "HdsListaDescriere": [
+    "hdsatelit"
+   ],
+   "HdsMetadateEvent": [
+    "hdsatelit"
+   ],
+   "HdsReteaPictograma": [
+    "hdsatelit"
+   ],
+   "HdsSignal": [
+    "hdsatelit"
+   ],
+   "HdsTransmis": [
+    "hdsatelit"
+   ],
+   "HdsVpnStare": [
+    "hdsatelit"
+   ],
+   "LayoutInfo": [
+    "openvix",
+    "openbh"
+   ],
+   "MenuEntryCompare": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "MovieInfo": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "MovieReference": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "OMaclock": [
+    "teamblue",
+    "openspa"
+   ],
+   "OMMetrixWeather": [
+    "teamblue"
+   ],
+   "PaxCaidDisplay": [
+    "teamblue"
+   ],
+   "PaxRefString": [
+    "teamblue"
+   ],
+   "PliExtraInfo": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "Poll": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ProgressToText": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "pstrCnvrt": [
+    "openatv",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "RdsInfo": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "RemainingToText": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "RemoteControlInfo": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "RotorPosition": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "SCServicePosition": [
+    "openatv",
+    "openspa"
+   ],
+   "SensorToText": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ServiceInfo": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ServiceName": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ServiceName2": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "ServiceOrbitalPosition": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "ServicePosition": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ServiceTime": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "SmartInfo": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "StaticMultiList": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "StaticText": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "STBInfo": [
+    "teamblue"
+   ],
+   "StreamInfo": [
+    "openvix",
+    "openbh"
+   ],
+   "Streaming": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "Streaming2": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "StringList": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "StringListSelection": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "TemplatedMultiContent": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "TemplatedMultiContentEx": [
+    "openvix",
+    "openbh"
+   ],
+   "TextCase": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "TrackInfo": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "TransponderInfo": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "TunerInfo": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ValueBitTest": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ValueRange": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ValueToPixmap": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "VAudioInfo": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "VExtraNumText": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "VfdDisplay": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "VNetSpeedInfo": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "VServiceInfo": [
+    "openatv",
+    "openspa"
+   ],
+   "VServiceOrbitalPosition": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "VtiInfo": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "VtiTempFan": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "VWeather": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "XmlMultiContent": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "YWeather": [
+    "openbh"
+   ]
+  },
+  "sources": {
+   "Boolean": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "CanvasSource": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "Clock": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "Config": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "CurrentService": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "Event": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "EventInfo": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "FrontendInfo": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "FrontendStatus": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "HbbtvApplication": [
+    "openatv",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "HdsComponentText": [
+    "hdsatelit"
+   ],
+   "HdsMSNWeather": [
+    "hdsatelit"
+   ],
+   "HdsOAWeather": [
+    "hdsatelit"
+   ],
+   "List": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "MSNWeather": [
+    "hdsatelit"
+   ],
+   "OAWeather": [
+    "hdsatelit"
+   ],
+   "OnlineUpdate": [
+    "openvix",
+    "openbh",
+    "hdsatelit"
+   ],
+   "Progress": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "PTSCurrentService": [
+    "hdsatelit"
+   ],
+   "RdsDecoder": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "RecordState": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "Sensor": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ServiceEvent": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ServiceList": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "Source": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "StaticText": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "StreamService": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "TunerInfo": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ]
+  },
+  "screenNames": {
+   "_": [
+    "openvix",
+    "openbh"
+   ],
+   "__SkinSelector__": [
+    "openvix",
+    "openbh"
+   ],
+   "_Baza": [
+    "hdsatelit"
+   ],
+   "_dale": [
+    "hdsatelit"
+   ],
+   "_EcranCartele": [
+    "hdsatelit"
+   ],
+   "_Lista": [
+    "hdsatelit"
+   ],
+   "About": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit"
+   ],
+   "AboutBase": [
+    "openvix",
+    "openbh"
+   ],
+   "AboutBoxInfo": [
+    "openvix",
+    "openbh"
+   ],
+   "AboutOE": [
+    "openvix",
+    "openbh"
+   ],
+   "AboutSoftwareVersions": [
+    "openvix"
+   ],
+   "AboutSummary": [
+    "openvix",
+    "openbh"
+   ],
+   "AboutUserInstalledPlugins": [
+    "openvix",
+    "openbh"
+   ],
+   "AdapterSetup": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit"
+   ],
+   "AdapterSetupConfiguration": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit"
+   ],
+   "addonsParentalConfig": [
+    "openbh"
+   ],
+   "AlegeFurnizor": [
+    "hdsatelit"
+   ],
+   "Alegere": [
+    "hdsatelit"
+   ],
+   "AlegereDinLista": [
+    "hdsatelit"
+   ],
+   "AudioSelection": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "AutocamSetup": [
+    "openatv",
+    "openspa"
+   ],
+   "AutoDiseqc": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "AutoInstall": [
+    "teamblue"
+   ],
+   "AutoInstallWizard": [
+    "openpli"
+   ],
+   "AutoRestoreWizard": [
+    "openpli",
+    "teamblue"
+   ],
+   "AutoTimerHelp": [
+    "openatv",
+    "openspa"
+   ],
+   "AutoVideoMode": [
+    "openatv",
+    "openspa"
+   ],
+   "AutoVideoModeLabel": [
+    "openatv",
+    "openspa"
+   ],
+   "AXBlueServiceInfo": [
+    "hdsatelit"
+   ],
+   "BackupHelper": [
+    "openatv",
+    "openspa"
+   ],
+   "BackupScreen": [
+    "openatv",
+    "openspa"
+   ],
+   "BackupSelection": [
+    "openatv",
+    "openspa"
+   ],
+   "BenchmarkInformation": [
+    "openatv",
+    "openspa"
+   ],
+   "BhBackupSettings": [
+    "openbh"
+   ],
+   "BhGreenPluginsSetup": [
+    "openbh"
+   ],
+   "BhMinidlna": [
+    "openbh"
+   ],
+   "BhNetBrowser": [
+    "openbh"
+   ],
+   "BhSetupGreen": [
+    "openbh"
+   ],
+   "BhSpeedUp": [
+    "openbh"
+   ],
+   "BhsysInfo": [
+    "openbh"
+   ],
+   "BhsysInfo2": [
+    "openbh"
+   ],
+   "BlackPoleSwap": [
+    "openbh"
+   ],
+   "BouquetSelectionBox": [
+    "openvix",
+    "openbh"
+   ],
+   "BouquetSelectionBoxSummary": [
+    "openvix",
+    "openbh"
+   ],
+   "BouquetSelector": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "BoxPortal": [
+    "openatv",
+    "openspa"
+   ],
+   "Bp_UsbFormat": [
+    "openbh"
+   ],
+   "BufferIndicator": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "BuildInformation": [
+    "openatv",
+    "openspa"
+   ],
+   "ButtonSetup": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "ButtonSetupSelect": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "CamInfo": [
+    "hdsatelit"
+   ],
+   "CamSetup": [
+    "hdsatelit"
+   ],
+   "CamSetupCommon": [
+    "openatv",
+    "openspa"
+   ],
+   "CardserverSetup": [
+    "openatv",
+    "openspa"
+   ],
+   "CCcamInfoConfigMenu": [
+    "openvix",
+    "openbh"
+   ],
+   "CCcamInfoConfigSwitcher": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "CCcamInfoEcmInfoSelection": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "CCcamInfoInfoScreen": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "CCcamInfoMain": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "CCcamInfoMenuConfig": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "CCcamInfoProfileSetup": [
+    "openatv",
+    "openspa"
+   ],
+   "CCcamInfoRemoteBoxMenu": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "CCcamInfoServerMenu": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "CCcamInfoShareInfo": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "CCcamInfoSubMenu": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "CCcamLineEdit": [
+    "openatv",
+    "openspa"
+   ],
+   "CCcamShareViewMenu": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "ChangePasswordScreen": [
+    "openpli",
+    "teamblue"
+   ],
+   "ChannelContextMenu": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ChannelSelection": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ChannelSelection_PIG": [
+    "openatv",
+    "openspa"
+   ],
+   "ChannelSelectionBase": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ChannelSelectionRadio": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ChannelSelectionSetup": [
+    "openatv",
+    "openspa"
+   ],
+   "ChapterZap": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "ChkrootInit": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "ChkrootSlotManager": [
+    "openatv",
+    "openspa"
+   ],
+   "ChoiceBox": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ChoiceBoxNew": [
+    "openatv",
+    "openspa"
+   ],
+   "ChoiceBoxSummary": [
+    "openatv",
+    "openspa"
+   ],
+   "CiAssignment": [
+    "hdsatelit"
+   ],
+   "CiSelection": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "CleanupWizard": [
+    "hdsatelit"
+   ],
+   "ClientModeScreen": [
+    "openvix",
+    "openbh"
+   ],
+   "ClockSkinSelector": [
+    "teamblue"
+   ],
+   "CommitInfo": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "CommitInformation": [
+    "openatv",
+    "openspa"
+   ],
+   "CommitInfoSetup": [
+    "openvix",
+    "openbh"
+   ],
+   "CommitInfoSummary": [
+    "openvix",
+    "openbh"
+   ],
+   "ConfFileSetup": [
+    "openvix"
+   ],
+   "ConfigLNB": [
+    "hdsatelit"
+   ],
+   "ConflictTimerOverview": [
+    "openatv",
+    "openspa"
+   ],
+   "Console": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ContactInfo": [
+    "teamblue"
+   ],
+   "CronTimers": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "CronTimersConfig": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "DABScan": [
+    "openatv",
+    "openspa"
+   ],
+   "DABSlideDisplay": [
+    "openatv",
+    "openspa"
+   ],
+   "DateTime": [
+    "openatv",
+    "openspa"
+   ],
+   "DebugInformation": [
+    "openatv",
+    "openspa"
+   ],
+   "DefaultSatLists": [
+    "hdsatelit"
+   ],
+   "DefaultWizard": [
+    "hdsatelit"
+   ],
+   "DeliteAddons": [
+    "openbh"
+   ],
+   "DeliteAutocamMan2": [
+    "openbh"
+   ],
+   "DeliteBluePanel": [
+    "openbh"
+   ],
+   "DeliteDevicesPanel": [
+    "openbh"
+   ],
+   "DeliteGreenPanel": [
+    "openbh"
+   ],
+   "DeliteInadyn": [
+    "openbh"
+   ],
+   "DeliteInaLog": [
+    "openbh"
+   ],
+   "DeliteInaSetup": [
+    "openbh"
+   ],
+   "DeliteOpenvpn": [
+    "openbh"
+   ],
+   "DeliteScript": [
+    "openbh"
+   ],
+   "DeliteSettings": [
+    "openbh"
+   ],
+   "DeliteSetupAutocam2": [
+    "openbh"
+   ],
+   "DeliteSetupDevicePanelConf": [
+    "openbh"
+   ],
+   "DeliteSetupFp": [
+    "openbh"
+   ],
+   "DeliteVpnLog": [
+    "openbh"
+   ],
+   "DevelopWizard": [
+    "teamblue"
+   ],
+   "DeviceManager": [
+    "openatv",
+    "openspa"
+   ],
+   "DeviceManagerMountPoints": [
+    "openatv",
+    "openspa"
+   ],
+   "DeviceManagerSetup": [
+    "openatv",
+    "openspa"
+   ],
+   "Devices": [
+    "openvix",
+    "openbh"
+   ],
+   "DevicesPanelSummary": [
+    "openatv",
+    "openspa"
+   ],
+   "Dish": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "Dishpip": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "DistributionInformation": [
+    "openatv",
+    "openspa"
+   ],
+   "DNSSettings": [
+    "openatv",
+    "openspa"
+   ],
+   "DreamPackageWizard": [
+    "hdsatelit"
+   ],
+   "DUMMY": [
+    "openatv",
+    "openspa"
+   ],
+   "dummyScreen": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "DVDOverlay": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "DVDPlayer": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "DVDSummary": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "EcranCursor": [
+    "hdsatelit"
+   ],
+   "EcranDespre": [
+    "hdsatelit"
+   ],
+   "EcranManual": [
+    "hdsatelit"
+   ],
+   "EcranMesaj": [
+    "hdsatelit"
+   ],
+   "EcranNotita": [
+    "hdsatelit"
+   ],
+   "EcranOsd": [
+    "hdsatelit"
+   ],
+   "EcranPrincipal": [
+    "hdsatelit"
+   ],
+   "EcranScaner": [
+    "hdsatelit"
+   ],
+   "EcranSetari": [
+    "hdsatelit"
+   ],
+   "EcranText": [
+    "hdsatelit"
+   ],
+   "Efecte": [
+    "hdsatelit"
+   ],
+   "EpgBouquetSelector": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "EPGBouquetSelector": [
+    "openatv",
+    "openspa"
+   ],
+   "EpgDeleteMsg": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "EPGJumpTime": [
+    "openatv",
+    "openspa"
+   ],
+   "EpgLoadMsg": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "EpgSaveMsg": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "EPGSelection": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "EPGSelectionBase": [
+    "openatv",
+    "openvix",
+    "openbh"
+   ],
+   "EPGSelectionChannel": [
+    "openvix",
+    "openbh"
+   ],
+   "EPGSelectionGrid": [
+    "openatv",
+    "openvix",
+    "openbh"
+   ],
+   "EPGSelectionInfobarGrid": [
+    "openatv",
+    "openvix",
+    "openbh"
+   ],
+   "EPGSelectionInfobarSingle": [
+    "openatv",
+    "openvix",
+    "openbh"
+   ],
+   "EPGSelectionMulti": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "EPGSelectionSimilar": [
+    "openatv",
+    "openvix",
+    "openbh"
+   ],
+   "EPGSelectionSingle": [
+    "openatv",
+    "openvix",
+    "openbh"
+   ],
+   "EPGSelectionVertical": [
+    "openatv"
+   ],
+   "EPGServiceNumberSelection": [
+    "openvix",
+    "openbh"
+   ],
+   "EPGServiceNumberSelectionPopup": [
+    "openvix",
+    "openbh"
+   ],
+   "EPGvertical": [
+    "openspa"
+   ],
+   "EPGverticalPIG": [
+    "openspa"
+   ],
+   "Eroare": [
+    "hdsatelit"
+   ],
+   "EventView": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "EventViewContextMenu": [
+    "openvix",
+    "openbh"
+   ],
+   "EventViewEPGSelect": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "EventViewMovieEvent": [
+    "openatv",
+    "openspa"
+   ],
+   "EventViewSimple": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ExtensionsList": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "FactoryReset": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "FallbackTimerClass": [
+    "hdsatelit"
+   ],
+   "FallbackTunerSetup": [
+    "openvix",
+    "openbh"
+   ],
+   "FereastraNoPAT": [
+    "hdsatelit"
+   ],
+   "FixedMenu": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "FlashExpander": [
+    "openatv",
+    "openspa"
+   ],
+   "FlashImage": [
+    "openatv",
+    "openpli",
+    "teamblue",
+    "openspa"
+   ],
+   "FlashManager": [
+    "openatv",
+    "openspa"
+   ],
+   "FlashOnline": [
+    "openatv",
+    "openspa"
+   ],
+   "FlashSelectionMessageBox": [
+    "openatv"
+   ],
+   "FontSetup": [
+    "hdsatelit"
+   ],
+   "GeolocationInformation": [
+    "openatv",
+    "openspa"
+   ],
+   "Globals": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "GPTSlotManager": [
+    "openatv",
+    "openspa"
+   ],
+   "GraphicalEPG": [
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "GraphicalEPGPIG": [
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "GraphicalInfoBarEPG": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "GridEPG": [
+    "openvix",
+    "openbh"
+   ],
+   "GridEPGPIG": [
+    "openvix",
+    "openbh"
+   ],
+   "HarddiskConvertExt4Selection": [
+    "teamblue"
+   ],
+   "HarddiskFsckSelection": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit"
+   ],
+   "HarddiskSelection": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "HarddiskSetup": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit"
+   ],
+   "HarddiskWait": [
+    "hdsatelit"
+   ],
+   "HbbTVWindow": [
+    "hdsatelit"
+   ],
+   "HDMICECSetup": [
+    "openatv",
+    "openspa"
+   ],
+   "HdsAbout": [
+    "hdsatelit"
+   ],
+   "HdsAccesSsh": [
+    "hdsatelit"
+   ],
+   "HdsActualizarePiste": [
+    "hdsatelit"
+   ],
+   "HdsActualizari": [
+    "hdsatelit"
+   ],
+   "HdsActualizariScreen": [
+    "hdsatelit"
+   ],
+   "HdsAdaugaFeed": [
+    "hdsatelit"
+   ],
+   "HdsAfisaj": [
+    "hdsatelit"
+   ],
+   "HdsAfisajColor": [
+    "hdsatelit"
+   ],
+   "HdsAfisajEditare": [
+    "hdsatelit"
+   ],
+   "HdsAfisajPosta": [
+    "hdsatelit"
+   ],
+   "HdsAfisajTableta": [
+    "hdsatelit"
+   ],
+   "HdsAjutorCuprins": [
+    "hdsatelit"
+   ],
+   "HdsAjutorDistanta": [
+    "hdsatelit"
+   ],
+   "HdsAjutorDistantaAlege": [
+    "hdsatelit"
+   ],
+   "HdsAjutorDistantaSemn": [
+    "hdsatelit"
+   ],
+   "HdsAjutorLista": [
+    "hdsatelit"
+   ],
+   "HdsAjutorPagina": [
+    "hdsatelit"
+   ],
+   "HdsAlegePoza": [
+    "hdsatelit"
+   ],
+   "HdsAlegeSubtitrare": [
+    "hdsatelit"
+   ],
+   "HdsAnalizaFlux": [
+    "hdsatelit"
+   ],
+   "HdsAnalizaFluxEcran": [
+    "hdsatelit"
+   ],
+   "HdsAnuntRetea": [
+    "hdsatelit"
+   ],
+   "HdsAnuntStocare": [
+    "hdsatelit"
+   ],
+   "HdsAparateReteaScreen": [
+    "hdsatelit"
+   ],
+   "HdsAplicatii": [
+    "hdsatelit"
+   ],
+   "HdsAsistenta": [
+    "hdsatelit"
+   ],
+   "HdsAsistentaAlege": [
+    "hdsatelit"
+   ],
+   "HdsAsistentaConcluzii": [
+    "hdsatelit"
+   ],
+   "HdsAsistentaSemn": [
+    "hdsatelit"
+   ],
+   "HdsAsistentaTermeni": [
+    "hdsatelit"
+   ],
+   "HdsBetaAcord": [
+    "hdsatelit"
+   ],
+   "HdsBetaDate": [
+    "hdsatelit"
+   ],
+   "HdsBetaLegareQr": [
+    "hdsatelit"
+   ],
+   "HdsBetaMesaj": [
+    "hdsatelit"
+   ],
+   "HdsBetaNotaNoua": [
+    "hdsatelit"
+   ],
+   "HdsBetaNotaText": [
+    "hdsatelit"
+   ],
+   "HdsBetaPublic": [
+    "hdsatelit"
+   ],
+   "HdsBetaTester": [
+    "hdsatelit"
+   ],
+   "HdsBetaText": [
+    "hdsatelit"
+   ],
+   "HdsBetaTrimise": [
+    "hdsatelit"
+   ],
+   "HdsBluetooth": [
+    "hdsatelit"
+   ],
+   "HdsBucheteOrfane": [
+    "hdsatelit"
+   ],
+   "HdsButtonSetup": [
+    "hdsatelit"
+   ],
+   "HdsCalibrare": [
+    "hdsatelit"
+   ],
+   "HdsCalitateImagine": [
+    "hdsatelit"
+   ],
+   "HdsCalitateImagineColt": [
+    "hdsatelit"
+   ],
+   "HdsCapturaSalvata": [
+    "hdsatelit"
+   ],
+   "HdsCapturiGalerie": [
+    "hdsatelit"
+   ],
+   "HdsCautaGhid": [
+    "hdsatelit"
+   ],
+   "HdsCautareCanale": [
+    "hdsatelit"
+   ],
+   "HdsCautaSetari": [
+    "hdsatelit"
+   ],
+   "HdsCautaSetariAnunt": [
+    "hdsatelit"
+   ],
+   "HdsCeasPermanent": [
+    "hdsatelit"
+   ],
+   "HdsClasamentContributori": [
+    "hdsatelit"
+   ],
+   "HdsCopieImagineScreen": [
+    "hdsatelit"
+   ],
+   "HdsCopieSetariScreen": [
+    "hdsatelit"
+   ],
+   "HdsCrashlogAutoSubmit": [
+    "hdsatelit"
+   ],
+   "HdsCrashlogSetari": [
+    "hdsatelit"
+   ],
+   "HdsCulegereTotala": [
+    "hdsatelit"
+   ],
+   "HdsCulegereTotalaMers": [
+    "hdsatelit"
+   ],
+   "HdsDabPrincipal": [
+    "hdsatelit"
+   ],
+   "HdsDabUsbPregatire": [
+    "hdsatelit"
+   ],
+   "HdsDescarcareCautare": [
+    "hdsatelit"
+   ],
+   "HdsDescarcareCautareTv": [
+    "hdsatelit"
+   ],
+   "HdsDescarcareSetari": [
+    "hdsatelit"
+   ],
+   "HdsDespre": [
+    "hdsatelit"
+   ],
+   "HdsDespreFilm": [
+    "hdsatelit"
+   ],
+   "HdsDiagnosticPornire": [
+    "hdsatelit"
+   ],
+   "HdsDiagnosticPornireEcran": [
+    "hdsatelit"
+   ],
+   "HdsDiscAdministrare": [
+    "hdsatelit"
+   ],
+   "HdsDiscAsteptare": [
+    "hdsatelit"
+   ],
+   "HdsDiscCitire": [
+    "hdsatelit"
+   ],
+   "HdsDiscIntrebare": [
+    "hdsatelit"
+   ],
+   "HdsDishMotor": [
+    "hdsatelit"
+   ],
+   "HdsDishMotorEcran": [
+    "hdsatelit"
+   ],
+   "HdsDvbIAdaugaURL": [
+    "hdsatelit"
+   ],
+   "HdsDvbIAlegeTara": [
+    "hdsatelit"
+   ],
+   "HdsDvbIAvansat": [
+    "hdsatelit"
+   ],
+   "HdsDvbIOprit": [
+    "hdsatelit"
+   ],
+   "HdsDvbIReloadNow": [
+    "hdsatelit"
+   ],
+   "HdsDvbISetup": [
+    "hdsatelit"
+   ],
+   "HdsDvbMABRSetup": [
+    "hdsatelit"
+   ],
+   "HdsDVDIndisponibil": [
+    "hdsatelit"
+   ],
+   "HdsEcranNegru": [
+    "hdsatelit"
+   ],
+   "HdsEcranNegruFereastra": [
+    "hdsatelit"
+   ],
+   "HdsEcranNegruFond": [
+    "hdsatelit"
+   ],
+   "HdsEcranPornire": [
+    "hdsatelit"
+   ],
+   "HdsEcranRadio": [
+    "hdsatelit"
+   ],
+   "HdsEcranRadioOdihna": [
+    "hdsatelit"
+   ],
+   "HdsEcranRadioSetari": [
+    "hdsatelit"
+   ],
+   "HdsEditorCanale": [
+    "hdsatelit"
+   ],
+   "HdsEditorCanaleAjutor": [
+    "hdsatelit"
+   ],
+   "HdsEditorCanaleBife": [
+    "hdsatelit"
+   ],
+   "HdsEditorCanaleCopii": [
+    "hdsatelit"
+   ],
+   "HdsEditorCanaleDetalii": [
+    "hdsatelit"
+   ],
+   "HdsEditorCanaleFiltre": [
+    "hdsatelit"
+   ],
+   "HdsEditorCanaleFisier": [
+    "hdsatelit"
+   ],
+   "HdsEgalizator": [
+    "hdsatelit"
+   ],
+   "HdsExtensii": [
+    "hdsatelit"
+   ],
+   "HdsExtensiiActiune": [
+    "hdsatelit"
+   ],
+   "HdsFilmeSeriale": [
+    "hdsatelit"
+   ],
+   "HdsFilmPagina": [
+    "hdsatelit"
+   ],
+   "HdsFontInterfata": [
+    "hdsatelit"
+   ],
+   "HdsFonturi": [
+    "hdsatelit"
+   ],
+   "HdsForum": [
+    "hdsatelit"
+   ],
+   "HdsForumCont": [
+    "hdsatelit"
+   ],
+   "HdsForumMesaj": [
+    "hdsatelit"
+   ],
+   "HdsForumPoza": [
+    "hdsatelit"
+   ],
+   "HdsForumScrie": [
+    "hdsatelit"
+   ],
+   "HdsFundalPro": [
+    "hdsatelit"
+   ],
+   "HdsGalerieSigle": [
+    "hdsatelit"
+   ],
+   "HdsGhidGrafic": [
+    "hdsatelit"
+   ],
+   "HdsGhidInternet": [
+    "hdsatelit"
+   ],
+   "HdsHbbtvCurat": [
+    "hdsatelit"
+   ],
+   "HdsHbbtvExtern": [
+    "hdsatelit"
+   ],
+   "HdsHbbtvIncarcare": [
+    "hdsatelit"
+   ],
+   "HdsHdmiInfo": [
+    "hdsatelit"
+   ],
+   "HdsImagineOnline": [
+    "hdsatelit"
+   ],
+   "HdsImagineOnlineStraine": [
+    "hdsatelit"
+   ],
+   "HdsInformatiiTabel": [
+    "hdsatelit"
+   ],
+   "HdsIpkDosare": [
+    "hdsatelit"
+   ],
+   "HdsIptv4K": [
+    "hdsatelit"
+   ],
+   "HdsIptvArhiva": [
+    "hdsatelit"
+   ],
+   "HdsIptvClasic": [
+    "hdsatelit"
+   ],
+   "HdsIptvIncarcare": [
+    "hdsatelit"
+   ],
+   "HdsIstoricCanale": [
+    "hdsatelit"
+   ],
+   "HdsJurnaleSloturi": [
+    "hdsatelit"
+   ],
+   "HdsJurnalVersiuni": [
+    "hdsatelit"
+   ],
+   "HdsKexecInstalare": [
+    "hdsatelit"
+   ],
+   "HdsLicente": [
+    "hdsatelit"
+   ],
+   "HdsLicenteText": [
+    "hdsatelit"
+   ],
+   "HdsLimbiFeedSetup": [
+    "hdsatelit"
+   ],
+   "HdsListaAlbastra": [
+    "hdsatelit"
+   ],
+   "HdsListaCanale": [
+    "hdsatelit"
+   ],
+   "HdsListaCanaleRadio": [
+    "hdsatelit"
+   ],
+   "HdsListaCanaleSimpla": [
+    "hdsatelit"
+   ],
+   "HdsListeImplicite": [
+    "hdsatelit"
+   ],
+   "HdsListeInternet": [
+    "hdsatelit"
+   ],
+   "HdsLnbIntrebare": [
+    "hdsatelit"
+   ],
+   "HdsLnbPrevizualizare": [
+    "hdsatelit"
+   ],
+   "HdsLocInregistrari": [
+    "hdsatelit"
+   ],
+   "HdsLocReteaCautare": [
+    "hdsatelit"
+   ],
+   "HdsLocReteaEditare": [
+    "hdsatelit"
+   ],
+   "HdsLocReteaRasfoire": [
+    "hdsatelit"
+   ],
+   "HdsLoculAlegere": [
+    "hdsatelit"
+   ],
+   "HdsLoculDeMana": [
+    "hdsatelit"
+   ],
+   "HdsLoculEcran": [
+    "hdsatelit"
+   ],
+   "HdsLocuriRetea": [
+    "hdsatelit"
+   ],
+   "HdsLogManager": [
+    "hdsatelit"
+   ],
+   "HdsLogManagerViewLog": [
+    "hdsatelit"
+   ],
+   "HdsMarginiEcran": [
+    "hdsatelit"
+   ],
+   "HdsMarimeText": [
+    "hdsatelit"
+   ],
+   "HdsMemoryInfo": [
+    "hdsatelit"
+   ],
+   "HdsMeniuEcranPornire": [
+    "hdsatelit"
+   ],
+   "HdsMesaj": [
+    "hdsatelit"
+   ],
+   "HdsModSigur": [
+    "hdsatelit"
+   ],
+   "HdsModSigurDetalii": [
+    "hdsatelit"
+   ],
+   "HdsMontareDiscuri": [
+    "hdsatelit"
+   ],
+   "HdsMotorAlegere": [
+    "hdsatelit"
+   ],
+   "HdsMotorIntrebare": [
+    "hdsatelit"
+   ],
+   "HdsMotorLimite": [
+    "hdsatelit"
+   ],
+   "HdsMotorNumar": [
+    "hdsatelit"
+   ],
+   "HdsMozaic": [
+    "hdsatelit"
+   ],
+   "HdsNavigatorEcran": [
+    "hdsatelit"
+   ],
+   "HdsNavigatorSetari": [
+    "hdsatelit"
+   ],
+   "HdsNavigatorWeb": [
+    "hdsatelit"
+   ],
+   "HdsNavigatorWebSetari": [
+    "hdsatelit"
+   ],
+   "HdsNetworkInfo": [
+    "hdsatelit"
+   ],
+   "HdsNoutatiSateliti": [
+    "hdsatelit"
+   ],
+   "HdsOcrIntrebare": [
+    "hdsatelit"
+   ],
+   "HdsOcrLimbi": [
+    "hdsatelit"
+   ],
+   "HdsOsd": [
+    "hdsatelit"
+   ],
+   "HdsPanouUnelte": [
+    "hdsatelit"
+   ],
+   "HdsParteaDoua": [
+    "hdsatelit"
+   ],
+   "HdsPazaModel": [
+    "hdsatelit"
+   ],
+   "HdsPazaModelIntrebare": [
+    "hdsatelit"
+   ],
+   "HdsPazaModelRefuz": [
+    "hdsatelit"
+   ],
+   "HdsPaznic": [
+    "hdsatelit"
+   ],
+   "HdsPiconuri": [
+    "hdsatelit"
+   ],
+   "HdsPiconuriAlege": [
+    "hdsatelit"
+   ],
+   "HdsPisteLimbi": [
+    "hdsatelit"
+   ],
+   "HdsPornireMultipla": [
+    "hdsatelit"
+   ],
+   "HdsPornireStick": [
+    "hdsatelit"
+   ],
+   "HdsPositionerSetup": [
+    "hdsatelit"
+   ],
+   "HdsPoster": [
+    "hdsatelit"
+   ],
+   "HdsPotrivireSubtitrare": [
+    "hdsatelit"
+   ],
+   "HdsPrincipal": [
+    "hdsatelit"
+   ],
+   "HdsProcesor": [
+    "hdsatelit"
+   ],
+   "HdsQrRapoarte": [
+    "hdsatelit"
+   ],
+   "HdsQuadPip": [
+    "hdsatelit"
+   ],
+   "HdsRadioOnline": [
+    "hdsatelit"
+   ],
+   "HdsReceiverInfo": [
+    "hdsatelit"
+   ],
+   "HdsRecoveryNotice": [
+    "hdsatelit"
+   ],
+   "HdsReglajeImagine": [
+    "hdsatelit"
+   ],
+   "HdsRepornireRecuperare": [
+    "hdsatelit"
+   ],
+   "HdsRezolutieTv": [
+    "hdsatelit"
+   ],
+   "HdsSatbaseContributii": [
+    "hdsatelit"
+   ],
+   "HdsScanareFluxuri": [
+    "hdsatelit"
+   ],
+   "HdsScanareOperator": [
+    "hdsatelit"
+   ],
+   "HdsScreensaverAlegere": [
+    "hdsatelit"
+   ],
+   "HdsSerialPagina": [
+    "hdsatelit"
+   ],
+   "HdsServicii": [
+    "hdsatelit"
+   ],
+   "HdsServiciiAlege": [
+    "hdsatelit"
+   ],
+   "HdsSetari": [
+    "hdsatelit"
+   ],
+   "HdsSetupPlugin": [
+    "hdsatelit"
+   ],
+   "HdsSleepTimerEditRapid": [
+    "hdsatelit"
+   ],
+   "HdsSoftwareUpdate": [
+    "hdsatelit"
+   ],
+   "HdsSportAzi": [
+    "hdsatelit"
+   ],
+   "HdsSsvBaza": [
+    "hdsatelit"
+   ],
+   "HdsSsvCalendar": [
+    "hdsatelit"
+   ],
+   "HdsSsvCeas": [
+    "hdsatelit"
+   ],
+   "HdsSsvCer": [
+    "hdsatelit"
+   ],
+   "HdsSsvGalerie": [
+    "hdsatelit"
+   ],
+   "HdsSsvMozaic": [
+    "hdsatelit"
+   ],
+   "HdsSsvReceptor": [
+    "hdsatelit"
+   ],
+   "HdsSsvSigla": [
+    "hdsatelit"
+   ],
+   "HdsSsvStiri": [
+    "hdsatelit"
+   ],
+   "HdsSsvUrmeaza": [
+    "hdsatelit"
+   ],
+   "HdsSsvVremea": [
+    "hdsatelit"
+   ],
+   "HdsStartWizard": [
+    "hdsatelit"
+   ],
+   "HdsStorageInfo": [
+    "hdsatelit"
+   ],
+   "HdsSubtitrariAspect": [
+    "hdsatelit"
+   ],
+   "HdsSursaDescarcare": [
+    "hdsatelit"
+   ],
+   "HdsT2miPrincipal": [
+    "hdsatelit"
+   ],
+   "HdsTaskListScreen": [
+    "hdsatelit"
+   ],
+   "HdsTastaturaScaner": [
+    "hdsatelit"
+   ],
+   "HdsTelecomandaIR": [
+    "hdsatelit"
+   ],
+   "HdsTelecomenzi": [
+    "hdsatelit"
+   ],
+   "HdsTeletext": [
+    "hdsatelit"
+   ],
+   "HdsTemaInterfata": [
+    "hdsatelit"
+   ],
+   "HdsText": [
+    "hdsatelit"
+   ],
+   "HdsTextIesire": [
+    "hdsatelit"
+   ],
+   "HdsTraducereInstructiuni": [
+    "hdsatelit"
+   ],
+   "HdsTraducereSubtitrari": [
+    "hdsatelit"
+   ],
+   "HdsTraducereTelefon": [
+    "hdsatelit"
+   ],
+   "HdsTransmisie": [
+    "hdsatelit"
+   ],
+   "HdsTunerInfo": [
+    "hdsatelit"
+   ],
+   "HdsUltimaImagineEcran": [
+    "hdsatelit"
+   ],
+   "HdsVirtualKeyBoardNou": [
+    "hdsatelit"
+   ],
+   "HdsVodPlayer": [
+    "hdsatelit"
+   ],
+   "HdsVorbire": [
+    "hdsatelit"
+   ],
+   "HdsVpn": [
+    "hdsatelit"
+   ],
+   "HdsVpnFurnizor": [
+    "hdsatelit"
+   ],
+   "HdsVpnNord": [
+    "hdsatelit"
+   ],
+   "HdsVremea": [
+    "hdsatelit"
+   ],
+   "HdsVremeaOsd": [
+    "hdsatelit"
+   ],
+   "HdsWebControlSetup": [
+    "hdsatelit"
+   ],
+   "HdsWebTelefon": [
+    "hdsatelit"
+   ],
+   "HdsWifiCanaleScreen": [
+    "hdsatelit"
+   ],
+   "HdsYouTube": [
+    "hdsatelit"
+   ],
+   "HdsYouTubeFond": [
+    "hdsatelit"
+   ],
+   "HdsYouTubeGoogle": [
+    "hdsatelit"
+   ],
+   "HdsYouTubeRedare": [
+    "hdsatelit"
+   ],
+   "HelpMenu": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "HideVBILine": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "HistoryZap": [
+    "openatv",
+    "openspa"
+   ],
+   "HistoryZapSelector": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "HotkeySetup": [
+    "openpli",
+    "teamblue"
+   ],
+   "HotkeySetupSelect": [
+    "openpli",
+    "teamblue"
+   ],
+   "ImageBackup": [
+    "openatv",
+    "openspa"
+   ],
+   "IncorrectBoxInfoWizard": [
+    "openpli",
+    "teamblue"
+   ],
+   "InfoBar": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "InfoBarGridEPG": [
+    "openvix",
+    "openbh"
+   ],
+   "InfoBarLite": [
+    "openatv",
+    "openspa"
+   ],
+   "InfoBarMoviePlayerSummary": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "InfobarSingleEPG": [
+    "openvix",
+    "openbh"
+   ],
+   "InfoBarSummary": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "Information": [
+    "openatv",
+    "openspa"
+   ],
+   "InformationBase": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "InformationBenchmark": [
+    "openatv",
+    "openspa"
+   ],
+   "InformationBuild": [
+    "openatv",
+    "openspa"
+   ],
+   "InformationCommit": [
+    "openatv",
+    "openspa"
+   ],
+   "InformationDebug": [
+    "openatv",
+    "openspa"
+   ],
+   "InformationDistribution": [
+    "openatv",
+    "openspa"
+   ],
+   "InformationGeolocation": [
+    "openatv",
+    "openspa"
+   ],
+   "InformationMemory": [
+    "openatv",
+    "openspa"
+   ],
+   "InformationMultiBoot": [
+    "openatv",
+    "openspa"
+   ],
+   "InformationNetwork": [
+    "openatv",
+    "openspa"
+   ],
+   "InformationPicture": [
+    "openatv",
+    "openspa"
+   ],
+   "InformationReceiver": [
+    "openatv",
+    "openspa"
+   ],
+   "InformationService": [
+    "openatv",
+    "openspa"
+   ],
+   "InformationStorage": [
+    "openatv",
+    "openspa"
+   ],
+   "InformationStreaming": [
+    "openatv",
+    "openspa"
+   ],
+   "InformationSummary": [
+    "openatv",
+    "openspa"
+   ],
+   "InformationSystem": [
+    "openatv",
+    "openspa"
+   ],
+   "InformationTranslation": [
+    "openatv",
+    "openspa"
+   ],
+   "InformationTuner": [
+    "openatv",
+    "openspa"
+   ],
+   "InputBox": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "InputDeviceSelection": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "InputDeviceSetup": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "InsertService": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "installedPlugins": [
+    "openatv",
+    "openspa"
+   ],
+   "InstallWizard": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "InstallWizardIpkgUpdater": [
+    "openvix",
+    "openbh"
+   ],
+   "InstallWizardOpkgUpdater": [
+    "openpli",
+    "teamblue"
+   ],
+   "InstallWizardSmallBox": [
+    "openatv",
+    "openspa"
+   ],
+   "InstantRecordingEndTime": [
+    "openatv",
+    "openspa"
+   ],
+   "InstantRecordTimerEdit": [
+    "openatv",
+    "openspa"
+   ],
+   "InstantRecordTimerEntry": [
+    "openatv",
+    "openspa"
+   ],
+   "IntrebareAltaImagine": [
+    "hdsatelit"
+   ],
+   "Ipkg": [
+    "openvix",
+    "openbh",
+    "hdsatelit"
+   ],
+   "IpkgInstaller": [
+    "openatv",
+    "openspa"
+   ],
+   "Ipkuninstall": [
+    "openspa"
+   ],
+   "IpkuninstallList": [
+    "openspa"
+   ],
+   "IptvAlege": [
+    "hdsatelit"
+   ],
+   "IptvCont": [
+    "hdsatelit"
+   ],
+   "IptvDateAcces": [
+    "hdsatelit"
+   ],
+   "IptvDespre": [
+    "hdsatelit"
+   ],
+   "IptvFisierStalker": [
+    "hdsatelit"
+   ],
+   "IptvGrupe": [
+    "hdsatelit"
+   ],
+   "IptvImportStalker": [
+    "hdsatelit"
+   ],
+   "IptvOptiuni": [
+    "hdsatelit"
+   ],
+   "IptvPreluare": [
+    "hdsatelit"
+   ],
+   "IptvSetup": [
+    "hdsatelit"
+   ],
+   "IptvTextSerial": [
+    "hdsatelit"
+   ],
+   "IPv6Setup": [
+    "teamblue"
+   ],
+   "JobView": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "KexecInit": [
+    "openatv",
+    "openpli",
+    "teamblue",
+    "openspa"
+   ],
+   "KexecSlotManager": [
+    "openatv"
+   ],
+   "KeyboardSelection": [
+    "openatv",
+    "openspa"
+   ],
+   "LanguageDeleteWizard": [
+    "teamblue"
+   ],
+   "LanguageDownloadBrowser": [
+    "openvix",
+    "openbh"
+   ],
+   "LanguageSelection": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit"
+   ],
+   "LanguageSelectionSummary": [
+    "openvix",
+    "openbh"
+   ],
+   "LanguageWizard": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit"
+   ],
+   "LanguageWizardSummary": [
+    "openvix",
+    "openbh"
+   ],
+   "LCDClockSelector": [
+    "openspa"
+   ],
+   "LcdSkinSelector": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "ListaAlegerilor": [
+    "hdsatelit"
+   ],
+   "LocaleSelection": [
+    "openatv",
+    "openspa"
+   ],
+   "LocaleSelectionSummary": [
+    "openatv",
+    "openspa"
+   ],
+   "LocaleSettings": [
+    "openatv",
+    "openspa"
+   ],
+   "LocaleWizard": [
+    "openatv",
+    "openspa"
+   ],
+   "LocationBox": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "LogBase": [
+    "openvix",
+    "openbh"
+   ],
+   "LogInfo": [
+    "hdsatelit"
+   ],
+   "LogManager": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "LogManagerFb": [
+    "openvix",
+    "openbh"
+   ],
+   "LogManagerViewLog": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "MainMenu": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit"
+   ],
+   "MemoryInfo": [
+    "openpli",
+    "teamblue"
+   ],
+   "MemoryInformation": [
+    "openatv",
+    "openspa"
+   ],
+   "Menu": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "menu_": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "MenuDale": [
+    "hdsatelit"
+   ],
+   "MenuDaleSummary": [
+    "hdsatelit"
+   ],
+   "MenuHorizontal": [
+    "openatv",
+    "openspa"
+   ],
+   "MenuSort": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "MenuSummary": [
+    "openatv",
+    "openpli",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "MessageBox": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "MessageBoxSimple": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "MessageBoxSummary": [
+    "openatv",
+    "openspa"
+   ],
+   "MessageBoxWizard": [
+    "openvix",
+    "openbh"
+   ],
+   "MiniDLNASelection": [
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "MinuteInput": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "MMIDialog": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ModeQuestion": [
+    "hdsatelit"
+   ],
+   "MovieBrowserConfiguration": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "MovieContextMenu": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "MovieContextMenuSummary": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "MovieDetails": [
+    "openatv"
+   ],
+   "MovieDetailsSummary": [
+    "openatv"
+   ],
+   "MovieLocationBox": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "MovieMaintenanceReview": [
+    "openatv"
+   ],
+   "MovieMetadataEditor": [
+    "openatv"
+   ],
+   "MoviePlayer": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "MovieSelection": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "MovieSelectionSetup": [
+    "openatv",
+    "openspa"
+   ],
+   "MovieSelectionSlim": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "MovieSelectionSummary": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "MPHelp": [
+    "openatv",
+    "openspa"
+   ],
+   "MultiBootInformation": [
+    "openatv",
+    "openspa"
+   ],
+   "MultiBootManager": [
+    "openatv",
+    "openspa"
+   ],
+   "MultibootSelection": [
+    "openpli",
+    "teamblue"
+   ],
+   "MultiBootSelector": [
+    "openvix",
+    "openbh"
+   ],
+   "MultiBootSelectorSummary": [
+    "openvix",
+    "openbh"
+   ],
+   "MultiEPG": [
+    "openvix",
+    "openbh"
+   ],
+   "Mute": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "MuteMijloc": [
+    "hdsatelit"
+   ],
+   "mySmallChannelSelection": [
+    "openatv",
+    "openspa"
+   ],
+   "Nab_ConnectPop": [
+    "openbh"
+   ],
+   "Nab_DoStartCam": [
+    "openbh"
+   ],
+   "Nab_downArea": [
+    "openbh"
+   ],
+   "Nab_downCat": [
+    "openbh"
+   ],
+   "Nab_downPanel": [
+    "openbh"
+   ],
+   "Nab_downPanelIPK": [
+    "openbh"
+   ],
+   "Nab_ShowDownFile": [
+    "openbh"
+   ],
+   "Nab_ShowPreviewFile": [
+    "openbh"
+   ],
+   "Nab_Stats": [
+    "openbh"
+   ],
+   "Nab_uninstPanel": [
+    "openbh"
+   ],
+   "NabEnsetInfo": [
+    "openbh"
+   ],
+   "NabProcInfo": [
+    "openbh"
+   ],
+   "NameserverSetup": [
+    "openvix",
+    "openbh",
+    "hdsatelit"
+   ],
+   "NativeSlotManager": [
+    "openatv"
+   ],
+   "NetworkAdapterSelection": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit"
+   ],
+   "NetworkAdapterSetup": [
+    "openatv",
+    "openspa"
+   ],
+   "NetworkAdapterTest": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit"
+   ],
+   "NetworkAfp": [
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "NetworkBaseScreen": [
+    "openspa"
+   ],
+   "NetworkCredentials": [
+    "openatv",
+    "openspa"
+   ],
+   "NetworkFtp": [
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "NetworkFTP": [
+    "teamblue"
+   ],
+   "NetworkInadyn": [
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "NetworkInadynLog": [
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "NetworkInadynSetup": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "NetworkInformation": [
+    "openatv",
+    "openspa"
+   ],
+   "NetworkLog": [
+    "teamblue"
+   ],
+   "NetworkLogScreen": [
+    "openatv",
+    "openspa"
+   ],
+   "NetworkMacSetup": [
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "NetworkMiniDLNA": [
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "NetworkMiniDLNALog": [
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "NetworkMiniDLNASetup": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "NetworkMountSetup": [
+    "openatv",
+    "openspa"
+   ],
+   "NetworkMountsMenu": [
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "NetworkMountsOverview": [
+    "openatv",
+    "openspa"
+   ],
+   "NetworkMountsSummary": [
+    "openatv",
+    "openspa"
+   ],
+   "NetworkNfs": [
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "NetworkNFSSetup": [
+    "openatv",
+    "openspa"
+   ],
+   "NetworkOpenvpn": [
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "NetworkOverview": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "NetworkPassword": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "NetworkSABnzbd": [
+    "teamblue"
+   ],
+   "NetworkSamba": [
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "NetworkSambaLog": [
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "NetworkSambaSetup": [
+    "openatv",
+    "openspa"
+   ],
+   "NetworkSATPI": [
+    "teamblue"
+   ],
+   "NetworkService": [
+    "openvix"
+   ],
+   "NetworkServiceSetup": [
+    "openvix",
+    "openbh"
+   ],
+   "NetworkServicesSetup": [
+    "openatv",
+    "openspa"
+   ],
+   "NetworkServicesSummary": [
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "NetworkSetupService": [
+    "openvix"
+   ],
+   "NetworkShares": [
+    "openatv",
+    "openspa"
+   ],
+   "NetworkTelnet": [
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "NetworkTest": [
+    "openatv",
+    "openspa"
+   ],
+   "NetworkUdpxy": [
+    "openspa"
+   ],
+   "NetworkuShare": [
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "NetworkuShareLog": [
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "NetworkuShareSetup": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "NetworkVpnLog": [
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "NetworkWiFiActivator": [
+    "openatv",
+    "openspa"
+   ],
+   "NetworkWiFiScan": [
+    "openatv",
+    "openspa"
+   ],
+   "NetworkWiFiSetup": [
+    "openatv",
+    "openspa"
+   ],
+   "NetworkWizard": [
+    "openvix",
+    "openbh"
+   ],
+   "NetworkXupnpd": [
+    "openspa"
+   ],
+   "NetworkZeroTierSetup": [
+    "openatv",
+    "openspa"
+   ],
+   "NimSelection": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "NimSetup": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "NumberZap": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "NumberZapPicon": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "NumberZapWithName": [
+    "openatv",
+    "openspa"
+   ],
+   "NumericalTextInputHelpDialog": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "Ocupat": [
+    "hdsatelit"
+   ],
+   "OMMetrixWeatherSetup": [
+    "teamblue"
+   ],
+   "Opkg": [
+    "openatv",
+    "openpli",
+    "teamblue",
+    "openspa"
+   ],
+   "OSCamEntitleDetails": [
+    "openatv",
+    "openspa"
+   ],
+   "OSCamEntitlements": [
+    "openatv",
+    "openspa"
+   ],
+   "OSCamInfo": [
+    "openatv",
+    "openspa"
+   ],
+   "OSCamInfoCapability": [
+    "openatv",
+    "openspa"
+   ],
+   "OscamInfoConfigScreen": [
+    "openvix",
+    "openbh"
+   ],
+   "OSCamInfoLog": [
+    "openatv",
+    "openspa"
+   ],
+   "OscamInfoMenu": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "OSCamInfoSetup": [
+    "openatv",
+    "openspa"
+   ],
+   "oscECMInfo": [
+    "openvix",
+    "openbh"
+   ],
+   "oscEntitlements": [
+    "openvix",
+    "openbh"
+   ],
+   "oscInfo": [
+    "openvix",
+    "openbh"
+   ],
+   "oscReaderStats": [
+    "openvix",
+    "openbh"
+   ],
+   "OSDCalibration": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "PackageAction": [
+    "openatv",
+    "openspa"
+   ],
+   "PackageActionLog": [
+    "openatv",
+    "openspa"
+   ],
+   "PackageActionSummary": [
+    "openatv",
+    "openspa"
+   ],
+   "PackageFeedEditor": [
+    "openatv",
+    "openspa"
+   ],
+   "PackageFeedSelection": [
+    "openatv",
+    "openspa"
+   ],
+   "PanouTraducere": [
+    "hdsatelit"
+   ],
+   "ParentalControlBouquetEditor": [
+    "hdsatelit"
+   ],
+   "ParentalControlChangePin": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ParentalControlEditor": [
+    "hdsatelit"
+   ],
+   "ParentalControlSetup": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "PermanentPinEntry": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "PiconLocationBox": [
+    "openspa"
+   ],
+   "PiconPathsSetup": [
+    "openspa"
+   ],
+   "PiconSettings": [
+    "openatv",
+    "openspa"
+   ],
+   "PictureInformation": [
+    "openatv",
+    "openspa"
+   ],
+   "PictureInPicture": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "PictureInPictureZapping": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "PinguServiceInfo": [
+    "hdsatelit"
+   ],
+   "PinInput": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "PinInputPopup": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "PiPSetup": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "PiPZapSelection": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "PlaybackLocationBox": [
+    "openatv",
+    "openspa"
+   ],
+   "PlaybackSettings": [
+    "openatv",
+    "openspa"
+   ],
+   "PluginAction": [
+    "openatv",
+    "openspa"
+   ],
+   "PluginActionLog": [
+    "openatv",
+    "openspa"
+   ],
+   "PluginBrowser": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "PluginBrowserSetup": [
+    "openatv",
+    "openspa"
+   ],
+   "PluginBrowserSummary": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "PluginDownloadBrowser": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit"
+   ],
+   "PopupChoiceBox": [
+    "openvix",
+    "openbh"
+   ],
+   "PowerTimerEditList": [
+    "openvix",
+    "openbh"
+   ],
+   "PowerTimerEditListSummary": [
+    "openvix",
+    "openbh"
+   ],
+   "PowerTimerEntry": [
+    "openvix",
+    "openbh"
+   ],
+   "PowerTimerOverview": [
+    "openatv",
+    "openspa"
+   ],
+   "Preluat": [
+    "hdsatelit"
+   ],
+   "Processing": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ProcessingScreen": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "PumServiceInfos": [
+    "hdsatelit"
+   ],
+   "PVRState": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "qatServiceInfoEX": [
+    "hdsatelit"
+   ],
+   "QuadPiP": [
+    "openatv",
+    "openspa"
+   ],
+   "QuickEPG": [
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "QuickMenu": [
+    "openatv",
+    "openspa"
+   ],
+   "QuickMenuDevices": [
+    "openspa"
+   ],
+   "QuickSubtitlesConfigMenu": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "QuitMainloopScreen": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "RadioInfoBar": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "RassInteractive": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "RdsInfoDisplay": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "RdsInfoDisplaySummary": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "ReceiverInformation": [
+    "openatv",
+    "openspa"
+   ],
+   "RecordingSettings": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "RecordPathsSettings": [
+    "openpli",
+    "teamblue",
+    "hdsatelit"
+   ],
+   "RecordTimerEdit": [
+    "openatv",
+    "openspa"
+   ],
+   "RecordTimerEntry": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "RecordTimerOverview": [
+    "openatv",
+    "openspa"
+   ],
+   "RemoteControlType": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "RestartNetwork": [
+    "openatv",
+    "openspa"
+   ],
+   "RestoreMenu": [
+    "openatv",
+    "openspa"
+   ],
+   "RestorePlugins": [
+    "openatv",
+    "openspa"
+   ],
+   "RestoreScreen": [
+    "openatv",
+    "openspa"
+   ],
+   "RTLSDRSetup": [
+    "openatv",
+    "openspa"
+   ],
+   "RunSoftwareUpdate": [
+    "openatv",
+    "openspa"
+   ],
+   "RunSoftwareUpdateSummary": [
+    "openatv",
+    "openspa"
+   ],
+   "Satfinder": [
+    "hdsatelit"
+   ],
+   "ScanerAtsc": [
+    "hdsatelit"
+   ],
+   "ScanerCablu": [
+    "hdsatelit"
+   ],
+   "ScanerMaiMultiSateliti": [
+    "hdsatelit"
+   ],
+   "ScanerOarba": [
+    "hdsatelit"
+   ],
+   "ScanerSatelit": [
+    "hdsatelit"
+   ],
+   "ScanerTerestru": [
+    "hdsatelit"
+   ],
+   "ScanSetup": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ScanSimple": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "Scart": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "SchedulerEdit": [
+    "openatv",
+    "openspa"
+   ],
+   "SchedulerEntry": [
+    "openatv",
+    "openspa"
+   ],
+   "SchedulerOverview": [
+    "openatv",
+    "openspa"
+   ],
+   "Screensaver": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ScreenSaver": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ScreenSummary": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ScriptRunner": [
+    "openatv",
+    "openspa"
+   ],
+   "SDswap": [
+    "openatv"
+   ],
+   "SecondInfoBar": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "SecondInfoBarSimple": [
+    "openvix",
+    "openbh"
+   ],
+   "SeekBar": [
+    "openatv",
+    "openspa"
+   ],
+   "Seekbar": [
+    "openvix",
+    "openbh"
+   ],
+   "SelectImage": [
+    "openpli",
+    "teamblue"
+   ],
+   "SelectSatsEntryScreen": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "ServiceInfo": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ServiceInfoEX": [
+    "hdsatelit"
+   ],
+   "ServiceInformation": [
+    "openatv",
+    "openspa"
+   ],
+   "ServiceInfoSimple": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ServiceInfoSummary": [
+    "openvix",
+    "openbh"
+   ],
+   "ServiceScan": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "ServiceScanSummary": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "SessionGlobals": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "Setup": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "SetupDateTime": [
+    "openatv",
+    "openspa"
+   ],
+   "SetupFallbacktuner": [
+    "openatv",
+    "openpli",
+    "teamblue",
+    "openspa"
+   ],
+   "SetupSummary": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "SimpleChannelSelection": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "SimpleSummary": [
+    "openatv",
+    "openpli",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "SingleEPG": [
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "SkinSelection": [
+    "openatv",
+    "openspa"
+   ],
+   "SkinSelector": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "SkinSelectorSummary": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "SleepTimer": [
+    "openatv",
+    "openspa"
+   ],
+   "SleepTimerButton": [
+    "openatv",
+    "openspa"
+   ],
+   "SleepTimerEdit": [
+    "openpli",
+    "teamblue",
+    "hdsatelit"
+   ],
+   "SleepTimerSetup": [
+    "openpli",
+    "teamblue"
+   ],
+   "SlimChannelSelection": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "SmallChannelSelection": [
+    "openatv",
+    "openspa"
+   ],
+   "SoftcamScript": [
+    "openvix",
+    "openbh"
+   ],
+   "SoftcamSetup": [
+    "openatv",
+    "openpli",
+    "teamblue",
+    "openspa"
+   ],
+   "SoftwareManagerInfo": [
+    "openatv",
+    "openspa"
+   ],
+   "SoftwareUpdate": [
+    "openatv",
+    "openspa"
+   ],
+   "SoftwareUpdateChanges": [
+    "openvix",
+    "openbh"
+   ],
+   "SoftwareUpdateSummary": [
+    "openatv",
+    "openspa"
+   ],
+   "Standby": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "Standby2": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "StandbyScreen": [
+    "openpli",
+    "teamblue"
+   ],
+   "StandbySummary": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "StareSemnal": [
+    "hdsatelit"
+   ],
+   "StartWizard": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "StorageDeviceAction": [
+    "openatv",
+    "openspa"
+   ],
+   "StorageDiskInformation": [
+    "openatv",
+    "openspa"
+   ],
+   "StreamingClientsInfo": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "StreamingInformation": [
+    "openatv",
+    "openspa"
+   ],
+   "StreamRelaySetup": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "SubservicesQuickzap": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit"
+   ],
+   "SubtitleDisplay": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "SubtitleSelection": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "Swap": [
+    "openatv",
+    "openspa"
+   ],
+   "SwapAutostartSetup": [
+    "openatv"
+   ],
+   "SwapCreate": [
+    "openatv"
+   ],
+   "SwapManager": [
+    "hdsatelit"
+   ],
+   "SwapManagerSetup": [
+    "openatv"
+   ],
+   "SwitchToAndroid": [
+    "openpli",
+    "teamblue"
+   ],
+   "SystemInformation": [
+    "openatv",
+    "openspa"
+   ],
+   "SystemMemoryInfo": [
+    "openvix",
+    "openbh"
+   ],
+   "SystemNetworkInfo": [
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "SystemSwapsInfo": [
+    "openvix"
+   ],
+   "TagEditor": [
+    "openatv",
+    "hdsatelit",
+    "openspa"
+   ],
+   "TaskList": [
+    "openatv",
+    "openspa"
+   ],
+   "TaskListScreen": [
+    "openatv",
+    "openspa"
+   ],
+   "TaskView": [
+    "openatv",
+    "openspa"
+   ],
+   "TastaturaScaner": [
+    "hdsatelit"
+   ],
+   "TempFanControl": [
+    "hdsatelit"
+   ],
+   "TextBox": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "TextBoxPigLess": [
+    "openpli",
+    "teamblue"
+   ],
+   "Time": [
+    "openvix",
+    "openbh",
+    "hdsatelit",
+    "openspa"
+   ],
+   "TimeDateInput": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "TimerEditList": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "TimerEditListSummary": [
+    "openvix",
+    "openbh"
+   ],
+   "TimerEntry": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "TimerEntryBase": [
+    "openvix",
+    "openbh"
+   ],
+   "TimerLog": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "TimerLogBase": [
+    "openvix",
+    "openbh"
+   ],
+   "TimerLogSummary": [
+    "openatv",
+    "openspa"
+   ],
+   "TimerOverview": [
+    "openatv",
+    "openspa"
+   ],
+   "TimerOverviewBase": [
+    "openatv",
+    "openspa"
+   ],
+   "TimerOverviewSummary": [
+    "openatv",
+    "openspa"
+   ],
+   "TimerSanityConflict": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "TimerSelection": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "TimeshiftActive": [
+    "openspa"
+   ],
+   "TimeshiftLive": [
+    "openpli",
+    "teamblue"
+   ],
+   "TimeshiftLocationBox": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "TimeshiftSettings": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "TimeshiftState": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "Toast": [
+    "openatv",
+    "openspa"
+   ],
+   "ToastScreen": [
+    "openatv",
+    "openspa"
+   ],
+   "TranslationInfo": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit"
+   ],
+   "TranslationInformation": [
+    "openatv",
+    "openspa"
+   ],
+   "Troubleshoot": [
+    "openpli",
+    "teamblue"
+   ],
+   "TryQuitMainloop": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "TunerInformation": [
+    "openatv",
+    "openspa"
+   ],
+   "UBISlotManager": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "UnhandledKey": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "UpdateChoices": [
+    "openvix",
+    "openbh"
+   ],
+   "UpdatePlugin": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "UserInterfacePositioner": [
+    "openvix",
+    "openbh"
+   ],
+   "UserInterfacePositionerWizard": [
+    "openvix",
+    "openbh"
+   ],
+   "UserManual": [
+    "openatv",
+    "openspa"
+   ],
+   "uShareSelection": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "VideoMode": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "openspa"
+   ],
+   "VideoSettings": [
+    "openatv",
+    "openspa"
+   ],
+   "VideoSetup": [
+    "openvix",
+    "openbh",
+    "hdsatelit"
+   ],
+   "VideoWizard": [
+    "openatv",
+    "openvix",
+    "openbh",
+    "openspa"
+   ],
+   "VideoWizardSummary": [
+    "openvix",
+    "openbh"
+   ],
+   "VirtualKeyboard": [
+    "openatv",
+    "openspa"
+   ],
+   "VirtualKeyBoard": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "VirtualKeyBoardSummary": [
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "Volume": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "VolumeAdjustServiceSelection": [
+    "openatv",
+    "openspa"
+   ],
+   "VolumeAdjustSettings": [
+    "openatv",
+    "openspa"
+   ],
+   "VolumeMijloc": [
+    "hdsatelit"
+   ],
+   "VServiceInfo": [
+    "hdsatelit"
+   ],
+   "VuplusKexec": [
+    "openspa"
+   ],
+   "VuWizard": [
+    "openvix",
+    "openbh"
+   ],
+   "Wizard": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "WizardInstall": [
+    "openatv",
+    "openspa"
+   ],
+   "WizardInstallSmallBox": [
+    "openatv",
+    "openspa"
+   ],
+   "WizardLanguage": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "WizardStart": [
+    "openatv",
+    "openspa"
+   ],
+   "WizardSummary": [
+    "openatv",
+    "openpli",
+    "openvix",
+    "openbh",
+    "teamblue",
+    "hdsatelit",
+    "openspa"
+   ],
+   "WizardVideo": [
+    "openatv",
+    "openspa"
+   ],
+   "WlanConnectScreen": [
+    "hdsatelit"
+   ],
+   "WlanScanScreen": [
+    "hdsatelit"
+   ],
+   "WlanStatus": [
+    "openvix",
+    "openbh",
+    "teamblue"
+   ],
+   "WlanStatusScreen": [
+    "hdsatelit"
+   ],
+   "XMLHelp": [
+    "openatv",
+    "openspa"
+   ],
+   "YouTubeSecondInfoBar": [
+    "hdsatelit"
+   ]
+  }
+ },
+ "differentValues": {
+  "Attributes with different values between images": {
+   "listOrientation": {
+    "openatv": [
+     "grid",
+     "horizontal",
+     "vertical"
+    ],
+    "openvix": [
+     "grid",
+     "horizontal",
+     "orGrid",
+     "orHorizontal",
+     "orVertical",
+     "vertical"
+    ],
+    "openbh": [
+     "grid",
+     "horizontal",
+     "orGrid",
+     "orHorizontal",
+     "orVertical",
+     "vertical"
+    ],
+    "openspa": [
+     "grid",
+     "horizontal",
+     "vertical"
+    ]
+   },
+   "scale": {
+    "openatv": [
+     "aspect",
+     "center",
+     "centerBottom",
+     "centerScaled",
+     "centerTop",
+     "fill",
+     "height",
+     "keepAspect",
+     "leftBottom",
+     "leftCenter",
+     "leftMiddle",
+     "leftTop",
+     "middleBottom",
+     "middleScaled",
+     "middleTop",
+     "moveCenter",
+     "moveCenterBottom",
+     "moveCenterTop",
+     "moveLeftBottom",
+     "moveLeftCenter",
+     "moveLeftMiddle",
+     "moveLeftTop",
+     "moveMiddle",
+     "moveMiddleBottom",
+     "moveMiddleTop",
+     "moveRightBottom",
+     "moveRightCenter",
+     "moveRightMiddle",
+     "moveRightTop",
+     "none",
+     "off",
+     "on",
+     "rightBottom",
+     "rightCenter",
+     "rightMiddle",
+     "rightTop",
+     "scaleCenter",
+     "scaleCenterBottom",
+     "scaleCenterTop",
+     "scaleKeepAspect",
+     "scaleLeftBottom",
+     "scaleLeftCenter",
+     "scaleLeftMiddle",
+     "scaleLeftTop",
+     "scaleMiddle",
+     "scaleMiddleBottom",
+     "scaleMiddleTop",
+     "scaleRightBottom",
+     "scaleRightCenter",
+     "scaleRightMiddle",
+     "scaleRightTop",
+     "stretch",
+     "width"
+    ],
+    "openpli": [
+     "enabled",
+     "on",
+     "true",
+     "yes"
+    ],
+    "openvix": [
+     "enabled",
+     "on",
+     "true",
+     "yes"
+    ],
+    "openbh": [
+     "enabled",
+     "on",
+     "true",
+     "yes"
+    ],
+    "teamblue": [
+     "enabled",
+     "on",
+     "true",
+     "yes"
+    ],
+    "openspa": [
+     "aspect",
+     "center",
+     "centerBottom",
+     "centerScaled",
+     "centerTop",
+     "fill",
+     "height",
+     "keepAspect",
+     "leftBottom",
+     "leftCenter",
+     "leftMiddle",
+     "leftTop",
+     "middleBottom",
+     "middleScaled",
+     "middleTop",
+     "moveCenter",
+     "moveCenterBottom",
+     "moveCenterTop",
+     "moveLeftBottom",
+     "moveLeftCenter",
+     "moveLeftMiddle",
+     "moveLeftTop",
+     "moveMiddle",
+     "moveMiddleBottom",
+     "moveMiddleTop",
+     "moveRightBottom",
+     "moveRightCenter",
+     "moveRightMiddle",
+     "moveRightTop",
+     "none",
+     "off",
+     "on",
+     "rightBottom",
+     "rightCenter",
+     "rightMiddle",
+     "rightTop",
+     "scaleCenter",
+     "scaleCenterBottom",
+     "scaleCenterTop",
+     "scaleKeepAspect",
+     "scaleLeftBottom",
+     "scaleLeftCenter",
+     "scaleLeftMiddle",
+     "scaleLeftTop",
+     "scaleMiddle",
+     "scaleMiddleBottom",
+     "scaleMiddleTop",
+     "scaleRightBottom",
+     "scaleRightCenter",
+     "scaleRightMiddle",
+     "scaleRightTop",
+     "stretch",
+     "width"
+    ]
+   },
+   "scaleFlags": {
+    "openatv": [
+     "aspect",
+     "center",
+     "centerBottom",
+     "centerScaled",
+     "centerTop",
+     "fill",
+     "height",
+     "keepAspect",
+     "leftBottom",
+     "leftCenter",
+     "leftMiddle",
+     "leftTop",
+     "middleBottom",
+     "middleScaled",
+     "middleTop",
+     "moveCenter",
+     "moveCenterBottom",
+     "moveCenterTop",
+     "moveLeftBottom",
+     "moveLeftCenter",
+     "moveLeftMiddle",
+     "moveLeftTop",
+     "moveMiddle",
+     "moveMiddleBottom",
+     "moveMiddleTop",
+     "moveRightBottom",
+     "moveRightCenter",
+     "moveRightMiddle",
+     "moveRightTop",
+     "none",
+     "off",
+     "on",
+     "rightBottom",
+     "rightCenter",
+     "rightMiddle",
+     "rightTop",
+     "scaleCenter",
+     "scaleCenterBottom",
+     "scaleCenterTop",
+     "scaleKeepAspect",
+     "scaleLeftBottom",
+     "scaleLeftCenter",
+     "scaleLeftMiddle",
+     "scaleLeftTop",
+     "scaleMiddle",
+     "scaleMiddleBottom",
+     "scaleMiddleTop",
+     "scaleRightBottom",
+     "scaleRightCenter",
+     "scaleRightMiddle",
+     "scaleRightTop",
+     "stretch",
+     "width"
+    ],
+    "openpli": [
+     "moveCenter",
+     "moveCenterBottom",
+     "moveCenterTop",
+     "moveLeftBottom",
+     "moveLeftCenter",
+     "moveLeftTop",
+     "moveRightBottom",
+     "moveRightCenter",
+     "moveRightTop",
+     "none",
+     "scale",
+     "scaleCenter",
+     "scaleCenterBottom",
+     "scaleCenterTop",
+     "scaleKeepAspect",
+     "scaleLeftBottom",
+     "scaleLeftCenter",
+     "scaleLeftTop",
+     "scaleRightBottom",
+     "scaleRightCenter",
+     "scaleRightTop"
+    ],
+    "openvix": [
+     "moveCenter",
+     "moveCenterBottom",
+     "moveCenterTop",
+     "moveLeftBottom",
+     "moveLeftCenter",
+     "moveLeftTop",
+     "moveRightBottom",
+     "moveRightCenter",
+     "moveRightTop",
+     "none",
+     "scale",
+     "scaleCenter",
+     "scaleCenterBottom",
+     "scaleCenterTop",
+     "scaleKeepAspect",
+     "scaleLeftBottom",
+     "scaleLeftCenter",
+     "scaleLeftTop",
+     "scaleRightBottom",
+     "scaleRightCenter",
+     "scaleRightTop"
+    ],
+    "openbh": [
+     "moveCenter",
+     "moveCenterBottom",
+     "moveCenterTop",
+     "moveLeftBottom",
+     "moveLeftCenter",
+     "moveLeftTop",
+     "moveRightBottom",
+     "moveRightCenter",
+     "moveRightTop",
+     "none",
+     "scale",
+     "scaleCenter",
+     "scaleCenterBottom",
+     "scaleCenterTop",
+     "scaleKeepAspect",
+     "scaleLeftBottom",
+     "scaleLeftCenter",
+     "scaleLeftTop",
+     "scaleRightBottom",
+     "scaleRightCenter",
+     "scaleRightTop"
+    ],
+    "teamblue": [
+     "moveCenter",
+     "moveCenterBottom",
+     "moveCenterTop",
+     "moveLeftBottom",
+     "moveLeftCenter",
+     "moveLeftTop",
+     "moveRightBottom",
+     "moveRightCenter",
+     "moveRightTop",
+     "none",
+     "scale",
+     "scaleCenter",
+     "scaleCenterBottom",
+     "scaleCenterTop",
+     "scaleKeepAspect",
+     "scaleLeftBottom",
+     "scaleLeftCenter",
+     "scaleLeftTop",
+     "scaleRightBottom",
+     "scaleRightCenter",
+     "scaleRightTop"
+    ],
+    "openspa": [
+     "aspect",
+     "center",
+     "centerBottom",
+     "centerScaled",
+     "centerTop",
+     "fill",
+     "height",
+     "keepAspect",
+     "leftBottom",
+     "leftCenter",
+     "leftMiddle",
+     "leftTop",
+     "middleBottom",
+     "middleScaled",
+     "middleTop",
+     "moveCenter",
+     "moveCenterBottom",
+     "moveCenterTop",
+     "moveLeftBottom",
+     "moveLeftCenter",
+     "moveLeftMiddle",
+     "moveLeftTop",
+     "moveMiddle",
+     "moveMiddleBottom",
+     "moveMiddleTop",
+     "moveRightBottom",
+     "moveRightCenter",
+     "moveRightMiddle",
+     "moveRightTop",
+     "none",
+     "off",
+     "on",
+     "rightBottom",
+     "rightCenter",
+     "rightMiddle",
+     "rightTop",
+     "scaleCenter",
+     "scaleCenterBottom",
+     "scaleCenterTop",
+     "scaleKeepAspect",
+     "scaleLeftBottom",
+     "scaleLeftCenter",
+     "scaleLeftMiddle",
+     "scaleLeftTop",
+     "scaleMiddle",
+     "scaleMiddleBottom",
+     "scaleMiddleTop",
+     "scaleRightBottom",
+     "scaleRightCenter",
+     "scaleRightMiddle",
+     "scaleRightTop",
+     "stretch",
+     "width"
+    ]
+   },
+   "scrollbarMode": {
+    "openatv": [
+     "showAlways",
+     "showLeft",
+     "showLeftAlways",
+     "showLeftOnDemand",
+     "showNever",
+     "showOnDemand",
+     "showOnDemandShrink",
+     "showTopAlways",
+     "showTopOnDemand"
+    ],
+    "openpli": [
+     "showAlways",
+     "showLeft",
+     "showNever",
+     "showOnDemand"
+    ],
+    "openvix": [
+     "showAlways",
+     "showLeft",
+     "showNever",
+     "showOnDemand",
+     "showTop"
+    ],
+    "openbh": [
+     "showAlways",
+     "showLeft",
+     "showNever",
+     "showOnDemand",
+     "showTop"
+    ],
+    "teamblue": [
+     "showAlways",
+     "showLeft",
+     "showNever",
+     "showOnDemand"
+    ],
+    "openspa": [
+     "showAlways",
+     "showLeft",
+     "showLeftAlways",
+     "showLeftOnDemand",
+     "showNever",
+     "showOnDemand",
+     "showOnDemandShrink",
+     "showTopAlways",
+     "showTopOnDemand"
+    ]
+   },
+   "scrollbarScroll": {
+    "openatv": [
+     "byCenter",
+     "byLine",
+     "byPage"
+    ],
+    "openspa": [
+     "byLine",
+     "byPage"
+    ]
+   },
+   "valign": {
+    "openatv": [
+     "bottom",
+     "center",
+     "middle",
+     "top"
+    ],
+    "openpli": [
+     "bottom",
+     "center",
+     "top"
+    ],
+    "openvix": [
+     "bottom",
+     "center",
+     "top"
+    ],
+    "openbh": [
+     "bottom",
+     "center",
+     "top"
+    ],
+    "teamblue": [
+     "bottom",
+     "center",
+     "top"
+    ],
+    "openspa": [
+     "bottom",
+     "center",
+     "middle",
+     "top"
+    ]
+   }
+  },
+  "Converters with different arguments between images": {
+   "ChannelNumbers": {
+    "openatv": [
+     "Australia",
+     "DVB-T",
+     "Europe"
+    ],
+    "openvix": [
+     "Australia",
+     "DVB-T",
+     "Europe"
+    ],
+    "openbh": [
+     "Australia",
+     "DVB-T",
+     "Europe"
+    ],
+    "teamblue": [
+     "Australia",
+     "DVB-T",
+     "Europe"
+    ],
+    "hdsatelit": [
+     "australia",
+     "dvb-t",
+     "europe"
+    ],
+    "openspa": [
+     "Australia",
+     "DVB-T",
+     "Europe"
+    ]
+   },
+   "ClientsStreaming": {
+    "openatv": [
+     "ALL",
+     "DATA",
+     "ENCODER",
+     "EXTRA_INFO",
+     "INFO",
+     "INFO_RESOLVE",
+     "INFO_RESOLVE_SHORT",
+     "NAME",
+     "NUMBER",
+     "REF",
+     "SHORT_ALL"
+    ],
+    "openpli": [
+     "ALL",
+     "ENCODER",
+     "INFO",
+     "INFO_RESOLVE",
+     "INFO_RESOLVE_SHORT",
+     "NAME",
+     "NUMBER",
+     "REF",
+     "SHORT_ALL"
+    ],
+    "openvix": [
+     "ALL",
+     "ENCODER",
+     "INFO",
+     "INFO_RESOLVE",
+     "INFO_RESOLVE_SHORT",
+     "NAME",
+     "NUMBER",
+     "REF",
+     "SHORT_ALL"
+    ],
+    "openbh": [
+     "ALL",
+     "ENCODER",
+     "INFO",
+     "INFO_RESOLVE",
+     "INFO_RESOLVE_SHORT",
+     "NAME",
+     "NUMBER",
+     "REF",
+     "SHORT_ALL"
+    ],
+    "teamblue": [
+     "ALL",
+     "ENCODER",
+     "INFO",
+     "INFO_RESOLVE",
+     "INFO_RESOLVE_SHORT",
+     "NAME",
+     "NUMBER",
+     "REF",
+     "SHORT_ALL"
+    ],
+    "openspa": [
+     "ALL",
+     "DATA",
+     "ENCODER",
+     "EXTRA_INFO",
+     "INFO",
+     "INFO_RESOLVE",
+     "INFO_RESOLVE_SHORT",
+     "NAME",
+     "NUMBER",
+     "REF",
+     "SHORT_ALL"
+    ]
+   },
+   "ClockToText": {
+    "openatv": [
+     "AsLength",
+     "AsLengthHours",
+     "AsLengthSeconds",
+     "Date",
+     "DateNoDay",
+     "DateNoDayNoYear",
+     "DateNoDayShortMonth",
+     "DateNoDayShortMonthNoYear",
+     "DateNoYear",
+     "DateShortDay",
+     "DateShortDayNoMonthNoYear",
+     "DateShortDayShortMonth",
+     "DateShortDayShortMonthNoYear",
+     "DateTime",
+     "DateTimeShortDayShortMonthNoSeconds",
+     "Default",
+     "Display",
+     "DisplayDate",
+     "DisplayDayDate",
+     "DisplayTime",
+     "Full",
+     "FullDate",
+     "InMinutes",
+     "LongDate",
+     "LongFullDate",
+     "Mixed",
+     "ShortDate",
+     "ShortFullDate",
+     "Time",
+     "TimeLong",
+     "TimeMixed",
+     "TimeNoMeridiem",
+     "TimeShort",
+     "TimeShortNoMeridiem",
+     "Timestamp",
+     "VFD",
+     "VFD08",
+     "VFD12",
+     "VFD14",
+     "VFD18",
+     "WithSeconds"
+    ],
+    "openpli": [
+     "AsLength",
+     "AsLengthHours",
+     "AsLengthSeconds",
+     "Date",
+     "Format",
+     "Full",
+     "FullDate",
+     "InMinutes",
+     "LongDate",
+     "NoSpace",
+     "Proportional",
+     "ShortDate",
+     "Timestamp",
+     "VFD",
+     "WithSeconds"
+    ],
+    "openvix": [
+     "AsLength",
+     "AsLengthHours",
+     "AsLengthSeconds",
+     "Date",
+     "Default",
+     "Display",
+     "DisplayDate",
+     "DisplayDayDate",
+     "DisplayTime",
+     "Full",
+     "FullDate",
+     "InMinutes",
+     "LongDate",
+     "LongFullDate",
+     "Mixed",
+     "ShortDate",
+     "ShortFullDate",
+     "Timestamp",
+     "VFD",
+     "VFD08",
+     "VFD11",
+     "VFD12",
+     "VFD14",
+     "VFD18",
+     "WithSeconds"
+    ],
+    "openbh": [
+     "AsLength",
+     "AsLengthHours",
+     "AsLengthSeconds",
+     "Date",
+     "Default",
+     "Display",
+     "DisplayDate",
+     "DisplayDayDate",
+     "DisplayTime",
+     "Full",
+     "FullDate",
+     "InMinutes",
+     "LongDate",
+     "LongFullDate",
+     "Mixed",
+     "ShortDate",
+     "ShortFullDate",
+     "Timestamp",
+     "VFD",
+     "VFD08",
+     "VFD11",
+     "VFD12",
+     "VFD14",
+     "VFD18",
+     "WithSeconds"
+    ],
+    "teamblue": [
+     "AsLength",
+     "AsLengthHours",
+     "AsLengthSeconds",
+     "Date",
+     "Format",
+     "Full",
+     "FullDate",
+     "InMinutes",
+     "LongDate",
+     "NoSpace",
+     "Proportional",
+     "ShortDate",
+     "Timestamp",
+     "VFD",
+     "WithSeconds"
+    ],
+    "hdsatelit": [
+     "AsLength",
+     "Date",
+     "InMinutes",
+     "Timestamp",
+     "WithSeconds"
+    ],
+    "openspa": [
+     "AsLength",
+     "AsLengthHours",
+     "AsLengthSeconds",
+     "Date",
+     "Default",
+     "Display",
+     "DisplayDate",
+     "DisplayDayDate",
+     "DisplayTime",
+     "Full",
+     "FullDate",
+     "InMinutes",
+     "LongDate",
+     "LongFullDate",
+     "Mixed",
+     "ShortDate",
+     "ShortFullDate",
+     "Timestamp",
+     "VFD",
+     "VFD08",
+     "VFD11",
+     "VFD12",
+     "VFD14",
+     "VFD18",
+     "WithSeconds"
+    ]
+   },
+   "ConfigEntryTest": {
+    "openatv": [
+     "CheckInvertSourceBoolean",
+     "CheckSourceBoolean",
+     "config.",
+     "Ignore",
+     "Invert"
+    ],
+    "openpli": [
+     "config."
+    ],
+    "openvix": [
+     "CheckInvertSourceBoolean",
+     "CheckSourceBoolean",
+     "config.",
+     "Ignore",
+     "Invert"
+    ],
+    "openbh": [
+     "CheckInvertSourceBoolean",
+     "CheckSourceBoolean",
+     "config.",
+     "Ignore",
+     "Invert"
+    ],
+    "teamblue": [
+     "config."
+    ],
+    "openspa": [
+     "CheckInvertSourceBoolean",
+     "CheckSourceBoolean",
+     "config.",
+     "Ignore",
+     "Invert"
+    ]
+   },
+   "CryptoInfo": {
+    "openatv": [
+     "VerboseInfo"
+    ],
+    "openpli": [
+     "FullInfo",
+     "VerboseInfo"
+    ],
+    "openvix": [
+     "FullInfo",
+     "VerboseInfo"
+    ],
+    "openbh": [
+     "FullInfo",
+     "VerboseInfo"
+    ],
+    "teamblue": [
+     "FullInfo",
+     "VerboseInfo"
+    ],
+    "openspa": [
+     "VerboseInfo"
+    ]
+   },
+   "EventName": {
+    "openatv": [
+     "CRIDEpisode",
+     "CRIDRecommendation",
+     "CRIDSeries",
+     "Description",
+     "Duration",
+     "Elapsed",
+     "ElapsedVFD",
+     "EndTime",
+     "EPGSource",
+     "ExtendedDescription",
+     "ExtraData",
+     "FileSize",
+     "FullDescription",
+     "Genre",
+     "GenreList",
+     "IsRunningStatus",
+     "MediaPath",
+     "Name",
+     "NameNext",
+     "NameNextOnly",
+     "NameNow",
+     "NextDescription",
+     "NextDuration",
+     "NextEndTime",
+     "NextName",
+     "NextNameOnly",
+     "NextStartTime",
+     "NextTimes",
+     "NotSeparated",
+     "NotTrimmed",
+     "NowName",
+     "Pdc",
+     "PdcTime",
+     "PdcTimeShort",
+     "Progress",
+     "Rating",
+     "RatingCode",
+     "RatingCountry",
+     "RatingIcon",
+     "RatingRaw",
+     "RatingTextAndColor",
+     "RawRating",
+     "Remaining",
+     "RemainingVFD",
+     "RunningStatus",
+     "Separated",
+     "SeparatorComma",
+     "SeparatorSlash",
+     "ServiceName",
+     "ServiceReference",
+     "ShortDescription",
+     "SmallRating",
+     "StartTime",
+     "ThirdDescription",
+     "ThirdDuration",
+     "ThirdEndTime",
+     "ThirdName",
+     "ThirdNameOnly",
+     "ThirdStartTime",
+     "ThirdTimes",
+     "Times",
+     "Trimmed",
+     "VFDElapsed",
+     "VFDRemaining"
+    ],
+    "openpli": [
+     "Description",
+     "DURATION",
+     "ENDTIME",
+     "ExtendedDescription",
+     "FullDescription",
+     "Genre",
+     "IsRunningStatus",
+     "NAME",
+     "NameNext",
+     "NameNow",
+     "Pdc",
+     "PdcTime",
+     "PdcTimeShort",
+     "Rating",
+     "RatingTextAndColor",
+     "RawRating",
+     "SmallRating",
+     "STARTTIME",
+     "TIMERANGE"
+    ],
+    "openvix": [
+     "Description",
+     "DURATION",
+     "ENDTIME",
+     "ExtendedDescription",
+     "FullDescription",
+     "Genre",
+     "GenreList",
+     "IsRunningStatus",
+     "NAME",
+     "Name",
+     "NameNext",
+     "NameNextOnly",
+     "NameNow",
+     "NextDescription",
+     "NextName",
+     "NextNameOnly",
+     "NotSeparated",
+     "NotTrimmed",
+     "NowName",
+     "Pdc",
+     "PdcTime",
+     "PdcTimeShort",
+     "Rating",
+     "RatingCountry",
+     "RatingIcon",
+     "RatingTextAndColor",
+     "RawRating",
+     "Separated",
+     "SeparatorComma",
+     "SeparatorSlash",
+     "ShortDescription",
+     "SmallRating",
+     "STARTTIME",
+     "ThirdDescription",
+     "ThirdName",
+     "ThirdNameOnly",
+     "TIMERANGE",
+     "Trimmed"
+    ],
+    "openbh": [
+     "Description",
+     "DURATION",
+     "ENDTIME",
+     "ExtendedDescription",
+     "FullDescription",
+     "Genre",
+     "GenreList",
+     "IsRunningStatus",
+     "NAME",
+     "Name",
+     "NameNext",
+     "NameNextOnly",
+     "NameNow",
+     "NextDescription",
+     "NextName",
+     "NextNameOnly",
+     "NotSeparated",
+     "NotTrimmed",
+     "NowName",
+     "Pdc",
+     "PdcTime",
+     "PdcTimeShort",
+     "Rating",
+     "RatingCountry",
+     "RatingIcon",
+     "RatingTextAndColor",
+     "RawRating",
+     "Separated",
+     "SeparatorComma",
+     "SeparatorSlash",
+     "ShortDescription",
+     "SmallRating",
+     "STARTTIME",
+     "ThirdDescription",
+     "ThirdName",
+     "ThirdNameOnly",
+     "TIMERANGE",
+     "Trimmed"
+    ],
+    "teamblue": [
+     "Description",
+     "DURATION",
+     "ENDTIME",
+     "ExtendedDescription",
+     "FullDescription",
+     "Genre",
+     "IsRunningStatus",
+     "NAME",
+     "NameNext",
+     "NameNow",
+     "Pdc",
+     "PdcTime",
+     "PdcTimeShort",
+     "Rating",
+     "RatingTextAndColor",
+     "RawRating",
+     "SmallRating",
+     "STARTTIME",
+     "TIMERANGE"
+    ],
+    "hdsatelit": [
+     "Description",
+     "ExtendedDescription",
+     "FullDescription"
+    ],
+    "openspa": [
+     "CRIDEpisode",
+     "CRIDRecommendation",
+     "CRIDSeries",
+     "Description",
+     "Duration",
+     "Elapsed",
+     "ElapsedVFD",
+     "EndTime",
+     "EPGSource",
+     "ExtendedDescription",
+     "ExtraData",
+     "FileSize",
+     "FullDescription",
+     "Genre",
+     "GenreList",
+     "IsRunningStatus",
+     "MediaPath",
+     "Name",
+     "NameNext",
+     "NameNextOnly",
+     "NameNow",
+     "NextDescription",
+     "NextDuration",
+     "NextEndTime",
+     "NextName",
+     "NextNameOnly",
+     "NextStartTime",
+     "NextTimes",
+     "NotSeparated",
+     "NotTrimmed",
+     "NowName",
+     "Pdc",
+     "PdcTime",
+     "PdcTimeShort",
+     "Progress",
+     "Rating",
+     "RatingCode",
+     "RatingCountry",
+     "RatingIcon",
+     "RatingRaw",
+     "RatingTextAndColor",
+     "RawRating",
+     "Remaining",
+     "RemainingVFD",
+     "RunningStatus",
+     "Separated",
+     "SeparatorComma",
+     "SeparatorSlash",
+     "ServiceName",
+     "ServiceReference",
+     "ShortDescription",
+     "SmallRating",
+     "StartTime",
+     "ThirdDescription",
+     "ThirdDuration",
+     "ThirdEndTime",
+     "ThirdName",
+     "ThirdNameOnly",
+     "ThirdStartTime",
+     "ThirdTimes",
+     "Times",
+     "Trimmed",
+     "VFDElapsed",
+     "VFDRemaining"
+    ]
+   },
+   "EventTime": {
+    "openatv": [
+     "CRIDEpisode",
+     "CRIDRecommendation",
+     "CRIDSeries",
+     "Description",
+     "Duration",
+     "Elapsed",
+     "ElapsedVFD",
+     "EndTime",
+     "EPGSource",
+     "ExtendedDescription",
+     "ExtraData",
+     "FileSize",
+     "FullDescription",
+     "Genre",
+     "GenreList",
+     "IsRunningStatus",
+     "MediaPath",
+     "Name",
+     "NameNext",
+     "NameNextOnly",
+     "NameNow",
+     "NextDescription",
+     "NextDuration",
+     "NextEndTime",
+     "NextName",
+     "NextNameOnly",
+     "NextStartTime",
+     "NextTimes",
+     "NotSeparated",
+     "NotTrimmed",
+     "NowName",
+     "Pdc",
+     "PdcTime",
+     "PdcTimeShort",
+     "Progress",
+     "Rating",
+     "RatingCode",
+     "RatingCountry",
+     "RatingIcon",
+     "RatingRaw",
+     "RatingTextAndColor",
+     "RawRating",
+     "Remaining",
+     "RemainingVFD",
+     "RunningStatus",
+     "Separated",
+     "SeparatorComma",
+     "SeparatorSlash",
+     "ServiceName",
+     "ServiceReference",
+     "ShortDescription",
+     "SmallRating",
+     "StartTime",
+     "ThirdDescription",
+     "ThirdDuration",
+     "ThirdEndTime",
+     "ThirdName",
+     "ThirdNameOnly",
+     "ThirdStartTime",
+     "ThirdTimes",
+     "Times",
+     "Trimmed",
+     "VFDElapsed",
+     "VFDRemaining"
+    ],
+    "openpli": [
+     "Duration",
+     "EndTime",
+     "Progress",
+     "Remaining",
+     "StartTime"
+    ],
+    "openvix": [
+     "Duration",
+     "Elapsed",
+     "EndTime",
+     "NextDuration",
+     "NextEndTime",
+     "NextStartTime",
+     "NextTimes",
+     "Progress",
+     "Remaining",
+     "StartTime",
+     "ThirdDuration",
+     "ThirdEndTime",
+     "ThirdStartTime",
+     "ThirdTimes",
+     "Times",
+     "VFDElapsed",
+     "VFDRemaining"
+    ],
+    "openbh": [
+     "Duration",
+     "Elapsed",
+     "EndTime",
+     "NextDuration",
+     "NextEndTime",
+     "NextStartTime",
+     "NextTimes",
+     "Progress",
+     "Remaining",
+     "StartTime",
+     "ThirdDuration",
+     "ThirdEndTime",
+     "ThirdStartTime",
+     "ThirdTimes",
+     "Times",
+     "VFDElapsed",
+     "VFDRemaining"
+    ],
+    "teamblue": [
+     "Duration",
+     "EndTime",
+     "Progress",
+     "Remaining",
+     "StartTime"
+    ],
+    "hdsatelit": [
+     "Duration",
+     "EndTime",
+     "Progress",
+     "Remaining",
+     "StartTime"
+    ],
+    "openspa": [
+     "CRIDEpisode",
+     "CRIDRecommendation",
+     "CRIDSeries",
+     "Description",
+     "Duration",
+     "Elapsed",
+     "ElapsedVFD",
+     "EndTime",
+     "EPGSource",
+     "ExtendedDescription",
+     "ExtraData",
+     "FileSize",
+     "FullDescription",
+     "Genre",
+     "GenreList",
+     "IsRunningStatus",
+     "MediaPath",
+     "Name",
+     "NameNext",
+     "NameNextOnly",
+     "NameNow",
+     "NextDescription",
+     "NextDuration",
+     "NextEndTime",
+     "NextName",
+     "NextNameOnly",
+     "NextStartTime",
+     "NextTimes",
+     "NotSeparated",
+     "NotTrimmed",
+     "NowName",
+     "Pdc",
+     "PdcTime",
+     "PdcTimeShort",
+     "Progress",
+     "Rating",
+     "RatingCode",
+     "RatingCountry",
+     "RatingIcon",
+     "RatingRaw",
+     "RatingTextAndColor",
+     "RawRating",
+     "Remaining",
+     "RemainingVFD",
+     "RunningStatus",
+     "Separated",
+     "SeparatorComma",
+     "SeparatorSlash",
+     "ServiceName",
+     "ServiceReference",
+     "ShortDescription",
+     "SmallRating",
+     "StartTime",
+     "ThirdDescription",
+     "ThirdDuration",
+     "ThirdEndTime",
+     "ThirdName",
+     "ThirdNameOnly",
+     "ThirdStartTime",
+     "ThirdTimes",
+     "Times",
+     "Trimmed",
+     "VFDElapsed",
+     "VFDRemaining"
+    ]
+   },
+   "ExtendedServiceInfo": {
+    "openatv": [
+     "Config",
+     "OrbitalPosition",
+     "Provider",
+     "SatName",
+     "ServiceName",
+     "ServiceNumber"
+    ],
+    "teamblue": [
+     "Config",
+     "OrbitalPosition",
+     "Provider",
+     "SatName",
+     "ServiceName",
+     "ServiceNumber",
+     "tuner_type"
+    ],
+    "openspa": [
+     "Config",
+     "OrbitalPosition",
+     "Provider",
+     "SatName",
+     "ServiceName",
+     "ServiceNumber"
+    ]
+   },
+   "ExtremeInfo": {
+    "openatv": [
+     "BetaCrypt",
+     "BetaEcm",
+     "BisCrypt",
+     "BisEcm",
+     "BulCrypt",
+     "BulEcm",
+     "CaID",
+     "CaidInfo",
+     "CamName",
+     "CCcam-s2s",
+     "ConaxCrypt",
+     "ConaxEcm",
+     "Crd",
+     "CrwCrypt",
+     "CrwEcm",
+     "DreamCrypt",
+     "DreamEcm",
+     "EcmInfo",
+     "Emu",
+     "emu",
+     "Fta",
+     "IrdCrypt",
+     "IrdEcm",
+     "Mgcamd",
+     "msec",
+     "NagraCrypt",
+     "NagraEcm",
+     "NdsCrypt",
+     "NdsEcm",
+     "Net",
+     "Number",
+     "SecaCrypt",
+     "SecaEcm",
+     "TunerInfo",
+     "TunerInfoBP",
+     "ViaCrypt",
+     "ViaEcm"
+    ],
+    "hdsatelit": [
+     "protocol"
+    ],
+    "openspa": [
+     "BetaCrypt",
+     "BetaEcm",
+     "BisCrypt",
+     "BisEcm",
+     "BulCrypt",
+     "BulEcm",
+     "CaID",
+     "CaidInfo",
+     "CamName",
+     "CCcam-s2s",
+     "ConaxCrypt",
+     "ConaxEcm",
+     "Crd",
+     "CrwCrypt",
+     "CrwEcm",
+     "DreamCrypt",
+     "DreamEcm",
+     "EcmInfo",
+     "Emu",
+     "emu",
+     "Fta",
+     "IrdCrypt",
+     "IrdEcm",
+     "Mgcamd",
+     "msec",
+     "NagraCrypt",
+     "NagraEcm",
+     "NdsCrypt",
+     "NdsEcm",
+     "Net",
+     "Number",
+     "SecaCrypt",
+     "SecaEcm",
+     "TunerInfo",
+     "TunerInfoBP",
+     "ViaCrypt",
+     "ViaEcm"
+    ]
+   },
+   "FrontendInfo": {
+    "openatv": [
+     "AGC",
+     "BER",
+     "NUMBER",
+     "SNR",
+     "SNRdB",
+     "SNRStream",
+     "TYPE"
+    ],
+    "openpli": [
+     "AGC",
+     "ATSC",
+     "BER",
+     "DVB-C",
+     "DVB-S",
+     "DVB-T",
+     "NUMBER",
+     "SNR",
+     "SNRdB",
+     "TYPE",
+     "USE_TUNERS_STRING"
+    ],
+    "openvix": [
+     "AGC",
+     "ATSC",
+     "BER",
+     "DVB-C",
+     "DVB-S",
+     "DVB-T",
+     "NUMBER",
+     "SNR",
+     "SNRdB",
+     "TYPE",
+     "USE_TUNERS_STRING"
+    ],
+    "openbh": [
+     "AGC",
+     "ATSC",
+     "BER",
+     "DVB-C",
+     "DVB-S",
+     "DVB-T",
+     "NUMBER",
+     "SNR",
+     "SNRdB",
+     "TYPE",
+     "USE_TUNERS_STRING"
+    ],
+    "teamblue": [
+     "AGC",
+     "ATSC",
+     "BER",
+     "DVB-C",
+     "DVB-S",
+     "DVB-T",
+     "NUMBER",
+     "SNR",
+     "SNRdB",
+     "TYPE",
+     "USE_TUNERS_STRING"
+    ],
+    "hdsatelit": [
+     "AGC",
+     "BER",
+     "DVB-C",
+     "DVB-S",
+     "DVB-T",
+     "NUMBER",
+     "SNR",
+     "SNRdB",
+     "TYPE"
+    ],
+    "openspa": [
+     "AGC",
+     "BER",
+     "NUMBER",
+     "SNR",
+     "SNRdB",
+     "SNRStream",
+     "TYPE"
+    ]
+   },
+   "MovieInfo": {
+    "openatv": [
+     "FileSize",
+     "FullDescription",
+     "MetaDescription",
+     "Name",
+     "RecordServiceName",
+     "RecordServiceRef",
+     "Reference",
+     "ShortDescription"
+    ],
+    "openpli": [
+     "DURATION",
+     "FileSize",
+     "FILESIZE",
+     "FullDescription",
+     "MetaDescription",
+     "Name",
+     "RecordServiceName",
+     "RECSERVICE",
+     "ShortDescription",
+     "TIMECREATED"
+    ],
+    "openvix": [
+     "DURATION",
+     "FileSize",
+     "FILESIZE",
+     "FullDescription",
+     "MetaDescription",
+     "Name",
+     "NotSeparated",
+     "NotTrimmed",
+     "RecordServiceName",
+     "RecordServiceRef",
+     "Separated",
+     "ShortDescription",
+     "TIMECREATED",
+     "Trimmed"
+    ],
+    "openbh": [
+     "DURATION",
+     "FileSize",
+     "FILESIZE",
+     "FullDescription",
+     "MetaDescription",
+     "Name",
+     "NotSeparated",
+     "NotTrimmed",
+     "RecordServiceName",
+     "RecordServiceRef",
+     "Separated",
+     "ShortDescription",
+     "TIMECREATED",
+     "Trimmed"
+    ],
+    "teamblue": [
+     "DURATION",
+     "FileSize",
+     "FILESIZE",
+     "FullDescription",
+     "MetaDescription",
+     "Name",
+     "RecordServiceName",
+     "RECSERVICE",
+     "ShortDescription",
+     "TIMECREATED"
+    ],
+    "hdsatelit": [
+     "FileSize",
+     "MetaDescription",
+     "RecordServiceName",
+     "ShortDescription"
+    ],
+    "openspa": [
+     "FileSize",
+     "FullDescription",
+     "MetaDescription",
+     "Name",
+     "RecordServiceName",
+     "RecordServiceRef",
+     "Reference",
+     "ShortDescription"
+    ]
+   },
+   "PliExtraInfo": {
+    "openatv": [
+     "All",
+     "CryptoBar",
+     "CryptoBeta",
+     "CryptoBiss",
+     "CryptoConax",
+     "CryptoCryptoW",
+     "CryptoDre",
+     "CryptoInfo",
+     "CryptoIrdeto",
+     "CryptoNagra",
+     "CryptoNameCaid",
+     "CryptoNDS",
+     "CryptoPowerVU",
+     "CryptoSeca",
+     "CryptoSpecial",
+     "CryptoTandberg",
+     "CryptoVia",
+     "DVB-T",
+     "OrbitalPosition",
+     "OrbitalPositionOrTunerSystem",
+     "PIDInfo",
+     "ResolutionString",
+     "ServiceInfo",
+     "ServiceRef",
+     "TerrestrialChannelNumber",
+     "TransponderFEC",
+     "TransponderFrequency",
+     "TransponderInfo",
+     "TransponderInfo2line",
+     "TransponderModulation",
+     "TransponderPolarization",
+     "TransponderSymbolRate",
+     "TunerSystem",
+     "TunerType",
+     "VideoCodec"
+    ],
+    "openpli": [
+     "All",
+     "CryptoBar",
+     "CryptoInfo",
+     "CryptoSpecial",
+     "CurrentCrypto",
+     "DVB-T",
+     "Gamma",
+     "OrbitalPosition",
+     "OrbitalPositionOrTunerSystem",
+     "PIDInfo",
+     "Resolution",
+     "ResolutionString",
+     "ServiceInfo",
+     "TerrestrialChannelNumber",
+     "TransponderFEC",
+     "TransponderFrequency",
+     "TransponderInfo",
+     "TransponderInfoMisPls",
+     "TransponderModulation",
+     "TransponderPolarization",
+     "TransponderSymbolRate",
+     "TunerSystem",
+     "TunerType",
+     "VideoCodec"
+    ],
+    "openvix": [
+     "All",
+     "CryptoBeta",
+     "CryptoBiss",
+     "CryptoCaidBetaAvailable",
+     "CryptoCaidBetaSelected",
+     "CryptoCaidBissAvailable",
+     "CryptoCaidBissSelected",
+     "CryptoCaidBulCrypt1Available",
+     "CryptoCaidBulCrypt1Selected",
+     "CryptoCaidBulCrypt2Available",
+     "CryptoCaidBulCrypt2Selected",
+     "CryptoCaidConaxAvailable",
+     "CryptoCaidConaxSelected",
+     "CryptoCaidCryptoWAvailable",
+     "CryptoCaidCryptoWSelected",
+     "CryptoCaidDre3Available",
+     "CryptoCaidDre3Selected",
+     "CryptoCaidDreAvailable",
+     "CryptoCaidDreSelected",
+     "CryptoCaidIrdetoAvailable",
+     "CryptoCaidIrdetoSelected",
+     "CryptoCaidNagraAvailable",
+     "CryptoCaidNagraSelected",
+     "CryptoCaidNDSAvailable",
+     "CryptoCaidNDSSelected",
+     "CryptoCaidPowerVUAvailable",
+     "CryptoCaidPowerVUSelected",
+     "CryptoCaidSecaAvailable",
+     "CryptoCaidSecaSelected",
+     "CryptoCaidTandbergAvailable",
+     "CryptoCaidTandbergSelected",
+     "CryptoCaidViaAvailable",
+     "CryptoCaidViaSelected",
+     "CryptoConax",
+     "CryptoCryptoW",
+     "CryptoDre",
+     "CryptoInfo",
+     "CryptoIrdeto",
+     "CryptoNagra",
+     "CryptoNDS",
+     "CryptoPowerVU",
+     "CryptoSeca",
+     "CryptoTandberg",
+     "CryptoVia",
+     "DVB-T",
+     "OrbitalPosition",
+     "OrbitalPositionOrTunerSystem",
+     "PIDInfo",
+     "ResolutionString",
+     "ServiceInfo",
+     "ServiceRef",
+     "TerrestrialChannelNumber",
+     "TransponderFEC",
+     "TransponderFrequency",
+     "TransponderFrequencyMHz",
+     "TransponderInfo",
+     "TransponderInfo2line",
+     "TransponderInfoMisPls",
+     "TransponderModulation",
+     "TransponderPolarization",
+     "TransponderSymbolRate",
+     "TunerSystem",
+     "TunerType",
+     "User",
+     "VideoCodec"
+    ],
+    "openbh": [
+     "All",
+     "CryptoBeta",
+     "CryptoBiss",
+     "CryptoBullcrypt1",
+     "CryptoBullcrypt2",
+     "CryptoCaidBetaSelected",
+     "CryptoCaidBetatAvailable",
+     "CryptoCaidBiss2Available",
+     "CryptoCaidBiss2Selected",
+     "CryptoCaidBissAvailable",
+     "CryptoCaidBissSelected",
+     "CryptoCaidBulCrypt1Available",
+     "CryptoCaidBulCrypt1Selected",
+     "CryptoCaidBulCrypt2Available",
+     "CryptoCaidBulCrypt2Selected",
+     "CryptoCaidConaxAvailable",
+     "CryptoCaidConaxSelected",
+     "CryptoCaidCryptoguardAvailable",
+     "CryptoCaidCryptoguardSelected",
+     "CryptoCaidCryptoWAvailable",
+     "CryptoCaidCryptoWSelected",
+     "CryptoCaidDre3Available",
+     "CryptoCaidDre3Selected",
+     "CryptoCaidDreAvailable",
+     "CryptoCaidDreSelected",
+     "CryptoCaidIrdetoAvailable",
+     "CryptoCaidIrdetoSelected",
+     "CryptoCaidNagraAvailable",
+     "CryptoCaidNagraSelected",
+     "CryptoCaidNDSAvailable",
+     "CryptoCaidNDSSelected",
+     "CryptoCaidPanaccessAvailable",
+     "CryptoCaidPanaccessSelected",
+     "CryptoCaidPowerVuAvailable",
+     "CryptoCaidPowerVuSelected",
+     "CryptoCaidSecaAvailable",
+     "CryptoCaidSecaSelected",
+     "CryptoCaidTandbergAvailable",
+     "CryptoCaidTandbergSelected",
+     "CryptoCaidTongfangAvailable",
+     "CryptoCaidTongfangSelected",
+     "CryptoCaidVerimatrixAvailable",
+     "CryptoCaidVerimatrixSelected",
+     "CryptoCaidViaAvailable",
+     "CryptoCaidViaSelected",
+     "CryptoConax",
+     "CryptoCryptoguard",
+     "CryptoCryptoW",
+     "CryptoDre",
+     "CryptoDre3",
+     "CryptoInfo",
+     "CryptoIrdeto",
+     "CryptoNagra",
+     "CryptoNDS",
+     "CryptoPanaccess",
+     "CryptoPowerVU",
+     "CryptoSeca",
+     "CryptoTandberg",
+     "CryptoTongfang",
+     "CryptoVerimatrix",
+     "CryptoVia",
+     "DVB-T",
+     "OrbitalPosition",
+     "OrbitalPositionOrTunerSystem",
+     "PIDInfo",
+     "ResolutionString",
+     "ServiceInfo",
+     "ServiceRef",
+     "TerrestrialChannelNumber",
+     "TransponderFEC",
+     "TransponderFrequency",
+     "TransponderFrequencyMHz",
+     "TransponderInfo",
+     "TransponderInfo2line",
+     "TransponderInfoMisPls",
+     "TransponderModulation",
+     "TransponderPolarization",
+     "TransponderSymbolRate",
+     "TunerSystem",
+     "TunerType",
+     "User",
+     "VideoCodec"
+    ],
+    "teamblue": [
+     "All",
+     "CryptoBar",
+     "CryptoInfo",
+     "CryptoSpecial",
+     "CurrentCrypto",
+     "DVB-T",
+     "Gamma",
+     "OrbitalPosition",
+     "OrbitalPositionOrTunerSystem",
+     "PIDInfo",
+     "Resolution",
+     "ResolutionString",
+     "ServiceInfo",
+     "TerrestrialChannelNumber",
+     "TransponderFEC",
+     "TransponderFrequency",
+     "TransponderInfo",
+     "TransponderInfoMisPls",
+     "TransponderModulation",
+     "TransponderPolarization",
+     "TransponderSymbolRate",
+     "TunerSystem",
+     "TunerType",
+     "VideoCodec"
+    ],
+    "openspa": [
+     "All",
+     "CryptoBar",
+     "CryptoBeta",
+     "CryptoBiss",
+     "CryptoConax",
+     "CryptoCryptoW",
+     "CryptoDre",
+     "CryptoInfo",
+     "CryptoIrdeto",
+     "CryptoNagra",
+     "CryptoNameCaid",
+     "CryptoNDS",
+     "CryptoPowerVU",
+     "CryptoSeca",
+     "CryptoSpecial",
+     "CryptoTandberg",
+     "CryptoVia",
+     "DVB-T",
+     "OrbitalPosition",
+     "OrbitalPositionOrTunerSystem",
+     "PIDInfo",
+     "ResolutionString",
+     "ServiceInfo",
+     "ServiceRef",
+     "TerrestrialChannelNumber",
+     "TransponderFEC",
+     "TransponderFrequency",
+     "TransponderInfo",
+     "TransponderInfo2line",
+     "TransponderModulation",
+     "TransponderPolarization",
+     "TransponderSymbolRate",
+     "TunerSystem",
+     "TunerType",
+     "VideoCodec"
+    ]
+   },
+   "RdsInfo": {
+    "openatv": [
+     "RadioText",
+     "RadioTextIfNoEvent",
+     "RasInteractiveAvailable",
+     "RtpText",
+     "RtpTextIfNoEvent"
+    ],
+    "openpli": [
+     "RadioText",
+     "RasInteractiveAvailable",
+     "RtpText"
+    ],
+    "openvix": [
+     "RadioText",
+     "RasInteractiveAvailable",
+     "RtpText"
+    ],
+    "openbh": [
+     "RadioText",
+     "RasInteractiveAvailable",
+     "RtpText"
+    ],
+    "teamblue": [
+     "RadioText",
+     "RasInteractiveAvailable",
+     "RtpText"
+    ],
+    "hdsatelit": [
+     "RadioText",
+     "RasInteractiveAvailable",
+     "RtpText"
+    ],
+    "openspa": [
+     "RadioText",
+     "RadioTextIfNoEvent",
+     "RasInteractiveAvailable",
+     "RtpText",
+     "RtpTextIfNoEvent"
+    ]
+   },
+   "RemainingToText": {
+    "openatv": [
+     "Default",
+     "InSeconds",
+     "NoSeconds",
+     "OnlyMinute",
+     "OnlyMinute2",
+     "Percentage",
+     "VFD",
+     "VFDInSeconds",
+     "VFDNoSeconds",
+     "VFDPercentage",
+     "VFDWithSeconds",
+     "WithSeconds"
+    ],
+    "openpli": [
+     "InSeconds",
+     "NoSeconds",
+     "OnlyMinutes",
+     "Progress",
+     "WithSeconds",
+     "WithSecondsProgress"
+    ],
+    "openvix": [
+     "InMinutes",
+     "InSeconds",
+     "MinutesSeconds",
+     "NoSeconds",
+     "OnlyMinutes",
+     "Percentage",
+     "VFD",
+     "WithSeconds"
+    ],
+    "openbh": [
+     "InMinutes",
+     "InSeconds",
+     "MinutesSeconds",
+     "NoSeconds",
+     "OnlyMinutes",
+     "Percentage",
+     "VFD",
+     "WithSeconds"
+    ],
+    "teamblue": [
+     "InSeconds",
+     "NoSeconds",
+     "OnlyMinutes",
+     "Progress",
+     "WithSeconds",
+     "WithSecondsProgress"
+    ],
+    "hdsatelit": [
+     "InSeconds",
+     "NoSeconds",
+     "OnlyMinute",
+     "OnlyMinute2",
+     "Percentage",
+     "WithSeconds"
+    ],
+    "openspa": [
+     "Default",
+     "InSeconds",
+     "NoSeconds",
+     "OnlyMinute",
+     "OnlyMinute2",
+     "Percentage",
+     "VFD",
+     "VFDInSeconds",
+     "VFDNoSeconds",
+     "VFDPercentage",
+     "VFDWithSeconds",
+     "WithSeconds"
+    ]
+   },
+   "ServiceInfo": {
+    "openatv": [
+     "AudioPid",
+     "AudioTracksAvailable",
+     "DABArtist",
+     "DABBitrate",
+     "DABChannel",
+     "DABChannelMode",
+     "DABCodec",
+     "DABCuRange",
+     "DABCuSize",
+     "DABDynamicLabel",
+     "DABEnsemble",
+     "DABEnsembleId",
+     "DABFICQuality",
+     "DABGenre",
+     "DABLanguage",
+     "DABMSCQuality",
+     "DABProtection",
+     "DABPTY",
+     "DABReceiver",
+     "DABSampleRate",
+     "DABStereo",
+     "DABSubChId",
+     "DABTechnical",
+     "DABTitle",
+     "EditMode",
+     "Editmode",
+     "Framerate",
+     "FrameRate",
+     "Freq_Info",
+     "FrequencyInfo",
+     "HasHBBTV",
+     "HasTeletext",
+     "HasTelext",
+     "Is1080",
+     "Is480",
+     "Is4K",
+     "Is576",
+     "Is720",
+     "IsCrypted",
+     "IsDAB",
+     "IsDVBI",
+     "IsHD",
+     "IsHDHDR",
+     "IsHDR",
+     "IsHDR10",
+     "IsHLG",
+     "IsIPStream",
+     "IsMultichannel",
+     "IsNotWidescreen",
+     "IsSD",
+     "IsSDR",
+     "IsSoftCSA",
+     "IsStereo",
+     "IsStream",
+     "IsWidescreen",
+     "OnId",
+     "PcrPid",
+     "PmtPid",
+     "Progressive",
+     "Sid",
+     "SubservicesAvailable",
+     "SubtitlesAvailable",
+     "TransferBPS",
+     "TsId",
+     "TxtPid",
+     "VideoHeight",
+     "VideoInfo",
+     "VideoPid",
+     "VideoWidth"
+    ],
+    "openpli": [
+     "AudioPid",
+     "AudioTracksAvailable",
+     "Editmode",
+     "Framerate",
+     "HasHBBTV",
+     "HasTelext",
+     "Is1080",
+     "Is4K",
+     "Is720",
+     "IsCrypted",
+     "IsHD",
+     "IsHDR",
+     "IsHDR10",
+     "IsHLG",
+     "IsMultichannel",
+     "IsNotWidescreen",
+     "IsSD",
+     "IsSDAndNotWidescreen",
+     "IsSDAndWidescreen",
+     "IsSDR",
+     "IsSoftCSA",
+     "IsStereo",
+     "IsStream",
+     "IsVideoAVC",
+     "IsVideoHEVC",
+     "IsVideoMPEG2",
+     "IsWidescreen",
+     "OnId",
+     "PcrPid",
+     "PmtPid",
+     "Sid",
+     "SubservicesAvailable",
+     "SubtitlesAvailable",
+     "TransferBPS",
+     "TsId",
+     "TxtPid",
+     "VideoHeight",
+     "VideoPid",
+     "VideoWidth"
+    ],
+    "openvix": [
+     "AspectIcon",
+     "ATSC",
+     "AudioChannels",
+     "AudioChannelsIcon",
+     "AudioCodec",
+     "AudioCodecChannels",
+     "AudioCodecIcon",
+     "AudioPid",
+     "AudioTracksAvailable",
+     "CABLE",
+     "CryptoIcon",
+     "DVB-C",
+     "DVB-S",
+     "DVB-T",
+     "Editmode",
+     "EEEE0000",
+     "FFFF0000",
+     "Framerate",
+     "Freq_Info",
+     "frequency",
+     "HasHBBTV",
+     "HasTelext",
+     "Is1080",
+     "Is480",
+     "Is4K",
+     "Is576",
+     "Is720",
+     "IsATSC",
+     "IsCrypted",
+     "IsDvbC",
+     "IsDvbS",
+     "IsDvbS2",
+     "IsDvbS2X",
+     "IsDvbT",
+     "IsDvbT2",
+     "IsHD",
+     "IsHDR",
+     "IsHDR10",
+     "IsHLG",
+     "IsMultichannel",
+     "IsNotWidescreen",
+     "IsSD",
+     "IsSDAndNotWidescreen",
+     "IsSDAndWidescreen",
+     "IsSDR",
+     "IsSoftCSA",
+     "IsStereo",
+     "IsStream",
+     "IsStreamRelay",
+     "IsVideoAVC",
+     "IsVideoHEVC",
+     "IsVideoMPEG2",
+     "IsWidescreen",
+     "localhost",
+     "OnId",
+     "orbital_position",
+     "PcrPid",
+     "PmtPid",
+     "Progressive",
+     "S2X",
+     "SAT",
+     "Sid",
+     "SubservicesAvailable",
+     "SubtitlesAvailable",
+     "SubtitlesIcon",
+     "TeletextIcon",
+     "TERR",
+     "TransferBPS",
+     "TsId",
+     "TxtPid",
+     "VideoCodecIcon",
+     "VideoGammaIcon",
+     "VideoHeight",
+     "VideoInfo",
+     "VideoPid",
+     "VideoResolutionIcon",
+     "VideoWidth"
+    ],
+    "openbh": [
+     "AspectIcon",
+     "ATSC",
+     "AudioChannels",
+     "AudioChannelsIcon",
+     "AudioCodec",
+     "AudioCodecChannels",
+     "AudioCodecIcon",
+     "AudioPid",
+     "AudioTracksAvailable",
+     "CABLE",
+     "CryptoIcon",
+     "DVB-C",
+     "DVB-S",
+     "DVB-T",
+     "Editmode",
+     "EEEE0000",
+     "FFFF0000",
+     "Framerate",
+     "Freq_Info",
+     "frequency",
+     "HasHBBTV",
+     "HasTelext",
+     "Is1080",
+     "Is480",
+     "Is4K",
+     "Is576",
+     "Is720",
+     "IsATSC",
+     "IsCrypted",
+     "IsDvbC",
+     "IsDvbS",
+     "IsDvbS2",
+     "IsDvbS2X",
+     "IsDvbT",
+     "IsDvbT2",
+     "IsHD",
+     "IsHDR",
+     "IsHDR10",
+     "IsHLG",
+     "IsMultichannel",
+     "IsNotWidescreen",
+     "IsSD",
+     "IsSDAndNotWidescreen",
+     "IsSDAndWidescreen",
+     "IsSDR",
+     "IsSoftCSA",
+     "IsStereo",
+     "IsStream",
+     "IsStreamRelay",
+     "IsVideoAVC",
+     "IsVideoHEVC",
+     "IsVideoMPEG2",
+     "IsWidescreen",
+     "localhost",
+     "OnId",
+     "orbital_position",
+     "PcrPid",
+     "PmtPid",
+     "Progressive",
+     "S2X",
+     "SAT",
+     "Sid",
+     "SubservicesAvailable",
+     "SubtitlesAvailable",
+     "SubtitlesIcon",
+     "TeletextIcon",
+     "TERR",
+     "TransferBPS",
+     "TsId",
+     "TxtPid",
+     "VideoCodecIcon",
+     "VideoGammaIcon",
+     "VideoHeight",
+     "VideoInfo",
+     "VideoPid",
+     "VideoResolutionIcon",
+     "VideoWidth"
+    ],
+    "teamblue": [
+     "AudioPid",
+     "AudioTracksAvailable",
+     "Editmode",
+     "Framerate",
+     "HasHBBTV",
+     "HasTelext",
+     "Is1080",
+     "Is4K",
+     "Is720",
+     "IsCrypted",
+     "IsHD",
+     "IsHDR",
+     "IsHDR10",
+     "IsHLG",
+     "IsMultichannel",
+     "IsNotWidescreen",
+     "IsSD",
+     "IsSDAndNotWidescreen",
+     "IsSDAndWidescreen",
+     "IsSDR",
+     "IsSoftCSA",
+     "IsStereo",
+     "IsStream",
+     "IsVideoAVC",
+     "IsVideoHEVC",
+     "IsVideoMPEG2",
+     "IsWidescreen",
+     "OnId",
+     "PcrPid",
+     "PmtPid",
+     "Sid",
+     "SubservicesAvailable",
+     "SubtitlesAvailable",
+     "TransferBPS",
+     "TsId",
+     "TxtPid",
+     "VideoHeight",
+     "VideoPid",
+     "VideoWidth"
+    ],
+    "hdsatelit": [
+     "AC3",
+     "AudioPid",
+     "DTS",
+     "Framerate",
+     "HasTelext",
+     "IsCrypted",
+     "IsHDR",
+     "IsHDR10",
+     "IsHLG",
+     "IsMultichannel",
+     "IsSDR",
+     "IsSoftCSA",
+     "IsWidescreen",
+     "OnId",
+     "PcrPid",
+     "PmtPid",
+     "Sid",
+     "SubservicesAvailable",
+     "TransferBPS",
+     "TsId",
+     "TxtPid",
+     "VideoHeight",
+     "VideoPid",
+     "VideoWidth"
+    ],
+    "openspa": [
+     "AudioPid",
+     "AudioTracksAvailable",
+     "DABArtist",
+     "DABBitrate",
+     "DABChannel",
+     "DABChannelMode",
+     "DABCodec",
+     "DABDynamicLabel",
+     "DABEnsemble",
+     "DABEnsembleId",
+     "DABFICQuality",
+     "DABGenre",
+     "DABLanguage",
+     "DABMSCQuality",
+     "DABProtection",
+     "DABPTY",
+     "DABReceiver",
+     "DABSampleRate",
+     "DABStereo",
+     "DABTechnical",
+     "DABTitle",
+     "EditMode",
+     "Editmode",
+     "Framerate",
+     "FrameRate",
+     "Freq_Info",
+     "FrequencyInfo",
+     "HasHBBTV",
+     "HasTeletext",
+     "HasTelext",
+     "Is1080",
+     "Is480",
+     "Is4K",
+     "Is576",
+     "Is720",
+     "IsCrypted",
+     "IsDAB",
+     "IsDVBI",
+     "IsHD",
+     "IsHDHDR",
+     "IsHDR",
+     "IsHDR10",
+     "IsHLG",
+     "IsIPStream",
+     "IsMultichannel",
+     "IsNotWidescreen",
+     "IsSD",
+     "IsSDR",
+     "IsSoftCSA",
+     "IsStereo",
+     "IsStream",
+     "IsWidescreen",
+     "OnId",
+     "PcrPid",
+     "PmtPid",
+     "Progressive",
+     "Sid",
+     "SubservicesAvailable",
+     "SubtitlesAvailable",
+     "TransferBPS",
+     "TsId",
+     "TxtPid",
+     "VideoHeight",
+     "VideoInfo",
+     "VideoPid",
+     "VideoWidth"
+    ]
+   },
+   "ServiceName": {
+    "openatv": [
+     "DVB-C",
+     "DVB-T",
+     "EditReference",
+     "InRootOnly",
+     "NameAndEvent",
+     "NameOnly",
+     "NoRoot",
+     "Number",
+     "orbital_position",
+     "OrbitalPosition",
+     "Provider",
+     "Reference",
+     "TransponderInfo",
+     "TunerSystem"
+    ],
+    "openpli": [
+     "EditReference",
+     "NAME",
+     "Number",
+     "NUMBER",
+     "ORBPOS",
+     "Provider",
+     "PROVIDER",
+     "Reference",
+     "StreamUrl",
+     "TUNERSYSTEM"
+    ],
+    "openvix": [
+     "EditReference",
+     "NAME",
+     "Name",
+     "NameAndEvent",
+     "NameOnly",
+     "NUMBER",
+     "ORBPOS",
+     "Provider",
+     "PROVIDER",
+     "Reference",
+     "StreamUrl",
+     "TUNERSYSTEM"
+    ],
+    "openbh": [
+     "EditReference",
+     "NAME",
+     "Name",
+     "NameAndEvent",
+     "NameOnly",
+     "NUMBER",
+     "ORBPOS",
+     "Provider",
+     "PROVIDER",
+     "Reference",
+     "StreamUrl",
+     "TUNERSYSTEM"
+    ],
+    "teamblue": [
+     "EditReference",
+     "NAME",
+     "Number",
+     "NUMBER",
+     "ORBPOS",
+     "Provider",
+     "PROVIDER",
+     "Reference",
+     "StreamUrl",
+     "TUNERSYSTEM"
+    ],
+    "hdsatelit": [
+     "NameOnly",
+     "Provider",
+     "Reference"
+    ],
+    "openspa": [
+     "DVB-C",
+     "DVB-T",
+     "EditReference",
+     "InRootOnly",
+     "NameAndEvent",
+     "NameOnly",
+     "NoRoot",
+     "Number",
+     "orbital_position",
+     "OrbitalPosition",
+     "Provider",
+     "Reference",
+     "TransponderInfo",
+     "TunerSystem"
+    ]
+   },
+   "ServiceName2": {
+    "openatv": [
+     "AllRef",
+     "Bouquet",
+     "DVB-C",
+     "DVB-T",
+     "FROM BOUQUET",
+     "FROM PROVIDERS",
+     "FROM SATELLITES",
+     "Name",
+     "Number",
+     "OrbitalPos",
+     "Provider",
+     "Reference",
+     "Satellite",
+     "TpansponderInfo",
+     "TransponderInfo"
+    ],
+    "openpli": [
+     "AllRef",
+     "Bouquet",
+     "cdnet",
+     "DVB-C",
+     "DVB-S",
+     "DVB-T",
+     "FROM BOUQUET",
+     "FROM PROVIDERS",
+     "FROM SATELLITES",
+     "IP-TV",
+     "Iptv",
+     "KartinaTV",
+     "live-p12",
+     "Megaimpuls",
+     "Name",
+     "Newrus",
+     "novotelecom",
+     "Number",
+     "OrbitalPos",
+     "Provider",
+     "Reference",
+     "Rodnoe",
+     "Satellit",
+     "Satellite",
+     "Sovok",
+     "TpansponderInfo",
+     "tvshka",
+     "unicast",
+     "web.tvbox.md",
+     "www.youtube.com"
+    ],
+    "openvix": [
+     "AllRef",
+     "Bouquet",
+     "DVB-C",
+     "DVB-S",
+     "DVB-T",
+     "FROM BOUQUET",
+     "FROM PROVIDERS",
+     "FROM SATELLITES",
+     "IP-TV",
+     "Iptv",
+     "Name",
+     "Number",
+     "OrbitalPos",
+     "Provider",
+     "Reference",
+     "Satellit",
+     "Satellite",
+     "TransponderInfo"
+    ],
+    "openbh": [
+     "AllRef",
+     "Bouquet",
+     "DVB-C",
+     "DVB-S",
+     "DVB-T",
+     "FROM BOUQUET",
+     "FROM PROVIDERS",
+     "FROM SATELLITES",
+     "IP-TV",
+     "Iptv",
+     "Name",
+     "Number",
+     "OrbitalPos",
+     "Provider",
+     "Reference",
+     "Satellit",
+     "Satellite",
+     "TransponderInfo"
+    ],
+    "teamblue": [
+     "AllRef",
+     "Bouquet",
+     "cdnet",
+     "DVB-C",
+     "DVB-S",
+     "DVB-T",
+     "FROM BOUQUET",
+     "FROM PROVIDERS",
+     "FROM SATELLITES",
+     "IP-TV",
+     "Iptv",
+     "KartinaTV",
+     "live-p12",
+     "Megaimpuls",
+     "Name",
+     "Newrus",
+     "novotelecom",
+     "Number",
+     "OrbitalPos",
+     "Provider",
+     "Reference",
+     "Rodnoe",
+     "Satellit",
+     "Satellite",
+     "Sovok",
+     "TpansponderInfo",
+     "tvshka",
+     "unicast",
+     "web.tvbox.md",
+     "www.youtube.com"
+    ],
+    "openspa": [
+     "AllRef",
+     "Bouquet",
+     "Bouquetref",
+     "DVB-C",
+     "DVB-T",
+     "FROM BOUQUET",
+     "FROM PROVIDERS",
+     "FROM SATELLITES",
+     "Name",
+     "Number",
+     "OrbitalPos",
+     "Provider",
+     "Reference",
+     "Satellite",
+     "TpansponderInfo",
+     "TransponderInfo"
+    ]
+   },
+   "ServicePosition": {
+    "openatv": [
+     "Detailed",
+     "EndTime",
+     "Gauge",
+     "Length",
+     "Negate",
+     "OnlyMinute",
+     "Position",
+     "Remaining",
+     "ShowHours",
+     "ShowNoSeconds",
+     "ShowNoSeconds2",
+     "Summary",
+     "VFDGauge",
+     "VFDLength",
+     "VFDPosition",
+     "VFDRemaining",
+     "VFDSummary"
+    ],
+    "openpli": [
+     "Detailed",
+     "Gauge",
+     "Length",
+     "Negate",
+     "Plus",
+     "Position",
+     "Remaining",
+     "ShowHours",
+     "ShowNoSeconds",
+     "Startendtime",
+     "Summary"
+    ],
+    "openvix": [
+     "Detailed",
+     "Gauge",
+     "InMinutes",
+     "Length",
+     "MinutesSeconds",
+     "Negate",
+     "NoSeconds",
+     "OnlyMinutes",
+     "Percentage",
+     "Position",
+     "Remaining",
+     "ShowHours",
+     "ShowNoSeconds",
+     "Summary",
+     "WithSeconds"
+    ],
+    "openbh": [
+     "Detailed",
+     "Gauge",
+     "InMinutes",
+     "Length",
+     "MinutesSeconds",
+     "Negate",
+     "NoSeconds",
+     "OnlyMinutes",
+     "Percentage",
+     "Position",
+     "Remaining",
+     "ShowHours",
+     "ShowNoSeconds",
+     "Summary",
+     "WithSeconds"
+    ],
+    "teamblue": [
+     "Detailed",
+     "Gauge",
+     "Length",
+     "Negate",
+     "Plus",
+     "Position",
+     "Remaining",
+     "ShowHours",
+     "ShowNoSeconds",
+     "Startendtime",
+     "Summary"
+    ],
+    "hdsatelit": [
+     "Compact",
+     "Detailed",
+     "EndTime",
+     "Gauge",
+     "Length",
+     "Negate",
+     "OnlyMinute",
+     "Position",
+     "Remaining",
+     "ShowHours",
+     "ShowNoSeconds",
+     "ShowNoSeconds2",
+     "Summary"
+    ],
+    "openspa": [
+     "Detailed",
+     "EndTime",
+     "Gauge",
+     "Length",
+     "Negate",
+     "OnlyMinute",
+     "Position",
+     "Remaining",
+     "ShowHours",
+     "ShowNoSeconds",
+     "ShowNoSeconds2",
+     "Summary",
+     "VFDGauge",
+     "VFDLength",
+     "VFDPosition",
+     "VFDRemaining",
+     "VFDSummary"
+    ]
+   },
+   "TemplatedMultiContent": {
+    "openatv": [
+     "default",
+     "itemHeight",
+     "itemSize",
+     "itemWidth",
+     "template",
+     "templates"
+    ],
+    "openpli": [
+     "default",
+     "fonts",
+     "itemHeight",
+     "orHorizontal",
+     "orVertical",
+     "template",
+     "templates"
+    ],
+    "openvix": [
+     "grid",
+     "horizontal",
+     "orGrid",
+     "orHorizontal",
+     "orVertical",
+     "vertical"
+    ],
+    "openbh": [
+     "grid",
+     "horizontal",
+     "orGrid",
+     "orHorizontal",
+     "orVertical",
+     "vertical"
+    ],
+    "teamblue": [
+     "default",
+     "fonts",
+     "itemHeight",
+     "orHorizontal",
+     "orVertical",
+     "template",
+     "templates"
+    ],
+    "hdsatelit": [
+     "default",
+     "fonts",
+     "itemHeight",
+     "template",
+     "templates"
+    ],
+    "openspa": [
+     "default",
+     "itemHeight",
+     "itemSize",
+     "itemWidth",
+     "template",
+     "templates"
+    ]
+   },
+   "TextCase": {
+    "openatv": [
+     "ToLower"
+    ],
+    "openpli": [
+     "ToLower",
+     "ToUpper"
+    ],
+    "openvix": [
+     "ToLower",
+     "ToUpper"
+    ],
+    "openbh": [
+     "ToLower",
+     "ToUpper"
+    ],
+    "teamblue": [
+     "ToLower",
+     "ToUpper"
+    ],
+    "openspa": [
+     "ToLower"
+    ]
+   },
+   "VAudioInfo": {
+    "openatv": [
+     "AudioCodec",
+     "AudioIcon",
+     "dolbydigital",
+     "dolbydigitalplus",
+     "wma"
+    ],
+    "openpli": [
+     "AudioCodec",
+     "AudioIcon",
+     "dolbydigital",
+     "dolbydigitalplus",
+     "dolbytruehd",
+     "wma"
+    ],
+    "openvix": [
+     "AudioCodec",
+     "AudioIcon",
+     "dolbydigital",
+     "dolbydigitalplus",
+     "dolbytruehd",
+     "wma"
+    ],
+    "openbh": [
+     "AudioCodec",
+     "AudioIcon",
+     "dolbydigital",
+     "dolbydigitalplus",
+     "dolbytruehd",
+     "wma"
+    ],
+    "teamblue": [
+     "AudioCodec",
+     "AudioIcon",
+     "dolbydigital",
+     "dolbydigitalplus",
+     "dolbytruehd",
+     "wma"
+    ],
+    "openspa": [
+     "AudioCodec",
+     "AudioIcon",
+     "dolbydigital",
+     "dolbydigitalplus",
+     "wma"
+    ]
+   },
+   "VNetSpeedInfo": {
+    "openatv": [
+     "DRO_RCL",
+     "DRO_RCW",
+     "DRO_TML",
+     "DRO_TMW",
+     "ERR_RCL",
+     "ERR_RCW",
+     "ERR_TML",
+     "ERR_TMW",
+     "eth",
+     "NET_TYP",
+     "RC_MB",
+     "RCL",
+     "RCL_MB",
+     "RCLT",
+     "RCT",
+     "RCW",
+     "RCW_MB",
+     "RCWT",
+     "TM_MB",
+     "TML",
+     "TML_MB",
+     "TMLT",
+     "TMT",
+     "TMW",
+     "TMW_MB",
+     "TMWT",
+     "wifi",
+     "wlan"
+    ],
+    "openvix": [
+     "DRO_RCL",
+     "DRO_RCW",
+     "DRO_TML",
+     "DRO_TMW",
+     "ERR_RCL",
+     "ERR_RCW",
+     "ERR_TML",
+     "ERR_TMW",
+     "NET_TYP",
+     "RC_MB",
+     "RCL",
+     "RCL_MB",
+     "RCLT",
+     "RCT",
+     "RCW",
+     "RCW_MB",
+     "RCWT",
+     "TM_MB",
+     "TML",
+     "TML_MB",
+     "TMLT",
+     "TMT",
+     "TMW",
+     "TMW_MB",
+     "TMWT"
+    ],
+    "openbh": [
+     "DRO_RCL",
+     "DRO_RCW",
+     "DRO_TML",
+     "DRO_TMW",
+     "ERR_RCL",
+     "ERR_RCW",
+     "ERR_TML",
+     "ERR_TMW",
+     "NET_TYP",
+     "RC_MB",
+     "RCL",
+     "RCL_MB",
+     "RCLT",
+     "RCT",
+     "RCW",
+     "RCW_MB",
+     "RCWT",
+     "TM_MB",
+     "TML",
+     "TML_MB",
+     "TMLT",
+     "TMT",
+     "TMW",
+     "TMW_MB",
+     "TMWT"
+    ],
+    "openspa": [
+     "DRO_RCL",
+     "DRO_RCW",
+     "DRO_TML",
+     "DRO_TMW",
+     "ERR_RCL",
+     "ERR_RCW",
+     "ERR_TML",
+     "ERR_TMW",
+     "eth",
+     "NET_TYP",
+     "RC_MB",
+     "RCL",
+     "RCL_MB",
+     "RCLT",
+     "RCT",
+     "RCW",
+     "RCW_MB",
+     "RCWT",
+     "TM_MB",
+     "TML",
+     "TML_MB",
+     "TMLT",
+     "TMT",
+     "TMW",
+     "TMW_MB",
+     "TMWT",
+     "wifi",
+     "wlan"
+    ]
+   },
+   "VWeather": {
+    "openatv": [
+     "currentLocation",
+     "currentWeatherCode",
+     "currentWeatherTemp",
+     "currentWeatherText",
+     "forecastTodayCode",
+     "forecastTodayDate",
+     "forecastTodayDay",
+     "forecastTodayTempMax",
+     "forecastTodayTempMin",
+     "forecastTodayText",
+     "forecastTomorrow1Code",
+     "forecastTomorrow1Date",
+     "forecastTomorrow1Day",
+     "forecastTomorrow1TempMax",
+     "forecastTomorrow1TempMin",
+     "forecastTomorrow1Text",
+     "forecastTomorrow2Code",
+     "forecastTomorrow2Date",
+     "forecastTomorrow2Day",
+     "forecastTomorrow2TempMax",
+     "forecastTomorrow2TempMin",
+     "forecastTomorrow2Text",
+     "forecastTomorrow3Code",
+     "forecastTomorrow3Date",
+     "forecastTomorrow3Day",
+     "forecastTomorrow3TempMax",
+     "forecastTomorrow3TempMin",
+     "forecastTomorrow3Text",
+     "forecastTomorrowCode",
+     "forecastTomorrowDate",
+     "forecastTomorrowDay",
+     "forecastTomorrowTempMax",
+     "forecastTomorrowTempMin",
+     "forecastTomorrowText",
+     "title"
+    ],
+    "hdsatelit": [
+     "title"
+    ],
+    "openspa": [
+     "currentLocation",
+     "currentWeatherCode",
+     "currentWeatherTemp",
+     "currentWeatherText",
+     "forecastTodayCode",
+     "forecastTodayDate",
+     "forecastTodayDay",
+     "forecastTodayTempMax",
+     "forecastTodayTempMin",
+     "forecastTodayText",
+     "forecastTomorrow1Code",
+     "forecastTomorrow1Date",
+     "forecastTomorrow1Day",
+     "forecastTomorrow1TempMax",
+     "forecastTomorrow1TempMin",
+     "forecastTomorrow1Text",
+     "forecastTomorrow2Code",
+     "forecastTomorrow2Date",
+     "forecastTomorrow2Day",
+     "forecastTomorrow2TempMax",
+     "forecastTomorrow2TempMin",
+     "forecastTomorrow2Text",
+     "forecastTomorrow3Code",
+     "forecastTomorrow3Date",
+     "forecastTomorrow3Day",
+     "forecastTomorrow3TempMax",
+     "forecastTomorrow3TempMin",
+     "forecastTomorrow3Text",
+     "forecastTomorrowCode",
+     "forecastTomorrowDate",
+     "forecastTomorrowDay",
+     "forecastTomorrowTempMax",
+     "forecastTomorrowTempMin",
+     "forecastTomorrowText",
+     "title"
+    ]
+   },
+   "VfdDisplay": {
+    "openatv": [
+     "clock",
+     "loop",
+     "noblink",
+     "nothing",
+     "nozero",
+     "number",
+     "time"
+    ],
+    "openpli": [
+     "clock",
+     "loop",
+     "noblink",
+     "nozero",
+     "number"
+    ],
+    "openvix": [
+     "clock",
+     "loop",
+     "noblink",
+     "nozero",
+     "number"
+    ],
+    "openbh": [
+     "clock",
+     "loop",
+     "noblink",
+     "nozero",
+     "number"
+    ],
+    "teamblue": [
+     "clock",
+     "loop",
+     "noblink",
+     "nozero",
+     "number"
+    ],
+    "hdsatelit": [
+     "clock",
+     "loop",
+     "noblink",
+     "nothing",
+     "nozero",
+     "number"
+    ],
+    "openspa": [
+     "clock",
+     "loop",
+     "noblink",
+     "nothing",
+     "nozero",
+     "number",
+     "time"
+    ]
+   },
+   "XmlMultiContent": {
+    "openatv": [
+     "pixmap",
+     "progress",
+     "rectangle",
+     "text"
+    ],
+    "hdsatelit": [
+     "fonts",
+     "modes"
+    ],
+    "openspa": [
+     "pixmap",
+     "progress",
+     "rectangle",
+     "text"
+    ]
+   },
+   "pstrCnvrt": {
+    "openatv": [
+     "Episodio"
+    ],
+    "teamblue": [
+     "POSTER"
+    ],
+    "openspa": [
+     "Episodio"
+    ]
+   },
+   "StreamInfo": {
+    "openvix": [
+     "StreamType",
+     "StreamUrl"
+    ],
+    "openbh": [
+     "localhost",
+     "StreamType",
+     "StreamUrl"
+    ]
+   }
+  },
+  "Renderers with different own attributes between images": {
+   "AnalogClockLCD": {
+    "openatv": [
+     "bColor",
+     "fColor",
+     "hColor",
+     "linesize",
+     "linewidth",
+     "mColor",
+     "positionheight",
+     "positionwidth",
+     "sColor"
+    ],
+    "openvix": [
+     "hColor",
+     "linesize",
+     "linewidth",
+     "mColor",
+     "positionheight",
+     "positionwidth",
+     "sColor"
+    ],
+    "openbh": [
+     "hColor",
+     "linesize",
+     "linewidth",
+     "mColor",
+     "positionheight",
+     "positionwidth",
+     "sColor"
+    ],
+    "openspa": [
+     "bColor",
+     "fColor",
+     "hColor",
+     "linesize",
+     "linewidth",
+     "mColor",
+     "positionheight",
+     "positionwidth",
+     "sColor"
+    ]
+   },
+   "Picon": {
+    "openatv": [
+     "mode",
+     "path",
+     "size"
+    ],
+    "openpli": [
+     "isFrontDisplayPicon",
+     "path",
+     "size",
+     "usePicLoad"
+    ],
+    "openvix": [
+     "path"
+    ],
+    "openbh": [
+     "path"
+    ],
+    "teamblue": [
+     "isFrontDisplayPicon",
+     "path",
+     "size",
+     "usePicLoad"
+    ],
+    "hdsatelit": [
+     "defaultPerType",
+     "mode",
+     "path",
+     "vecini"
+    ],
+    "openspa": [
+     "mode",
+     "path",
+     "size"
+    ]
+   },
+   "Pig": {
+    "openatv": [
+     "hidePip"
+    ],
+    "openpli": [
+     "hidePip"
+    ],
+    "openvix": [
+     "hidePip"
+    ],
+    "openbh": [
+     "hidePip"
+    ],
+    "teamblue": [
+     "hidePip"
+    ],
+    "hdsatelit": [
+     "cornerRadius",
+     "hidePip"
+    ],
+    "openspa": [
+     "hidePip"
+    ]
+   },
+   "RunningText": {
+    "openatv": [
+     "font",
+     "halign",
+     "noWrap",
+     "options",
+     "valign"
+    ],
+    "openvix": [
+     "backgroundColor",
+     "borderColor",
+     "borderWidth",
+     "font",
+     "foregroundColor",
+     "halign",
+     "noWrap",
+     "options",
+     "shadowColor",
+     "shadowOffset",
+     "transparent",
+     "valign"
+    ],
+    "openbh": [
+     "backgroundColor",
+     "borderColor",
+     "borderWidth",
+     "font",
+     "foregroundColor",
+     "halign",
+     "noWrap",
+     "options",
+     "shadowColor",
+     "shadowOffset",
+     "transparent",
+     "valign"
+    ],
+    "teamblue": [
+     "backgroundColor",
+     "borderColor",
+     "borderWidth",
+     "font",
+     "foregroundColor",
+     "halign",
+     "noWrap",
+     "options",
+     "shadowColor",
+     "shadowOffset",
+     "transparent",
+     "valign"
+    ],
+    "hdsatelit": [
+     "backgroundColor",
+     "position",
+     "size",
+     "transparent",
+     "zPosition"
+    ],
+    "openspa": [
+     "font",
+     "halign",
+     "noWrap",
+     "options",
+     "valign"
+    ]
+   },
+   "SingleEpgList": {
+    "openatv": [
+     "ignoreNA",
+     "maxEvents",
+     "minEvent"
+    ],
+    "openspa": [
+     "maxEvents"
+    ]
+   }
+  }
+ },
+ "parameters": {
+  "common": [],
+  "perImage": {
+   "openatv": [
+    "AllowUserDatesAndTimes",
+    "AutoscaleSVG",
+    "ChoiceListIcon_",
+    "ChoiceListNative",
+    "ChoicelistDash",
+    "ChoicelistIcon",
+    "ChoicelistIconExpanded",
+    "ChoicelistIconVerticalline",
+    "ChoicelistName",
+    "ChoicelistNameSingle",
+    "ChoicelistVerticalAlignment",
+    "CiModuleControlColors",
+    "ConfigListSeperator",
+    "ConfigListSlider",
+    "EPGNativeControls",
+    "FileListIcon",
+    "FileListMultiIcon",
+    "FileListMultiLock",
+    "FileListMultiName",
+    "FileListName",
+    "FileListNativeIcons",
+    "FrontendInfoColors",
+    "MenuIconSize",
+    "MovieListNativeIcons",
+    "OSCamInfoBGcolors",
+    "PiconManagerList",
+    "PiconManagerListFont",
+    "PicturePlayerThumb",
+    "PlayListIcon",
+    "PlayListName",
+    "PliExtraInfoColors",
+    "PliExtraInfoCryptoColors",
+    "PluginBrowserDescr",
+    "PluginBrowserDownloadDescr",
+    "PluginBrowserDownloadIcon",
+    "PluginBrowserDownloadName",
+    "PluginBrowserIcon",
+    "PluginBrowserName",
+    "ProgrammlistenUpdaterList",
+    "ProgrammlistenUpdaterListFont",
+    "SelectionListDescr",
+    "SelectionListLock",
+    "SelectionListLockOff",
+    "TMDbListFont",
+    "TMDbListName",
+    "VirtualKeyBoard",
+    "VirtualKeyBoardAlignment",
+    "VirtualKeyBoardPadding",
+    "VirtualKeyBoardShiftColors",
+    "VirtualKeyboard",
+    "VirtualKeyboardAlignment",
+    "VirtualKeyboardNative",
+    "VirtualKeyboardNativeColors",
+    "VirtualKeyboardNativeGeometry",
+    "VirtualKeyboardNativeIcons",
+    "VirtualKeyboardPadding",
+    "VirtualKeyboardShiftColors"
+   ],
+   "openpli": [
+    "AboutHddSplit",
+    "AutomaticVolumeAdjustmentEntryList0",
+    "AutomaticVolumeAdjustmentEntryList1",
+    "AutoscaleSVG",
+    "AutotimerListChannels",
+    "AutotimerListDays",
+    "AutotimerListHasTimespan",
+    "AutotimerListIcon",
+    "AutotimerListIcons",
+    "AutotimerListRectypeicon",
+    "AutotimerListTimerName",
+    "AutotimerListTimespan",
+    "ChoicelistDash",
+    "ChoicelistName",
+    "ChoicelistNameSingle",
+    "ChoicelistSeparatorColor",
+    "ChoicelistUseGraphicalSeparator",
+    "CiModuleControlColors",
+    "ConfigListSeperator",
+    "ConfigListSlider",
+    "DVDbackupList1",
+    "DreamexplorerIcon",
+    "DreamexplorerName",
+    "ExpandableListCategory",
+    "ExpandableListIcon",
+    "ExpandableListItem",
+    "ExpandableListLock",
+    "FileListIcon",
+    "FileListMultiIcon",
+    "FileListMultiLock",
+    "FileListMultiName",
+    "FileListName",
+    "FrontendInfoColors",
+    "HddStateColors",
+    "MenuIconSize",
+    "PartnerBoxAllTimersBoxNameColor",
+    "PartnerBoxBouquetListName",
+    "PartnerBoxChannelListName",
+    "PartnerBoxChannelListTime",
+    "PartnerBoxChannelListTitle",
+    "PartnerBoxE1TimerState",
+    "PartnerBoxE1TimerTime",
+    "PartnerBoxE2TimerIcon",
+    "PartnerBoxE2TimerIconRepeat",
+    "PartnerBoxE2TimerState",
+    "PartnerBoxE2TimerTime",
+    "PartnerBoxEPGTimerBoxColor",
+    "PartnerBoxEntryListIP",
+    "PartnerBoxEntryListName",
+    "PartnerBoxEntryListPort",
+    "PartnerBoxEntryListType",
+    "PartnerBoxTimerName",
+    "PartnerBoxTimerServicename",
+    "PicturePlayerThumb",
+    "PipHidePosition",
+    "PlayListIcon",
+    "PlayListName",
+    "PliExtraInfoColors",
+    "PluginBrowserDescr",
+    "PluginBrowserDownloadDescr",
+    "PluginBrowserDownloadIcon",
+    "PluginBrowserDownloadName",
+    "PluginBrowserIcon",
+    "PluginBrowserName",
+    "PositionerOnidTsidcolors",
+    "SHOUTcastListItem",
+    "SelectionListDescr",
+    "SelectionListLock",
+    "ServiceInfoAltColor",
+    "ServiceInfoLeft",
+    "ServiceInfoRight",
+    "SetupIndent",
+    "VirtualKeyBoard",
+    "VirtualKeyBoardAlignment",
+    "VirtualKeyBoardPadding",
+    "VirtualKeyBoardShiftColors"
+   ],
+   "openvix": [
+    "AllowUserDatesAndTimes",
+    "AllowUserDatesAndTimesDisplay",
+    "AutoscaleSVG",
+    "AutotimerListChannels",
+    "AutotimerListDays",
+    "AutotimerListHasTimespan",
+    "AutotimerListIcon",
+    "AutotimerListRectypeicon",
+    "AutotimerListTimerName",
+    "AutotimerListTimespan",
+    "ChoicelistDash",
+    "ChoicelistIcon",
+    "ChoicelistName",
+    "ChoicelistNameSingle",
+    "ChoicelistSeparatorColor",
+    "ChoicelistUseGraphicalSeparator",
+    "CiModuleControlColors",
+    "ConfigListSeperator",
+    "ConfigListSlider",
+    "DreamexplorerIcon",
+    "DreamexplorerName",
+    "EPGMultiColumnScales",
+    "EPGMultiColumnSpecs",
+    "EPGSingleColumnScales",
+    "EPGSingleColumnSpecs",
+    "ExpandableListCategory",
+    "ExpandableListIcon",
+    "ExpandableListItem",
+    "ExpandableListLock",
+    "FileListIcon",
+    "FileListMultiIcon",
+    "FileListMultiLock",
+    "FileListMultiName",
+    "FileListName",
+    "FrontendInfoColors",
+    "HddStateColors",
+    "MenuIconSize",
+    "MovieSelectionTitleSeparatorChar",
+    "PartnerBoxBouquetListName",
+    "PartnerBoxChannelListName",
+    "PartnerBoxChannelListTime",
+    "PartnerBoxChannelListTitle",
+    "PartnerBoxE1TimerState",
+    "PartnerBoxE1TimerTime",
+    "PartnerBoxE2TimerIcon",
+    "PartnerBoxE2TimerIconRepeat",
+    "PartnerBoxE2TimerState",
+    "PartnerBoxE2TimerTime",
+    "PartnerBoxEntryListIP",
+    "PartnerBoxEntryListName",
+    "PartnerBoxEntryListPort",
+    "PartnerBoxEntryListType",
+    "PartnerBoxTimerName",
+    "PartnerBoxTimerServicename",
+    "PicturePlayerThumb",
+    "PipHidePosition",
+    "PlayListIcon",
+    "PlayListName",
+    "PluginBrowserDescr",
+    "PluginBrowserDownloadDescr",
+    "PluginBrowserDownloadIcon",
+    "PluginBrowserDownloadName",
+    "PluginBrowserIcon",
+    "PluginBrowserName",
+    "PositionerOnidTsidcolors",
+    "RotorPositionColors",
+    "SHOUTcastListItem",
+    "SatfinderExtraColors",
+    "SelectionListDescr",
+    "SelectionListLock",
+    "SelectionListLockOff",
+    "ServiceInfoAltColor",
+    "ServiceInfoLeft",
+    "ServiceInfoLeftColumnAlignment",
+    "ServiceInfoRight",
+    "ServiceInfoRightColumnAlignment",
+    "SetupIndent",
+    "VirtualKeyBoard",
+    "VirtualKeyBoardAlignment",
+    "VirtualKeyBoardCellBackgroundColor",
+    "VirtualKeyBoardCellBorderColor",
+    "VirtualKeyBoardCellBorderHighlightWidth",
+    "VirtualKeyBoardCellBorderWidth",
+    "VirtualKeyBoardCellEnterColor",
+    "VirtualKeyBoardCellExitColor",
+    "VirtualKeyBoardCellSelectedColor",
+    "VirtualKeyBoardCellShiftColor",
+    "VirtualKeyBoardCellUpperColor",
+    "VirtualKeyBoardPadding",
+    "VirtualKeyBoardShiftColors"
+   ],
+   "openbh": [
+    "AllowUserDatesAndTimes",
+    "AllowUserDatesAndTimesDisplay",
+    "AutoscaleSVG",
+    "AutotimerListChannels",
+    "AutotimerListDays",
+    "AutotimerListHasTimespan",
+    "AutotimerListIcon",
+    "AutotimerListRectypeicon",
+    "AutotimerListTimerName",
+    "AutotimerListTimespan",
+    "ChoicelistDash",
+    "ChoicelistIcon",
+    "ChoicelistName",
+    "ChoicelistSeparatorColor",
+    "ChoicelistUseGraphicalSeparator",
+    "CiModuleControlColors",
+    "ConfigListSeperator",
+    "ConfigListSlider",
+    "DreamexplorerIcon",
+    "DreamexplorerName",
+    "EPGMultiColumnScales",
+    "EPGMultiColumnSpecs",
+    "EPGSingleColumnScales",
+    "EPGSingleColumnSpecs",
+    "ExpandableListCategory",
+    "ExpandableListIcon",
+    "ExpandableListItem",
+    "ExpandableListLock",
+    "FileListIcon",
+    "FileListMultiIcon",
+    "FileListMultiLock",
+    "FileListMultiName",
+    "FileListName",
+    "FrontendInfoColors",
+    "HddStateColors",
+    "MenuIconSize",
+    "MovieSelectionTitleSeparatorChar",
+    "PartnerBoxBouquetListName",
+    "PartnerBoxChannelListName",
+    "PartnerBoxChannelListTime",
+    "PartnerBoxChannelListTitle",
+    "PartnerBoxE1TimerState",
+    "PartnerBoxE1TimerTime",
+    "PartnerBoxE2TimerIcon",
+    "PartnerBoxE2TimerIconRepeat",
+    "PartnerBoxE2TimerState",
+    "PartnerBoxE2TimerTime",
+    "PartnerBoxEntryListIP",
+    "PartnerBoxEntryListName",
+    "PartnerBoxEntryListPort",
+    "PartnerBoxEntryListType",
+    "PartnerBoxTimerName",
+    "PartnerBoxTimerServicename",
+    "PicturePlayerThumb",
+    "PipHidePosition",
+    "PlayListIcon",
+    "PlayListName",
+    "PluginBrowserDescr",
+    "PluginBrowserDownloadDescr",
+    "PluginBrowserDownloadIcon",
+    "PluginBrowserDownloadName",
+    "PluginBrowserIcon",
+    "PluginBrowserName",
+    "PositionerOnidTsidcolors",
+    "RotorPositionColors",
+    "SHOUTcastListItem",
+    "SatfinderExtraColors",
+    "SelectionListDescr",
+    "SelectionListLock",
+    "SelectionListLockOff",
+    "ServiceInfoAltColor",
+    "ServiceInfoLeft",
+    "ServiceInfoLeftColumnAlignment",
+    "ServiceInfoRight",
+    "ServiceInfoRightColumnAlignment",
+    "SetupIndent",
+    "VirtualKeyBoard",
+    "VirtualKeyBoardAlignment",
+    "VirtualKeyBoardCellBackgroundColor",
+    "VirtualKeyBoardCellBorderColor",
+    "VirtualKeyBoardCellBorderHighlightWidth",
+    "VirtualKeyBoardCellBorderWidth",
+    "VirtualKeyBoardCellEnterColor",
+    "VirtualKeyBoardCellExitColor",
+    "VirtualKeyBoardCellSelectedColor",
+    "VirtualKeyBoardCellShiftColor",
+    "VirtualKeyBoardCellUpperColor",
+    "VirtualKeyBoardPadding",
+    "VirtualKeyBoardShiftColors"
+   ],
+   "teamblue": [
+    "AboutHddSplit",
+    "AutoscaleSVG",
+    "AutotimerListChannels",
+    "AutotimerListDays",
+    "AutotimerListHasTimespan",
+    "AutotimerListIcon",
+    "AutotimerListRectypeicon",
+    "AutotimerListTimerName",
+    "AutotimerListTimespan",
+    "ChoicelistDash",
+    "ChoicelistName",
+    "ChoicelistNameSingle",
+    "ChoicelistSeparatorColor",
+    "ChoicelistUseGraphicalSeparator",
+    "CiModuleControlColors",
+    "ConfigListSeperator",
+    "ConfigListSlider",
+    "DreamexplorerIcon",
+    "DreamexplorerName",
+    "ExpandableListCategory",
+    "ExpandableListIcon",
+    "ExpandableListItem",
+    "ExpandableListLock",
+    "FileListIcon",
+    "FileListMultiIcon",
+    "FileListMultiLock",
+    "FileListMultiName",
+    "FileListName",
+    "FrontendInfoColors",
+    "HddStateColors",
+    "MenuIconSize",
+    "PartnerBoxBouquetListName",
+    "PartnerBoxChannelListName",
+    "PartnerBoxChannelListTime",
+    "PartnerBoxChannelListTitle",
+    "PartnerBoxE1TimerState",
+    "PartnerBoxE1TimerTime",
+    "PartnerBoxE2TimerIcon",
+    "PartnerBoxE2TimerIconRepeat",
+    "PartnerBoxE2TimerState",
+    "PartnerBoxE2TimerTime",
+    "PartnerBoxEntryListIP",
+    "PartnerBoxEntryListName",
+    "PartnerBoxEntryListPort",
+    "PartnerBoxEntryListType",
+    "PartnerBoxTimerName",
+    "PartnerBoxTimerServicename",
+    "PicturePlayerThumb",
+    "PipHidePosition",
+    "PlayListIcon",
+    "PlayListName",
+    "PliExtraInfoColors",
+    "PluginBrowserDescr",
+    "PluginBrowserDownloadDescr",
+    "PluginBrowserDownloadIcon",
+    "PluginBrowserDownloadName",
+    "PluginBrowserIcon",
+    "PluginBrowserName",
+    "PositionerOnidTsidcolors",
+    "SHOUTcastListItem",
+    "SelectionListDescr",
+    "SelectionListLock",
+    "ServiceInfoAltColor",
+    "ServiceInfoLeft",
+    "ServiceInfoRight",
+    "SetupIndent",
+    "VirtualKeyBoard",
+    "VirtualKeyBoardAlignment",
+    "VirtualKeyBoardPadding",
+    "VirtualKeyBoardShiftColors"
+   ],
+   "hdsatelit": [
+    "VirtualKeyboardNativeIcons"
+   ],
+   "openspa": [
+    "AllowUserDatesAndTimes",
+    "AllowUserDatesAndTimesDisplay",
+    "AutoscaleSVG",
+    "ChoiceListIcon_",
+    "ChoiceListNative",
+    "ChoicelistDash",
+    "ChoicelistIcon",
+    "ChoicelistIconExpanded",
+    "ChoicelistIconVerticalline",
+    "ChoicelistName",
+    "ChoicelistNameSingle",
+    "ChoicelistVerticalAlignment",
+    "CiModuleControlColors",
+    "ConfigListSeperator",
+    "ConfigListSlider",
+    "EPGNativeControls",
+    "FileListIcon",
+    "FileListMultiIcon",
+    "FileListMultiLock",
+    "FileListMultiName",
+    "FileListName",
+    "FileListNativeIcons",
+    "FrontendInfoColors",
+    "MenuIconSize",
+    "MovieListNativeIcons",
+    "OSCamInfoBGcolors",
+    "PicturePlayerThumb",
+    "PlayListIcon",
+    "PlayListName",
+    "PliExtraInfoColors",
+    "PliExtraInfoCryptoColors",
+    "PluginBrowserDescr",
+    "PluginBrowserDownloadDescr",
+    "PluginBrowserDownloadIcon",
+    "PluginBrowserDownloadName",
+    "PluginBrowserIcon",
+    "PluginBrowserName",
+    "SelectionListDescr",
+    "SelectionListLock",
+    "SelectionListLockOff",
+    "ServiceInfo",
+    "ServiceInfoLeft",
+    "ServiceInfoRight",
+    "VirtualKeyBoard",
+    "VirtualKeyBoardAlignment",
+    "VirtualKeyBoardPadding",
+    "VirtualKeyBoardShiftColors",
+    "VirtualKeyboard",
+    "VirtualKeyboardAlignment",
+    "VirtualKeyboardNative",
+    "VirtualKeyboardNativeColors",
+    "VirtualKeyboardNativeGeometry",
+    "VirtualKeyboardNativeIcons",
+    "VirtualKeyboardPadding",
+    "VirtualKeyboardShiftColors"
+   ]
+  }
+ }
+}
