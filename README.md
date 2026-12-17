@@ -1,7 +1,7 @@
 <h1 align="center">OpenSkin Designer</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/release-v5.2.2.2-blue" alt="Release">
+  <img src="https://img.shields.io/badge/release-v5.2.2.4-blue" alt="Release">
   <a href="https://dotnet.microsoft.com/">
     <img src="https://img.shields.io/badge/.NET-10.0-purple" alt=".NET 10">
   </a>
@@ -117,6 +117,16 @@ The complete user guide (English) explains every feature, step by step:
 </table>
 
 ### Changelog
+
+
+## Version 5.2.2.4 by Lululla – 2026-12-17
+
+### Fixed
+- Color handling in cDataBase.cs.",
+- Read all <colors> blocks from included XML files, including nested includes.",
+- PLi-FullNight theme.xml color loading.",
+- MetrixHD skin_base.xml color loading (magenta backgrounds).",
+
 
 ## Version 5.2.2.2 by Lululla – 2026-12-04
 
@@ -1725,4 +1735,3 @@ created by [Scrounger](https://github.com/Scrounger)
 ### schischu65 Nov 23, 2009
 * init
 * Initial directory structure.
-
