@@ -37,6 +37,19 @@ jobs:
           fi
           test -s out/index.json
 
+      # What changed in each skin engine since the published catalogs (new attributes,
+      # values, tags, renderers...): out/CHANGES.md, out/changes.json and the history
+      # out/CHANGES-HISTORY.md, also shown in the job summary.
+      - name: Compare with the published catalogs
+        run: |
+          mkdir -p prev
+          if git fetch -q --depth=1 origin catalogs; then
+            git archive FETCH_HEAD | tar -x -C prev
+          fi
+          python catalogs/e2diff.py --old prev --new out \
+            --md out/CHANGES.md --json out/changes.json --history out/CHANGES-HISTORY.md
+          cat out/CHANGES.md >> "$GITHUB_STEP_SUMMARY"
+
       - name: Upload catalogs as artifact
         uses: actions/upload-artifact@v4
         with:

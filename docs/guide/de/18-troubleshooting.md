@@ -18,10 +18,15 @@
 | Farbtasten doppelt | Der Screen nutzt ein `<panel>` für seine Tasten: eine der beiden entfernen oder Rückgängig drücken |
 | Ein Premium-Menü meldet „requires a premium license" | **Tools → License** |
 | Das Programm verhält sich nach einem Update seltsam | Einstellungen und Lizenz wurden vor dem Update in einem Sicherungsordner in `%TEMP%` gespeichert |
+| Alles ist magenta | Farben nicht gefunden: im Protokoll nachsehen, welcher Include nicht gefunden wurde |
+| Der Designer hängt (Sanduhr) | **? → Log → Open log file** öffnen: die letzten Zeilen nennen Screen und Element, die gerade gezeichnet wurden |
+| „Missing fonts" in der Statusleiste | Die genannten Schriftdateien in den Ordner `fonts` von OSD oder des Skins kopieren, dann den Skin neu öffnen |
 
 ## Protokoll
 
 OSD schreibt in ein Protokoll, was es tut (Zeilen beginnen mit `[SKIN]`, `[COLORS]`, `[BUTTONS]`, `[COVERAGE]`...). Hängen Sie bei einer Problemmeldung das Protokoll und den Skin an.
+
+Das Protokoll ist `%TEMP%\OpenSkinDesigner\log.txt` (die vorige Sitzung steht in `log.previous.txt`). **? → Log** wählt, wie viel geschrieben wird (Aus, Normal = Fehler und Warnungen, Ausführlich = langsam), und öffnet das Protokoll oder seinen Ordner.
 
 ## Hilfe
 

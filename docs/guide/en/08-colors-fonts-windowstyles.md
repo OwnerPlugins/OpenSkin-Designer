@@ -39,11 +39,11 @@ A gradient can also get a name in `<colors>` and be used by that name:
 <eLabel position="60,60" size="860,420" backgroundColor="FullNightPanel"/>
 ```
 
-The designer draws named gradients on labels, sliders, progress bars and listboxes, with 2 or 3 colors; a name may point to another named gradient. `alphaBlend` is accepted (the preview does not simulate the blending). Transparent parts of a gradient, such as `transparent,surface,vertical`, are shown as transparent when **Alpha** is on in the designer toolbar, and dark when it is off. Where only a plain color can be drawn (screen and widget backgrounds), the first color is shown.
+The designer draws named gradients on labels, sliders, progress bars and listboxes, with 2 or 3 colors; a name may point to another named gradient. `alphaBlend` is accepted (the preview does not simulate the blending). Transparent parts of a gradient, such as `transparent,surface,vertical`, are shown as transparent when **Alpha** is on in the designer toolbar, and dark when it is off. Where only a plain color can be drawn (screen and widget backgrounds), the first color is shown. Screen backgrounds are drawn as gradients too.
 
 ## Fonts (Settings → Fonts)
 
-The Fonts editor lists the `<fonts>` of the skin: the font file, its name and scale. OSD looks for font files in its `fonts` folder; absolute receiver paths (`/usr/share/fonts/...`) are mapped there too, and small differences in file names (case, `_`, `-`) are tolerated. **Preferences → Fallback font** is used when a font is missing.
+The Fonts editor lists the `<fonts>` of the skin: the font file, its name and scale. OSD looks for font files in its `fonts` folder; absolute receiver paths (`/usr/share/fonts/...`) are mapped there too, and small differences in file names (case, `_`, `-`) are tolerated. **Preferences → Fallback font** is used when a font is missing. Liberation Sans ships with OSD and is used when a font file is missing; the status bar lists the missing files. A font changed here is saved in the file that defines it (`skin.xml` or an include).
 
 ## Window styles (Settings → WindowStyles)
 
@@ -53,4 +53,4 @@ Names differ between images: openATV uses new names (`Foreground`, `ListboxBackg
 
 ## Resolution (Settings → Resolution)
 
-Shows and changes the `<output>` resolution of the skin. If the skin has no `<output>` section, OSD creates it.
+Shows and changes the `<output>` resolution of the skin. If the skin has no `<output>` section, OSD creates it. The resolution is read from `<output id="0">` also when it is in an include; other outputs (front display) are ignored.

@@ -39,11 +39,11 @@ Un dégradé peut aussi recevoir un nom dans `<colors>` et être utilisé par ce
 <eLabel position="60,60" size="860,420" backgroundColor="FullNightPanel"/>
 ```
 
-Le designer dessine les dégradés nommés sur les labels, sliders, barres de progression et listbox, avec 2 ou 3 couleurs ; un nom peut renvoyer à un autre dégradé nommé. `alphaBlend` est accepté (l'aperçu ne simule pas le mélange). Les parties transparentes d'un dégradé, comme `transparent,surface,vertical`, apparaissent transparentes quand **Alpha** est actif dans la barre du designer, et sombres quand il est désactivé. Là où seule une couleur unie peut être dessinée (fond des screens et widgets), la première couleur est affichée.
+Le designer dessine les dégradés nommés sur les labels, sliders, barres de progression et listbox, avec 2 ou 3 couleurs ; un nom peut renvoyer à un autre dégradé nommé. `alphaBlend` est accepté (l'aperçu ne simule pas le mélange). Les parties transparentes d'un dégradé, comme `transparent,surface,vertical`, apparaissent transparentes quand **Alpha** est actif dans la barre du designer, et sombres quand il est désactivé. Là où seule une couleur unie peut être dessinée (fond des screens et widgets), la première couleur est affichée. Les fonds des screens sont aussi dessinés en dégradé.
 
 ## Polices (Settings → Fonts)
 
-L'éditeur de polices liste les `<fonts>` du skin : le fichier de police, son nom et son échelle. OSD cherche les fichiers de police dans son dossier `fonts` ; les chemins absolus du récepteur (`/usr/share/fonts/...`) y sont aussi recherchés, et les petites différences de noms de fichiers (majuscules, `_`, `-`) sont tolérées. **Preferences → Fallback font** est utilisée quand une police manque.
+L'éditeur de polices liste les `<fonts>` du skin : le fichier de police, son nom et son échelle. OSD cherche les fichiers de police dans son dossier `fonts` ; les chemins absolus du récepteur (`/usr/share/fonts/...`) y sont aussi recherchés, et les petites différences de noms de fichiers (majuscules, `_`, `-`) sont tolérées. **Preferences → Fallback font** est utilisée quand une police manque. Liberation Sans est fournie avec OSD et sert quand un fichier de police manque ; la barre d'état liste les fichiers manquants. Une police modifiée ici est enregistrée dans le fichier qui la définit (`skin.xml` ou un include).
 
 ## Window styles (Settings → WindowStyles)
 
@@ -53,4 +53,4 @@ Les noms diffèrent selon les images : openATV utilise les nouveaux noms (`Foreg
 
 ## Résolution (Settings → Resolution)
 
-Affiche et change la résolution `<output>` du skin. Si le skin n'a pas de section `<output>`, OSD la crée.
+Affiche et change la résolution `<output>` du skin. Si le skin n'a pas de section `<output>`, OSD la crée. La résolution est lue dans `<output id="0">` même s'il est dans un include ; les autres sorties (afficheur en façade) sont ignorées.

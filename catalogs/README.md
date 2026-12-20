@@ -63,3 +63,14 @@ The catalogs come from static analysis of the Python code:
 - `Setup` screens take their layout from `setup.xml`, which is not read yet;
 - converter arguments and renderer attributes are best-effort: roughly one converter in
   three reads its arguments in a way the script does not recognize.
+
+## Changes between two runs
+
+`e2diff.py` compares the new catalogs with the ones published on the `catalogs` branch and
+writes `CHANGES.md` / `changes.json` (latest run) and `CHANGES-HISTORY.md` (every run with
+changes, newest first). The workflow runs it before publishing and shows the report in the
+job summary. A new attribute or value there (for example `ringWidth` and
+`orientation="orCircular"` in openATV, 20 December 2026) is something the designer
+preview may have to learn.
+
+    python catalogs/e2diff.py --old prev --new out --md out/CHANGES.md

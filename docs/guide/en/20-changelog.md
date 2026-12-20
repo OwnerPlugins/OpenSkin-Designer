@@ -1,5 +1,35 @@
 # 20. Changelog
 
+## 5.2.2.5 – by Lululla
+
+**New**
+
+- Resolution read from included files (`<output id="0">`, as in MetrixHD `skin_base.xml`); front display outputs are ignored. **Convert Skin** updates the resolution in every file that defines it.
+- Fonts read from every included file; changes are saved in the file that defines the font. Liberation Sans ships with OSD as preview substitute, and the status bar lists missing font files.
+- Named gradient colors used as screen background are drawn as gradients.
+- Conditional includes are marked **[?]** in the tree, with a tooltip.
+- Includes are found also when the skin folder has another name (written in the log).
+- Log in `%TEMP%\OpenSkinDesigner\log.txt`: **? → Log** sets the level (Off / Normal / Detailed) and opens the log or its folder. When the designer hangs, the log says which element was being drawn.
+- openATV color bordersets: `<color pos="bpTop" color="..." thickness="..."/>` in `bsWindow` and `bsListboxEntry`.
+- openATV circular Slider and Progress (`orCircular`, `orClockwise`, `orCounterClockwise`, `ringWidth`) and every bar orientation (`orHorizontal`, `orLeftToRight`, `orRightToLeft`, `orVertical`, `orTopToBottom`, `orBottomToTop`).
+- Current and old attribute names are both read (`horizontalAlignment`/`halign`, `verticalAlignment`/`valign`, `alphaTest`/`alphatest`, `valueFont`/`secondFont`, `scrollbarForegroundColor`/`scrollbarSliderForegroundColor`...); the name in the file is kept when saving.
+- Labels: `padding` (also `textPadding`/`textOffset`), `textBorderColor` + `textBorderWidth`, `tabWidth`. All widgets: `widgetBorderColor` + `widgetBorderWidth`.
+- Lists: `backgroundColorEven` / `backgroundColorOdd` (`backgroundColorRows`), `spacing` + `spacingColor`, `backgroundGradientSelected`; `scrollbarMode` `showOnDemandShrink` and `showLeft...`.
+- Pictures: every Enigma2 `scale` value and `alphaBlend`.
+
+**Fixed**
+
+- The designer no longer hangs with the wait cursor on screens with list borders of size 0 (e.g. BundesligaWQHD).
+- The Slider no longer writes `orientation="vertical"`, which Enigma2 does not accept.
+- Pictures without `scale` are no longer stretched: natural size, cut at the widget, as on the receiver.
+- German and Italian translations completed.
+
+## 5.2.2.4 – by Lululla
+
+**Fixed**
+
+- Colors defined in included files (also nested includes) are loaded: PLi-FullNight `theme.xml`, MetrixHD `skin_base.xml` (no more magenta backgrounds).
+
 ## 5.2.2.2 – by Lululla
 
 **Fixed**

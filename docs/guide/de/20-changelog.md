@@ -1,5 +1,35 @@
 # 20. Versionsgeschichte
 
+## 5.2.2.5 – von Lululla
+
+**Neu**
+
+- Die Auflösung wird auch aus Includes gelesen (`<output id="0">`, wie in MetrixHD `skin_base.xml`); Ausgaben für das Frontdisplay werden ignoriert. **Convert Skin** ändert die Auflösung in jeder Datei, die sie festlegt.
+- Schriften werden aus allen Includes gelesen; Änderungen werden in der Datei gespeichert, die die Schrift festlegt. Liberation Sans liegt OSD als Ersatz für die Vorschau bei, die Statusleiste nennt fehlende Schriftdateien.
+- Benannte Verläufe als Screen-Hintergrund werden als Verlauf gezeichnet.
+- Bedingte Includes (`conditional`) sind im Baum mit **[?]** markiert, mit Tooltip.
+- Includes werden auch gefunden, wenn der Skin-Ordner anders heißt (Hinweis im Protokoll).
+- Protokoll in `%TEMP%\OpenSkinDesigner\log.txt`: **? → Log** stellt die Stufe ein (Aus / Normal / Ausführlich) und öffnet das Protokoll oder seinen Ordner. Hängt der Designer, steht im Protokoll, welches Element gerade gezeichnet wurde.
+- openATV-Bordersets mit Farben: `<color pos="bpTop" color="..." thickness="..."/>` in `bsWindow` und `bsListboxEntry`.
+- openATV: runder Slider und Progress (`orCircular`, `orClockwise`, `orCounterClockwise`, `ringWidth`) und alle Ausrichtungen der Balken (`orHorizontal`, `orLeftToRight`, `orRightToLeft`, `orVertical`, `orTopToBottom`, `orBottomToTop`).
+- Aktuelle und alte Attributnamen werden beide gelesen (`horizontalAlignment`/`halign`, `verticalAlignment`/`valign`, `alphaTest`/`alphatest`, `valueFont`/`secondFont`, `scrollbarForegroundColor`/`scrollbarSliderForegroundColor`...); beim Speichern bleibt der Name aus der Datei.
+- Labels: `padding` (auch `textPadding`/`textOffset`), `textBorderColor` + `textBorderWidth`, `tabWidth`. Alle Widgets: `widgetBorderColor` + `widgetBorderWidth`.
+- Listen: `backgroundColorEven` / `backgroundColorOdd` (`backgroundColorRows`), `spacing` + `spacingColor`, `backgroundGradientSelected`; `scrollbarMode` `showOnDemandShrink` und `showLeft...`.
+- Bilder: alle `scale`-Werte von Enigma2 und `alphaBlend`.
+
+**Behoben**
+
+- Der Designer hängt nicht mehr mit Sanduhr bei Screens mit Listenrahmen der Größe 0 (z. B. BundesligaWQHD).
+- Der Slider schreibt nicht mehr `orientation="vertical"`, das Enigma2 nicht annimmt.
+- Bilder ohne `scale` werden nicht mehr gestreckt: Originalgröße, am Widget abgeschnitten, wie auf dem Receiver.
+- Deutsche und italienische Übersetzung vervollständigt.
+
+## 5.2.2.4 – von Lululla
+
+**Behoben**
+
+- Farben aus eingebundenen Dateien (auch verschachtelten Includes) werden geladen: PLi-FullNight `theme.xml`, MetrixHD `skin_base.xml` (keine magentafarbenen Hintergründe mehr).
+
 ## 5.2.2.2 – von Lululla
 
 **Behoben**

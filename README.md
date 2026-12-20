@@ -1,7 +1,7 @@
 <h1 align="center">OpenSkin Designer</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/release-v5.2.2.4-blue" alt="Release">
+  <img src="https://img.shields.io/badge/release-v5.2.2.5-blue" alt="Release">
   <a href="https://dotnet.microsoft.com/">
     <img src="https://img.shields.io/badge/.NET-10.0-purple" alt=".NET 10">
   </a>
@@ -117,6 +117,32 @@ The complete user guide (English) explains every feature, step by step:
 </table>
 
 ### Changelog
+
+
+## Version 5.2.2.5 by Lululla – 2026-12-20
+
+### Added
+- Resolution read from included files (output id="0", as in MetrixHD skin_base); front display outputs are ignored. The Skin Converter updates the resolution in every file that defines it.
+- Fonts read from all included files; changes are saved in the file that defines the font. Liberation Sans is shipped as preview fallback and the status bar lists missing font files.
+- Named gradient colors used as screen background are drawn as gradients.
+- Conditional includes are marked [?] in the skin tree, with a tooltip.
+- Includes are found also when the skin folder has another name (fallback, written in the log).
+- Log in %TEMP%\OpenSkinDesigner\log.txt – Help > Log: level Off / Normal / Verbose, open the log or its folder. A watchdog writes which element is being drawn when the designer hangs; crashes are logged.
+- openATV color bordersets (`<color pos=... color=... thickness=...>`) in bsWindow and bsListboxEntry.
+- openATV circular Slider and Progress (orCircular, orClockwise, orCounterClockwise, ringWidth) and all bar orientations (orHorizontal, orLeftToRight, orRightToLeft, orVertical, orTopToBottom, orBottomToTop); Orientation and RingWidth in the property grid.
+- Current and legacy attribute names are both read (horizontalAlignment/halign, verticalAlignment/valign, alphaTest/alphatest, valueFont/secondFont, scrollbarForegroundColor/scrollbarSliderForegroundColor and the other scrollbar names); the name already in the file is kept when saving.
+- Labels: padding (also textPadding/textOffset), textBorderColor + textBorderWidth (text outline), tabWidth.
+- All widgets: widgetBorderColor + widgetBorderWidth.
+- Lists: backgroundColorEven / backgroundColorOdd (backgroundColorRows), spacing + spacingColor, backgroundGradientSelected; scrollbarMode showOnDemandShrink and showLeft* accepted.
+- Pictures: all Enigma2 scale values (none = natural size, scale, keepAspect, centerScaled, rightBottom, move..., old scale... names, on/aspect) and alphaBlend.
+- tools/widget_coverage.py compares an image catalog with the attributes the preview reads.
+
+### Fixed
+- The designer no longer hangs with the endless wait cursor on screens with list borders of size 0 (e.g. BundesligaWQHD); file lookups are cached.
+- Paths written with a backslash after the skin name are found.
+- The Slider no longer writes orientation="vertical", which Enigma2 does not accept.
+- Pictures without scale are no longer stretched: natural size, cut at the widget, as on the box.
+- German and Italian translations completed.
 
 
 ## Version 5.2.2.4 by Lululla – 2026-12-17

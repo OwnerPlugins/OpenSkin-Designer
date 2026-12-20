@@ -18,10 +18,15 @@
 | Color buttons doubled | The screen uses a `<panel>` for its buttons: remove one of the two, or press Undo |
 | A premium menu says "requires a premium license" | **Tools → License** |
 | The program behaves strangely after an update | Settings and license were saved in a backup folder in `%TEMP%` before the update |
+| Everything is magenta | Colors not found: check the log for the include that was not found |
+| The designer hangs (wait cursor) | Open **? → Log → Open log file**: the last lines say which screen and element were being drawn |
+| "Missing fonts" in the status bar | Copy the listed font files into the `fonts` folder of OSD or of the skin, then reopen the skin |
 
 ## Log
 
 OSD writes what it does to a log (lines start with `[SKIN]`, `[COLORS]`, `[BUTTONS]`, `[COVERAGE]`...). When you report a problem, attach the log and the skin.
+
+The log is `%TEMP%\OpenSkinDesigner\log.txt` (the previous session is in `log.previous.txt`). **? → Log** chooses how much is written (Off, Normal = errors and warnings, Detailed = slow) and opens the log or its folder.
 
 ## Where to get help
 

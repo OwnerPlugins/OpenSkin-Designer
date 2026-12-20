@@ -34,6 +34,9 @@ Le skin grandi dividono le screen in più file:
 - **Element → Create New Include File** crea un include vuoto e lo aggiunge alla skin.
 - **Tasto destro su una screen → Create Include** sposta le screen selezionate in un nuovo file include.
 - **Tasto destro → Expand all** apre tutti gli include.
+- Un include con `conditional="..."` è segnato **[?]** in oro: Enigma2 lo carica solo se esiste la screen o il plugin indicato; OSD lo carica sempre.
+- Se il percorso di un include nomina un'altra cartella di skin (la skin è stata rinominata), OSD cerca il file nella skin aperta e scrive un avviso nel log.
+- Colori, font, window style e risoluzione vengono letti da tutti gli include, nello stesso ordine di Enigma2: vale l'ultima definizione.
 
 Le modifiche agli include restano in memoria finché non salvi, come quelle a `skin.xml`.
 

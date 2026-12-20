@@ -18,10 +18,15 @@
 | Touches de couleur en double | Le screen utilise un `<panel>` pour ses touches : retirez l'un des deux, ou appuyez sur Annuler |
 | Un menu premium indique « requires a premium license » | **Tools → License** |
 | Le programme se comporte bizarrement après une mise à jour | Réglages et licence ont été sauvegardés dans un dossier de `%TEMP%` avant la mise à jour |
+| Tout est magenta | Couleurs non trouvées : cherchez dans le journal l'include non trouvé |
+| Le designer se bloque (curseur d'attente) | Ouvrez **? → Log → Open log file** : les dernières lignes indiquent le screen et l'élément en cours de dessin |
+| « Missing fonts » dans la barre d'état | Copiez les fichiers de police listés dans le dossier `fonts` d'OSD ou du skin, puis rouvrez le skin |
 
 ## Journal
 
 OSD écrit ce qu'il fait dans un journal (les lignes commencent par `[SKIN]`, `[COLORS]`, `[BUTTONS]`, `[COVERAGE]`...). Pour signaler un problème, joignez le journal et le skin.
+
+Le journal est `%TEMP%\OpenSkinDesigner\log.txt` (la session précédente est dans `log.previous.txt`). **? → Log** choisit ce qui est écrit (Désactivé, Normal = erreurs et avertissements, Détaillé = lent) et ouvre le journal ou son dossier.
 
 ## Où trouver de l'aide
 

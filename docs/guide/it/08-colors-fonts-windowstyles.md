@@ -39,11 +39,11 @@ Un gradiente può anche avere un nome in `<colors>` ed essere usato con quel nom
 <eLabel position="60,60" size="860,420" backgroundColor="FullNightPanel"/>
 ```
 
-Il designer disegna i gradienti con nome su label, slider, progress e listbox, con 2 o 3 colori; un nome può puntare a un altro gradiente con nome. `alphaBlend` è accettato (l'anteprima non simula la fusione). Le parti trasparenti di un gradiente, come `transparent,surface,vertical`, appaiono trasparenti con **Alfa** attivo nella barra del designer, e scure con Alfa spento. Dove si può disegnare solo un colore pieno (sfondo di screen e widget) viene mostrato il primo colore.
+Il designer disegna i gradienti con nome su label, slider, progress e listbox, con 2 o 3 colori; un nome può puntare a un altro gradiente con nome. `alphaBlend` è accettato (l'anteprima non simula la fusione). Le parti trasparenti di un gradiente, come `transparent,surface,vertical`, appaiono trasparenti con **Alfa** attivo nella barra del designer, e scure con Alfa spento. Dove si può disegnare solo un colore pieno (sfondo di screen e widget) viene mostrato il primo colore. Anche gli sfondi delle screen vengono disegnati sfumati.
 
 ## Font (Settings → Fonts)
 
-L'editor dei font elenca i `<fonts>` della skin: il file del font, il suo nome e la scala. OSD cerca i file dei font nella sua cartella `fonts`; anche i percorsi assoluti del decoder (`/usr/share/fonts/...`) vengono cercati lì, e piccole differenze nei nomi dei file (maiuscole, `_`, `-`) sono tollerate. **Preferences → Fallback font** si usa quando un font manca.
+L'editor dei font elenca i `<fonts>` della skin: il file del font, il suo nome e la scala. OSD cerca i file dei font nella sua cartella `fonts`; anche i percorsi assoluti del decoder (`/usr/share/fonts/...`) vengono cercati lì, e piccole differenze nei nomi dei file (maiuscole, `_`, `-`) sono tollerate. **Preferences → Fallback font** si usa quando un font manca. Liberation Sans è inclusa in OSD e viene usata quando manca un file di font; la barra di stato elenca i file mancanti. Un font cambiato qui viene salvato nel file che lo definisce (`skin.xml` o un include).
 
 ## Window style (Settings → WindowStyles)
 
@@ -53,4 +53,4 @@ I nomi cambiano tra le immagini: openATV usa i nomi nuovi (`Foreground`, `Listbo
 
 ## Risoluzione (Settings → Resolution)
 
-Mostra e cambia la risoluzione `<output>` della skin. Se la skin non ha una sezione `<output>`, OSD la crea.
+Mostra e cambia la risoluzione `<output>` della skin. Se la skin non ha una sezione `<output>`, OSD la crea. La risoluzione viene letta da `<output id="0">` anche se sta in un include; le altre uscite (display frontale) vengono ignorate.
