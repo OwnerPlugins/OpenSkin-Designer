@@ -34,6 +34,7 @@ Große Skins verteilen ihre Screens auf mehrere Dateien:
 - **Element → Create New Include File** erstellt einen leeren Include und fügt ihn dem Skin hinzu.
 - **Rechtsklick auf einen Screen → Create Include** verschiebt die gewählten Screens in eine neue Include-Datei.
 - **Rechtsklick → Expand all** öffnet alle Includes.
+- Screens in einem Include werden wie alle anderen bearbeitet (Code-Tab, Designer, Eigenschaften, Rückgängig); die Änderungen werden in der eingebundenen Datei gespeichert.
 - Ein Include mit `conditional="..."` ist gold mit **[?]** markiert: Enigma2 lädt ihn nur, wenn der dort genannte Screen oder das Plugin existiert; OSD lädt ihn immer.
 - Nennt der Pfad eines Includes einen anderen Skin-Ordner (der Skin wurde umbenannt), sucht OSD die Datei im geöffneten Skin und schreibt einen Hinweis ins Protokoll.
 - Farben, Schriften, Window Styles und Auflösung werden aus allen Includes gelesen, in derselben Reihenfolge wie Enigma2: die letzte Definition gilt.

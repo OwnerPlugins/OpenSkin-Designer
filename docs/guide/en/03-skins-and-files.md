@@ -34,6 +34,7 @@ Big skins split their screens over several files:
 - **Element → Create New Include File** creates an empty include and adds it to the skin.
 - **Right-click a screen → Create Include** moves the selected screens into a new include file.
 - **Right-click → Expand all** opens every include node.
+- Screens inside an include are edited like the others (Code tab, designer, property grid, Undo); the changes are saved in the included file.
 - An include with `conditional="..."` is marked **[?]** in gold: Enigma2 loads it only when the screen or plugin named there exists; OSD always loads it.
 - If an include path names another skin folder (the skin was renamed), OSD looks for the file inside the open skin and writes a warning in the log.
 - Colors, fonts, window styles and the resolution are read from every include, in the same order as Enigma2: the last definition wins.

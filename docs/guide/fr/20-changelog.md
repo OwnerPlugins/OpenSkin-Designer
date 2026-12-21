@@ -1,5 +1,13 @@
 # 20. Historique des versions
 
+## 5.2.2.6 – par Lululla
+
+**Corrections**
+
+- Les screens des fichiers inclus sont de nouveau modifiables : les changements de l'onglet Code, le déplacement des widgets, les propriétés et Annuler sont appliqués et enregistrés dans le fichier inclus (avant, rien n'était enregistré et le designer n'affichait que le fond).
+- Appliquer l'onglet Code sur un nœud include modifie le fichier inclus et garde la ligne `<include>` dans skin.xml.
+- Les listes avec TemplatedMultiContent sans attribut `itemHeight` utilisent la hauteur de ligne du template ("itemHeight": 75 ou "default": (75, [...])), comme Enigma2.
+
 ## 5.2.2.5 – par Lululla
 
 **Nouveautés**

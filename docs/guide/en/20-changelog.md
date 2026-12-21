@@ -1,5 +1,13 @@
 # 20. Changelog
 
+## 5.2.2.6 – by Lululla
+
+**Fixed**
+
+- Screens inside included files can be edited again: changes from the Code tab, moving widgets, property changes and Undo are applied and saved in the included file (before, nothing was saved and the designer showed only the background).
+- Applying the Code tab on an include node updates the included file and keeps the `<include>` line in skin.xml.
+- Lists with TemplatedMultiContent and no `itemHeight` attribute use the row height of the template ("itemHeight": 75 or "default": (75, [...])), as Enigma2 does.
+
 ## 5.2.2.5 – by Lululla
 
 **New**

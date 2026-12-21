@@ -1,7 +1,7 @@
 <h1 align="center">OpenSkin Designer</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/release-v5.2.2.5-blue" alt="Release">
+  <img src="https://img.shields.io/badge/release-v5.2.2.6-blue" alt="Release">
   <a href="https://dotnet.microsoft.com/">
     <img src="https://img.shields.io/badge/.NET-10.0-purple" alt=".NET 10">
   </a>
@@ -117,6 +117,14 @@ The complete user guide (English) explains every feature, step by step:
 </table>
 
 ### Changelog
+
+
+## Version 5.2.2.6 by Lululla – 2026-12-21
+
+### Fixed
+- Screens inside included files can be edited again: changes from the Code tab, moving widgets, property changes and Undo are applied and saved in the included file (before, nothing was saved and the designer showed only the background).
+- Applying the Code tab on an include node updates the included file and keeps the `<include>` line in skin.xml.
+- Lists with TemplatedMultiContent and no `itemHeight` attribute use the row height of the template ("itemHeight": 75 or "default": (75, [...])), as Enigma2 does.
 
 
 ## Version 5.2.2.5 by Lululla – 2026-12-20

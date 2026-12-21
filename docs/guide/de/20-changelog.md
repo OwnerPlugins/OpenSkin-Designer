@@ -1,5 +1,13 @@
 # 20. Versionsgeschichte
 
+## 5.2.2.6 – von Lululla
+
+**Behoben**
+
+- Screens in eingebundenen Dateien lassen sich wieder bearbeiten: Änderungen im Code-Tab, Verschieben von Widgets, Eigenschaften und Rückgängig werden übernommen und in der eingebundenen Datei gespeichert (vorher wurde nichts gespeichert und der Designer zeigte nur den Hintergrund).
+- Übernehmen im Code-Tab auf einem Include-Knoten ändert die eingebundene Datei und lässt die `<include>`-Zeile in skin.xml stehen.
+- Listen mit TemplatedMultiContent ohne Attribut `itemHeight` nutzen die Zeilenhöhe aus dem Template ("itemHeight": 75 oder "default": (75, [...])), wie Enigma2.
+
 ## 5.2.2.5 – von Lululla
 
 **Neu**

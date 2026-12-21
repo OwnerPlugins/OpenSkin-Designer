@@ -1,5 +1,13 @@
 # 20. Changelog
 
+## 5.2.2.6 – by Lululla
+
+**Correzioni**
+
+- Le screen dentro i file inclusi si possono di nuovo modificare: le modifiche dal tab Code, lo spostamento dei widget, le proprietà e Annulla vengono applicati e salvati nel file incluso (prima non si salvava niente e il designer mostrava solo lo sfondo).
+- Applicare il tab Code su un nodo include aggiorna il file incluso e lascia la riga `<include>` in skin.xml.
+- Le liste con TemplatedMultiContent senza attributo `itemHeight` usano l'altezza riga del template ("itemHeight": 75 o "default": (75, [...])), come Enigma2.
+
 ## 5.2.2.5 – by Lululla
 
 **Novità**
