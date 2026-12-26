@@ -1,0 +1,105 @@
+{
+ "generated": "2026-12-26",
+ "images": {
+  "openatv": {
+   "name": "openATV",
+   "source": "master 83ec572b10 2026-12-25",
+   "previousSource": "master 9a736018a3 2026-12-20",
+   "changes": {
+    "screen names": {
+     "added": [
+      "MovieSelectionContextMenu"
+     ],
+     "removed": []
+    }
+   }
+  },
+  "openpli": {
+   "name": "OpenPLi",
+   "source": "scarthgap 04c392fd6a 2026-12-25",
+   "previousSource": "scarthgap 9a061f8f2f 2026-12-19",
+   "changes": {}
+  },
+  "openvix": {
+   "name": "OpenViX",
+   "source": "Developer 796ab2261f 2026-12-26",
+   "previousSource": "Developer 8ef6d3147e 2026-12-20",
+   "changes": {
+    "converters": {
+     "added": [],
+     "removed": [
+      "TemplatedMultiContentEx"
+     ]
+    }
+   }
+  },
+  "openbh": {
+   "name": "OpenBH",
+   "source": "Python3.14 c545c09cb2 2026-12-22",
+   "previousSource": "Python3.14 1a48e6f347 2026-12-17",
+   "changes": {}
+  },
+  "teamblue": {
+   "name": "teamBlue",
+   "source": "8.0 5c6971e9e6 2026-11-11",
+   "previousSource": "8.0 5c6971e9e6 2026-11-11",
+   "changes": {}
+  },
+  "hdsatelit": {
+   "name": "HD Satelit",
+   "source": "main 4b8aae6f79 2026-12-26",
+   "previousSource": "main f46d8cf9f7 2026-12-17",
+   "changes": {
+    "sources": {
+     "added": [],
+     "removed": [
+      "OAWeather"
+     ]
+    },
+    "screen names": {
+     "added": [
+      "AfisCanale",
+      "BandaPrograme",
+      "Carduri",
+      "ChapterZap",
+      "DVDSummary",
+      "EcranBaraMouse",
+      "EcranButonAles",
+      "HdsAltaTasta",
+      "HdsCititor",
+      "HdsCompletari",
+      "HdsDerulare",
+      "HdsDerularePoza",
+      "HdsDublaj",
+      "HdsIndiciuComenzi",
+      "HdsIptvIncarcarePuncte",
+      "HdsListaComenzi",
+      "HdsMesajMicrofon",
+      "HdsPanouriPostere",
+      "HdsPozaOprita",
+      "HdsPregatireTraducere",
+      "HdsProfilCuloareNume",
+      "HdsReteaPrivata",
+      "HdsReteaWifiReceptor",
+      "HdsSecondInfoBarFereastra",
+      "HdsZeroTier",
+      "ListaGoala",
+      "MuteSusCentrat",
+      "PostereLista",
+      "Previzualizare",
+      "Prognoza",
+      "VolumeSusCentrat",
+      "XionHDFServiceInfo"
+     ],
+     "removed": []
+    }
+   }
+  },
+  "openspa": {
+   "name": "OpenSPA",
+   "source": "master 56d7b94989 2026-11-02",
+   "previousSource": "master 56d7b94989 2026-11-02",
+   "changes": {}
+  }
+ }
+}
