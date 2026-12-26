@@ -1,5 +1,24 @@
 # 20. Changelog
 
+## 5.2.2.7 – by Lululla
+
+**Novità**
+
+- Griglie e liste orizzontali disegnate a caselle (`listOrientation` grid/orGrid, horizontal/orHorizontal): `itemWidth`, `itemHeight`, `itemSpacing`, `itemSpacingX/Y`; prima venivano disegnate come liste verticali.
+- La casella scelta si ingrandisce con `selectionZoom` (openATV "20" = +20 %, OpenViX/OpenBH "115" = 115 %).
+- Carosello OpenViX/OpenBH: `carousel`, `carouselFocus`, `carouselZoom`, `carouselCenterWidth/Height`, caselle vuote senza `enableWrapAround`, orizzontale e verticale.
+- Intestazioni delle liste OpenViX/OpenBH: una riga di intestazione di esempio con `headerHeight`, `headerBackgroundColor`, `headerForegroundColor`, `headerFont`, `headerHalign/Valign`, `headerTextOffset` e la linea (bottom, top, split, none).
+- OpenPLi/teamBlue: colori foreground/background NotCrypted, Crypted, Encrypted.
+- HDSatelit: `selectionBackgroundColor`/`selectionForegroundColor` e cornice attorno alla riga scelta (`itemBorderWidthSelected`/`ColorSelected`).
+- Tutte e 7 le immagini (openATV, OpenPLi, OpenViX, OpenBH, teamBlue, OpenSPA, HDSatelit): 0 attributi mancanti e 0 valori sconosciuti nei cataloghi.
+
+**Correzioni**
+
+- Widget condizionali, modalità Default: `Invert` di `ConditionalShowHide` veniva ignorato ("Encrypted" e "Free to air" si sovrapponevano).
+- Il testo segnaposto di un widget senza testo di esempio (es. `session.Event_Now`) sta su una riga invece di andare a capo nei widget piccoli.
+- Liste: la riga scelta prende i colori di sfondo e testo dalla skin (prima solo dalla griglia delle proprietà: testo giallo).
+- L'aggiornamento legge `version.txt` e lo zip direttamente da OwnerPlugins/OpenSkin-Designer.
+
 ## 5.2.2.6 – by Lululla
 
 **Correzioni**

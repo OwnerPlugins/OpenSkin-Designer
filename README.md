@@ -1,7 +1,7 @@
 <h1 align="center">OpenSkin Designer</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/release-v5.2.2.6-blue" alt="Release">
+  <img src="https://img.shields.io/badge/release-v5.2.2.7-blue" alt="Release">
   <a href="https://dotnet.microsoft.com/">
     <img src="https://img.shields.io/badge/.NET-10.0-purple" alt=".NET 10">
   </a>
@@ -117,6 +117,24 @@ The complete user guide (English) explains every feature, step by step:
 </table>
 
 ### Changelog
+
+
+## Version 5.2.2.7 by Lululla – 2026-12-26
+
+### Added
+- Grids and horizontal lists drawn as tiles (`listOrientation` `grid/orGrid`, `horizontal/orHorizontal`): `itemWidth`, `itemHeight`, `itemSpacing`, `itemSpacingX/Y`; before, they were drawn as vertical lists.
+- Selected tile enlarged with `selectionZoom` (openATV "20" = +20 %, OpenViX/OpenBH "115" = 115 %).
+- OpenViX/OpenBH carousel: `carousel`, `carouselFocus`, `carouselZoom`, `carouselCenterWidth/Height`, empty slots without `enableWrapAround`, horizontal and vertical.
+- OpenViX/OpenBH list headers: a sample header row with `headerHeight`, `headerBackgroundColor`, `headerForegroundColor`, `headerFont`, `headerHalign/Valign`, `headerTextOffset` and the header line (bottom, top, split, none).
+- OpenPLi/teamBlue: foreground/background NotCrypted, Crypted, Encrypted colours.
+- HDSatelit: `selectionBackgroundColor/selectionForegroundColor` and a frame around the selected row (`itemBorderWidthSelected/ColorSelected`).
+- All 7 images (openATV, OpenPLi, OpenViX, OpenBH, teamBlue, OpenSPA, HDSatelit): 0 missing attributes and 0 unknown values in the catalogs.
+
+### Fixed
+- Conditional widgets, Default mode: Invert of `ConditionalShowHide` was ignored ("Encrypted" and "Free to air" overlapped).
+- The placeholder text of a widget without sample text (e.g. `session.Event_Now`) is drawn on one line instead of wrapping in small widgets.
+- Lists: the selected row takes its background and text colour from the skin (before, only from the property grid: yellow text).
+- The updater reads `version.txt` and the zip directly from OwnerPlugins/OpenSkin-Designer.
 
 
 ## Version 5.2.2.6 by Lululla – 2026-12-21

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
-    <version>5.2.2.6</version>
-    <url>https://github.com/OwnerPlugins/OpenSkin-Designer/raw/refs/heads/master/updates/OpenSkinDesigner.zip</url>
+    <version>5.2.2.7</version>
+    <url>https://github.com/OwnerPlugins/OpenSkin-Designer/raw/refs/heads/main/updates/OpenSkinDesigner.zip</url>
     <changelog>https://github.com/OwnerPlugins/OpenSkin-Designer/releases</changelog>
     <mandatory>false</mandatory>
 </item>

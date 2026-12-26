@@ -1,5 +1,24 @@
 # 20. Versionsgeschichte
 
+## 5.2.2.7 – von Lululla
+
+**Neu**
+
+- Raster und horizontale Listen werden als Kacheln gezeichnet (`listOrientation` grid/orGrid, horizontal/orHorizontal): `itemWidth`, `itemHeight`, `itemSpacing`, `itemSpacingX/Y`; vorher als senkrechte Listen.
+- Die gewählte Kachel wird mit `selectionZoom` vergrößert (openATV "20" = +20 %, OpenViX/OpenBH "115" = 115 %).
+- OpenViX/OpenBH-Karussell: `carousel`, `carouselFocus`, `carouselZoom`, `carouselCenterWidth/Height`, leere Plätze ohne `enableWrapAround`, waagerecht und senkrecht.
+- OpenViX/OpenBH-Listenüberschriften: eine Beispiel-Überschrift mit `headerHeight`, `headerBackgroundColor`, `headerForegroundColor`, `headerFont`, `headerHalign/Valign`, `headerTextOffset` und der Linie (bottom, top, split, none).
+- OpenPLi/teamBlue: Farben foreground/background NotCrypted, Crypted, Encrypted.
+- HDSatelit: `selectionBackgroundColor`/`selectionForegroundColor` und ein Rahmen um die gewählte Zeile (`itemBorderWidthSelected`/`ColorSelected`).
+- Alle 7 Images (openATV, OpenPLi, OpenViX, OpenBH, teamBlue, OpenSPA, HDSatelit): 0 fehlende Attribute und 0 unbekannte Werte in den Katalogen.
+
+**Behoben**
+
+- Bedingte Widgets, Modus Default: `Invert` von `ConditionalShowHide` wurde ignoriert („Encrypted“ und „Free to air“ überlagerten sich).
+- Der Platzhaltertext eines Widgets ohne Beispieltext (z. B. `session.Event_Now`) steht in einer Zeile, statt in kleinen Widgets umzubrechen.
+- Listen: die gewählte Zeile nimmt Hintergrund- und Textfarbe aus dem Skin (vorher nur aus den Eigenschaften: gelber Text).
+- Der Updater liest `version.txt` und das Zip direkt aus OwnerPlugins/OpenSkin-Designer.
+
 ## 5.2.2.6 – von Lululla
 
 **Behoben**

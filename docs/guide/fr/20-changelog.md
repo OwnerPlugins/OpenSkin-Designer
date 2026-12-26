@@ -1,5 +1,24 @@
 # 20. Historique des versions
 
+## 5.2.2.7 – par Lululla
+
+**Nouveautés**
+
+- Grilles et listes horizontales dessinées en tuiles (`listOrientation` grid/orGrid, horizontal/orHorizontal) : `itemWidth`, `itemHeight`, `itemSpacing`, `itemSpacingX/Y` ; avant, elles étaient dessinées comme des listes verticales.
+- La tuile sélectionnée est agrandie avec `selectionZoom` (openATV « 20 » = +20 %, OpenViX/OpenBH « 115 » = 115 %).
+- Carrousel OpenViX/OpenBH : `carousel`, `carouselFocus`, `carouselZoom`, `carouselCenterWidth/Height`, emplacements vides sans `enableWrapAround`, horizontal et vertical.
+- En-têtes de liste OpenViX/OpenBH : un en-tête d'exemple avec `headerHeight`, `headerBackgroundColor`, `headerForegroundColor`, `headerFont`, `headerHalign/Valign`, `headerTextOffset` et la ligne (bottom, top, split, none).
+- OpenPLi/teamBlue : couleurs foreground/background NotCrypted, Crypted, Encrypted.
+- HDSatelit : `selectionBackgroundColor`/`selectionForegroundColor` et un cadre autour de la ligne sélectionnée (`itemBorderWidthSelected`/`ColorSelected`).
+- Les 7 images (openATV, OpenPLi, OpenViX, OpenBH, teamBlue, OpenSPA, HDSatelit) : 0 attribut manquant et 0 valeur inconnue dans les catalogues.
+
+**Corrections**
+
+- Widgets conditionnels, mode Default : le `Invert` de `ConditionalShowHide` était ignoré (« Encrypted » et « Free to air » se superposaient).
+- Le texte de substitution d'un widget sans texte d'exemple (p. ex. `session.Event_Now`) tient sur une ligne au lieu de passer à la ligne dans les petits widgets.
+- Listes : la ligne sélectionnée prend ses couleurs de fond et de texte dans le skin (avant, seulement dans les propriétés : texte jaune).
+- La mise à jour lit `version.txt` et le zip directement dans OwnerPlugins/OpenSkin-Designer.
+
 ## 5.2.2.6 – par Lululla
 
 **Corrections**
