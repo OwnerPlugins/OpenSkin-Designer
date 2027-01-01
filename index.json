@@ -1,0 +1,46 @@
+{
+ "images": [
+  {
+   "id": "openatv",
+   "name": "openATV",
+   "branch": "master",
+   "file": "openatv.json"
+  },
+  {
+   "id": "openpli",
+   "name": "OpenPLi",
+   "branch": "scarthgap",
+   "file": "openpli.json"
+  },
+  {
+   "id": "openvix",
+   "name": "OpenViX",
+   "branch": "Developer",
+   "file": "openvix.json"
+  },
+  {
+   "id": "openbh",
+   "name": "OpenBH",
+   "branch": "Python3.14",
+   "file": "openbh.json"
+  },
+  {
+   "id": "teamblue",
+   "name": "teamBlue",
+   "branch": "8.0",
+   "file": "teamblue.json"
+  },
+  {
+   "id": "hdsatelit",
+   "name": "HD Satelit",
+   "branch": "main",
+   "file": "hdsatelit.json"
+  },
+  {
+   "id": "openspa",
+   "name": "OpenSPA",
+   "branch": "master",
+   "file": "openspa.json"
+  }
+ ]
+}

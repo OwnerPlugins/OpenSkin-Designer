@@ -1,0 +1,101 @@
+{
+ "generated": "2027-01-01",
+ "images": {
+  "openatv": {
+   "name": "openATV",
+   "source": "master ccf2412679 2027-01-01",
+   "previousSource": "master 83ec572b10 2026-12-25",
+   "changes": {
+    "screen names": {
+     "added": [
+      "PlaylistLocationBox"
+     ],
+     "removed": []
+    }
+   }
+  },
+  "openpli": {
+   "name": "OpenPLi",
+   "source": "scarthgap da01b4fe6a 2026-12-31",
+   "previousSource": "scarthgap 04c392fd6a 2026-12-25",
+   "changes": {}
+  },
+  "openvix": {
+   "name": "OpenViX",
+   "source": "Developer 074ae2000e 2027-01-01",
+   "previousSource": "Developer 796ab2261f 2026-12-26",
+   "changes": {
+    "skin.py attributes": {
+     "added": [
+      "ringStart",
+      "ringWidth"
+     ],
+     "removed": []
+    },
+    "attribute values": {
+     "added": [
+      "orientation=orCircular",
+      "orientation=orClockwise",
+      "orientation=orCounterClockwise"
+     ],
+     "removed": []
+    }
+   }
+  },
+  "openbh": {
+   "name": "OpenBH",
+   "source": "Python3.14 c545c09cb2 2026-12-22",
+   "previousSource": "Python3.14 c545c09cb2 2026-12-22",
+   "changes": {}
+  },
+  "teamblue": {
+   "name": "teamBlue",
+   "source": "8.0 5c6971e9e6 2026-11-11",
+   "previousSource": "8.0 5c6971e9e6 2026-11-11",
+   "changes": {}
+  },
+  "hdsatelit": {
+   "name": "HD Satelit",
+   "source": "main a2da04834a 2026-12-31",
+   "previousSource": "main 4b8aae6f79 2026-12-26",
+   "changes": {}
+  },
+  "openspa": {
+   "name": "OpenSPA",
+   "source": "master ff06e5ddfa 2026-12-29",
+   "previousSource": "master 56d7b94989 2026-11-02",
+   "changes": {
+    "skin.py attributes": {
+     "added": [
+      "ringWidth"
+     ],
+     "removed": []
+    },
+    "attribute values": {
+     "added": [
+      "orientation=orCircular",
+      "orientation=orClockwise",
+      "orientation=orCounterClockwise"
+     ],
+     "removed": []
+    },
+    "widget attributes": {
+     "added": [
+      "flags",
+      "ignoreNA",
+      "minEvent"
+     ],
+     "removed": []
+    },
+    "screen names": {
+     "added": [
+      "FlashSelectionMessageBox"
+     ],
+     "removed": [
+      "Time"
+     ]
+    }
+   }
+  }
+ }
+}
